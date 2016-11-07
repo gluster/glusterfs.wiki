@@ -1,253 +1,18 @@
-**Gluster community meetings**\
-
--   \
-
-Location: \#gluster-meeting on irc.freenode.net\
-Time: \
-For meetings 30th March (2016) and later:\
-
--   17:30  IST (Bangalore, etc.)
--   14:00 CEST (Amsterdam, etc.) 
--   13:00 BST (UK)
--   12:00  **UTC**
--   8:00 AM US/Canada EDT
--   5:00 AM US/Canada PDT
--   or in your local shell/terminal: **date -d "12:00 UTC"**
-
-\
-**Instructions:**\
-
--   start with \#startmeeting Gluster community weekly meeting
--   use \#topic, \#action, \#info and \#agreed commands to make notes in
-    the minutes
--   end the meeting with \#endmeeting
--   when done, paste the links to the logs in this etherpad
--   prepare the meeting agenda for next week, move the current page
-
-     
-\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\
-\
-\
-**Wednesday, 2nd Nov 2016 1200UTC (chair: kshlm)**\
-**Logs**\
+**Wednesday, 26th Oct 2016 1200UTC (chair: kshlm)**
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-11-02/weekly_community_meeting_nov_2,_2016.2016-11-02-12.00.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-26/gluster_community_weekly_meeting_26-oct-2016.2016-10-26-12.00.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-11-02/weekly_community_meeting_nov_2,_2016.2016-11-02-12.00.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-26/gluster_community_weekly_meeting_26-oct-2016.2016-10-26-12.00.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-11-02/weekly_community_meeting_nov_2,_2016.2016-11-02-12.00.log.html>\
-\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-26/gluster_community_weekly_meeting_26-oct-2016.2016-10-26-12.00.log.html>
+
 **---&gt; Topics for discssuion begin here (these are the only topics
-that will be discussed during the meeting) &lt;--**\
-**Host for next week (DON'T FORGET)**\
+that will be discussed during the meeting) &lt;--**
+**Host for next week (DON'T FORGET)**
+Next weeks meeting moderator: kshlm
 
--   Next weeks meeting moderator: kshlm
--   kkeithley will host the Nov 16 meeting
-
-\
-**Open Floor**\
-
--   Recognising community contributors(Manikandan Selvaganesh)
-    -   Are more stats (commits, bugs, mails) good?
-    -   Bitergia exists with this info
-        <http://projects.bitergia.com/redhat-glusterfs-dashboard/browser/>
-    -   \[obnox\] Stats are not the best for recognition
-        -   If it is required they should be thourough, fine-grained
-    -   \[sankarshan\] Summary of discussions till now
-        -   coverage of stats on bitergia is not complete or enough
-        -   there are well identified additional ascpects to be
-            considered for recognition
-        -   a method of recognition will be useful
-    -   Everyone agrees we need to find a better method for recognizing
-    -   *Carried on from last week*
-    -   <https://glusterfs.biterg.io/app/kibana#/dashboard/Overview>
-    -   \[nigelb\] Are we clear on what is being asked for? What is the
-        problem we are trying to solve
-    -   People want to be rewarded for their contributions
-    -   As a reward for their work make them maintainers
-    -   Need to measure quality, not quantity.
-        -   Super tough
-    -   nigelb will be taking discussion to mailing list
--   Sending up EasyFix bugs(assigned with a owner) on mailing list so
-    that new contributors can get started(May be?)
-    (Manikandan Selvaganesh)
-    -   Skipped again
--   Glusto Job on Centos CI
-    -   <https://ci.centos.org/job/gluster_glusto>
-    -   Job setup, needs tweaking to get it 100% functional.
-    -   Leverage learaning from 3.9 test day into some tests.
--   (Big notice up top) FSFE pad service is about to be decomissioned.
-    Need to find an alternative.
-    -   <https://wiki.fsfe.org/Teams/System-Hackers/Decommissioning-Pad>
-    -   Pads will turn read-only on Dec 1. And will be deleted Feb 1.
-    -   Options
-        -   beta.etherpad.org
-        -   <https://pad.riseup.net/>
-        -   <https://github.com/ether/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite>
-    -   Etherpad for live editing documents + Github wiki for
-        permanent records.
-    -   First find and preserve existing pads. Pick alternative later.
-
-\
----&gt; Topics of discussion end here &lt;---\
-\
-**---&gt; Update topics begin here (these will not be discussed in the
-meeting) &lt;---**\
-**GlusterFS 4.0**\
-
--   Tracker:
-    <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
--   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
--   Updates
-    -   **GD2 (kshlm)**
-        -   Volgen-2.0 design and prototype started. More info at
-            <https://www.gluster.org/pipermail/gluster-devel/2016-October/051297.html>
-    -   Multiplexing
-        -   <https://www.gluster.org/pipermail/gluster-devel/2016-November/051364.html>
--   \
-
-**GlusterFS 3.9**\
-
--   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
--   Targeted for Sept 2016
--   Tracker:
-    <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.9.0>
--   Open BZs:
-    <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.9.0&hide_resolved=1>
--   Maintainers: pranithk, aravindavk, and dblack helping
--   Info
-    -   release-3.9 branched
-    -   Release targetted for end of September
-    -   Release now 19+ days overdue
--   Updates
-    -   \
-
-\
-**GlusterFS 3.8**\
-
--   <https://public.pad.fsfe.org/p/gluster-3.8-features>
--   Current release: 3.8.5
--   Next release: 3.8.6
--   Target next release: 10th of each month, i.e. 10 September 2016
--   Tracker:
-    <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.8.6>
--   Open BZs:
-    <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.8.6&hide_resolved=1>
--   You can help by reviewing
-    <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.8>
--   Maintainer: Niels de Vos
--   Release manager for 3.8.6 
--   Updates
-    -   &lt;add updates here&gt;
-
-\
-\
-**GlusterFS 3.7**\
-
--   Current release: 3.7.16
--   Next release: 3.7.17
--   Tracker:
-    <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.17>
--   Open BZs:
-    <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.17&hide_resolved=1>
--   Next release target: 30th of each month
--   Release manager for 3.7.17: samikshan + kshlm
--   Updates
-    -   Release planned for later today. Got delayed because of holidays
-        in India.
-
-\
-**GlusterFS 3.6**\
-
--   Tracker:
-    <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
--   Open BZ's:
-    <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.6.10&hide_resolved=1>
--   Target next release: 20th of each month
--   Maintainer for 3.6.10: rabhat + rtalur to help
-    -   3.6          will be EOLed with 3.9's release in September (but
-        is already      effectively EOL right now, only critical fixes
-        and security      vulnerabilities
-
-\
-**Other initiatives and related projects**\
-
--   **Infrastructure**
-    -   Updates related to Infrastructure
-        -   Ongoing work on getting Glusto jobs on Centos CI
-        -   Network issue between Centos CI and review.gluster.org
--   **NFS Ganesha**
-    -   Updates related to NFS Ganesha and GlusterFS
-        -   ganesha 2.4.1 and (lib)ntirpc-1.4.3) were released. packages
-            in Fedora Updates-Testing (soon Updates) and
-            Ubuntu Launchpad. Other distributions soon.
-        -   now working on 2.5, emphasis on performance and memory
-            consum
--   **Samba**
-    -   Updates related to Samba and GlusterFS
-        -   Regression caused due to
-            <https://review.gluster.org/#/c/15332/> is being tracked by
-            upstream bug
-            <https://bugzilla.samba.org/show_bug.cgi?id=12404> so that
-            the fix from master gets backported to release branches.
--   **Heketi/Containers**
-    -   Updates related to Heketi and GlusterFS
-        -   We have a new repo under Gluster org in Github for anything
-            and everything related to Gluster as storage in containers.
-            Refer to <https://github.com/gluster/container-storage>
--   **Testing/Glusto**
-    -   Updates related to the improvements being made to testing
-        GlusterFS
-        -   &lt;add updates here&gt;
-
-\
-**Last weeks AIs**\
-
--   rastar\_afk/ndevos/jdarcy to improve cleanup to control the
-    processes that test starts.
--   atinm to poke 3.9 release mgrs to finish and release
--   obnox to starting discussion of Samba memory solutions
--   jdarcy to discuss dbench smoke test failures on email
-
-\
-**Other Updates:**\
-
--   amye sent out the monthly newsletter-
-    <https://www.gluster.org/pipermail/gluster-users/2016-November/028920.html>
--   &lt;add any updates that don't belong in the topics above here&gt;
-
-\
-**---&gt; Update topics end here &lt;---**\
-\
-\
-**Recurring Announcements / Reminders**\
-
--   If you're attending any event/conference please add the event and
-    yourselves to Gluster attendance of events:
-    <http://www.gluster.org/events> (replaces
-    <https://public.pad.fsfe.org/p/gluster-events)> 
--   Put (even minor) interesting topics on
-    <https://public.pad.fsfe.org/p/gluster-weekly-news>
--   Remember to add your updates to the next meetings agenda.
-
-\
-==========================================================================================================\
-\
-**Wednesday, 26th Oct 2016 1200UTC (chair: kshlm)**\
-**Logs**\
-Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-26/gluster_community_weekly_meeting_26-oct-2016.2016-10-26-12.00.html>\
-Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-26/gluster_community_weekly_meeting_26-oct-2016.2016-10-26-12.00.txt>\
-Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-26/gluster_community_weekly_meeting_26-oct-2016.2016-10-26-12.00.log.html>\
-\
-**---&gt; Topics for discssuion begin here (these are the only topics
-that will be discussed during the meeting) &lt;--**\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting moderator: kshlm\
-\
-**Open Floor**\
+**Open Floor**
 
 -   &lt; add any topic of discussion here, there will be no
     regular/standard topics of discussion &gt;
@@ -287,12 +52,12 @@ Next weeks meeting moderator: kshlm\
     -   <https://devconf.cz>
     -   <https://fosdem.org/2017/news/2016-07-20-call-for-participation/>
 
-\
----&gt; Topics of discussion end here &lt;---\
-\
+
+---&gt; Topics of discussion end here &lt;---
+
 **---&gt; Update topics begin here (these will not be discussed in the
-meeting) &lt;---**\
-**GlusterFS 4.0**\
+meeting) &lt;---**
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
@@ -304,9 +69,9 @@ meeting) &lt;---**\
         <https://www.gluster.org/pipermail/gluster-devel/2016-October/051274.html>
     -   \[jdarcy\] Multiplexing -
         <https://www.gluster.org/pipermail/gluster-devel/2016-October/051281.html>
--   \
+-   
 
-**GlusterFS 3.9**\
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -325,8 +90,8 @@ meeting) &lt;---**\
         -   <https://www.gluster.org/pipermail/gluster-devel/2016-October/051262.html>
     -   An RC2 release is planned before test day.
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.5
@@ -343,9 +108,9 @@ meeting) &lt;---**\
 -   Updates
     -   &lt;add updates here&gt;
 
-\
-\
-**GlusterFS 3.7**\
+
+
+**GlusterFS 3.7**
 
 -   Current release: 3.7.16
 -   Next release: 3.7.17
@@ -363,8 +128,8 @@ meeting) &lt;---**\
     -   2 changes still on review added since last release
         <https://review.gluster.org/#/q/project:glusterfs+branch:release-3.7+status:open>
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -376,8 +141,8 @@ meeting) &lt;---**\
         is already      effectively EOL right now, only critical fixes
         and security      vulnerabilities
 
-\
-**Other initiatives and related projects**\
+
+**Other initiatives and related projects**
 
 -   **Infrastructure**
     -   Updates related to Infrastructure
@@ -396,9 +161,9 @@ meeting) &lt;---**\
                  
 Samba(<https://git.samba.org/?p=samba.git;a=commit;h=06281e8f1b912540a8cc2a79497b074dbe559d53)>
 so as to allocate and free memory for resolved\_path in glfs\_realpath
-API properly.\
+API properly.
                   gluster-devel ML thread:
-<https://www.gluster.org/pipermail/gluster-devel/2016-October/051231.html>\
+<https://www.gluster.org/pipermail/gluster-devel/2016-October/051231.html>
 
 -   Almost all performance improvement md-cache patches have been
     merged upstream.
@@ -413,8 +178,8 @@ API properly.\
 -   Updates related to the improvements being made to testing GlusterFS
 -   &lt;add updates here&gt;
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   rastar\_afk/ndevos/jdarcy to improve cleanup to control the
     processes that test starts.
@@ -436,8 +201,8 @@ API properly.\
     -   Done.
         <https://www.gluster.org/pipermail/gluster-devel/2016-October/051226.html>
 
-\
-**Other Updates:**\
+
+**Other Updates:**
 
 -   \[Shyam\] gbench project progressing slowly, attempting to get HW
     where we can run the tests regularly
@@ -459,11 +224,11 @@ API properly.\
     -   <https://www.gluster.org/pipermail/gluster-devel/2016-October/051280.html>
 -   &lt;add any updates that don't belong in the topics above here&gt;
 
-\
-**---&gt; Update topics end here &lt;---**\
-\
-\
-**Recurring Announcements / Reminders**\
+
+**---&gt; Update topics end here &lt;---**
+
+
+**Recurring Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -473,32 +238,32 @@ API properly.\
     <https://public.pad.fsfe.org/p/gluster-weekly-news>
 -   Remember to add your updates to the next meetings agenda.
 
-\
-==========================================================================================================\
-\
-\
-\
-\
-**Wednesday, 19th Oct 2016 1200UTC (chair: kkeithley)**\
-**Logs**\
+
+==========================================================================================================
+
+
+
+
+**Wednesday, 19th Oct 2016 1200UTC (chair: kkeithley)**
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-19/gluster_community.2016-10-19-12.00.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-19/gluster_community.2016-10-19-12.00.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-19/gluster_community.2016-10-19-12.00.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-19/gluster_community.2016-10-19-12.00.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-19/gluster_community.2016-10-19-12.00.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting moderator: kshlm\
-\
-**GlusterFS 4.0**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-19/gluster_community.2016-10-19-12.00.log.html>
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting moderator: kshlm
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
--   \
+-   
 
-**GlusterFS 3.9**\
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -511,8 +276,8 @@ Next weeks meeting moderator: kshlm\
     -   Release targetted for end of September
     -   Release now 19+ days overdue
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.5
@@ -527,9 +292,9 @@ Next weeks meeting moderator: kshlm\
 -   Maintainer: Niels de Vos
 -   Release manager for 3.8.6 
 
-\
-\
-**GlusterFS 3.7**\
+
+
+**GlusterFS 3.7**
 
 -   Current release: 3.7.16
 -   Next release: 3.7.17
@@ -540,8 +305,8 @@ Next weeks meeting moderator: kshlm\
 -   Next release target: 30th of each month
 -   Release manager for 3.7.17: samikshan + kshlm
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -553,8 +318,8 @@ Next weeks meeting moderator: kshlm\
         is already     effectively EOL right now, only critical fixes
         and security     vulnerabilities
 
-\
-**Related projects**\
+
+**Related projects**
 
 -   **Infrastructure**
     -   Updates related to Infrastructure
@@ -565,8 +330,8 @@ Next weeks meeting moderator: kshlm\
 -   **Heketi/Containers**
     -   Updates related to Heketi and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   rastar\_afk/ndevos/jdarcy to improve cleanup to control the
     processes that test starts.
@@ -574,8 +339,8 @@ Next weeks meeting moderator: kshlm\
     -   document RC tagging guidelines in release steps document
     -   Discuss RC tagging guidelines on mailing lists
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   dbench in smoke tests - lots of spurious failures, little/no info to
     debug
@@ -589,9 +354,9 @@ Next weeks meeting moderator: kshlm\
 -   gogfapi moved to the Gluster org!
     -   <https://github.com/gluster/gogfapi>
 
-\
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -600,31 +365,31 @@ Next weeks meeting moderator: kshlm\
 -   Put (even minor) interesting topics on
     <https://public.pad.fsfe.org/p/gluster-weekly-news>
 
-\
-==========================================================================================================\
-\
-\
-\
-**Wednesday, 12th Oct 2016 1200UTC (chair: kkeithley)**\
-**Logs**\
+
+==========================================================================================================
+
+
+
+**Wednesday, 12th Oct 2016 1200UTC (chair: kkeithley)**
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-12/gluster_community_meeting.2016-10-12-12.00.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-12/gluster_community_meeting.2016-10-12-12.00.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-12/gluster_community_meeting.2016-10-12-12.00.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-12/gluster_community_meeting.2016-10-12-12.00.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-12/gluster_community_meeting.2016-10-12-12.00.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting moderator:\
-\
-**GlusterFS 4.0**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-10-12/gluster_community_meeting.2016-10-12-12.00.log.html>
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting moderator:
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
--   \
+-   
 
-**GlusterFS 3.9**\
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -637,8 +402,8 @@ Next weeks meeting moderator:\
     -   Release targetted for end of September
     -   Release now 12+ days overdue
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.4
@@ -656,8 +421,8 @@ Next weeks meeting moderator:\
         to travel?)
     -   will release this week, possibly 13 October.
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.16>
@@ -666,8 +431,8 @@ Next weeks meeting moderator:\
 -   Next release target: 30th of each month
 -   Release manager for 3.7.17: ???
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -679,8 +444,8 @@ Next weeks meeting moderator:\
         already    effectively EOL right now, only critical fixes and
         security    vulnerabilities
 
-\
-**Related projects**\
+
+**Related projects**
 
 -   **Infrastructure**
     -   Updates related to Infrastructure
@@ -689,8 +454,8 @@ Next weeks meeting moderator:\
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   rastar\_afk/ndevos/jdarcy to improve cleanup to control the
     processes that test starts.
@@ -698,15 +463,15 @@ Next weeks meeting moderator:\
     -   document RC tagging guidelines in release steps document
     -   Discuss RC tagging guidelines on mailing lists
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   &lt;add stuff here&gt;
 
-\
-\
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -715,24 +480,24 @@ Next weeks meeting moderator:\
 -   Put (even minor) interesting topics on
     <https://public.pad.fsfe.org/p/gluster-weekly-news>
 
-\
-==========================================================================================================\
-\
-**Wednesday, 5th Oct 2016 1200UTC (moderator: ankitraj\]**\
-**Logs**\
-&lt;add logs here&gt;\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting moderator: kkeithley\
-\
-**GlusterFS 4.0**\
+
+==========================================================================================================
+
+**Wednesday, 5th Oct 2016 1200UTC (moderator: ankitraj\]**
+**Logs**
+&lt;add logs here&gt;
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting moderator: kkeithley
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
--   \
+-   
 
-**GlusterFS 3.9**\
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -744,8 +509,8 @@ Next weeks meeting moderator: kkeithley\
     -   release-3.9 branched
     -   Release targetted for end of September
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.2
@@ -760,8 +525,8 @@ Next weeks meeting moderator: kkeithley\
 -   Maintainer: Niels de Vos
 -   Release manager for 3.8.3: ndevos
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.16>
@@ -770,8 +535,8 @@ Next weeks meeting moderator: kkeithley\
 -   Next release target: 30th of each month
 -   Release manager for 3.7.16: kshlm
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -783,8 +548,8 @@ Next weeks meeting moderator: kkeithley\
         already   effectively EOL right now, only critical fixes and
         security   vulnerabilities
 
-\
-**Related projects**\
+
+**Related projects**
 
 -   **Infrastructure**
     -   Updates related to Infrastructure
@@ -793,8 +558,8 @@ Next weeks meeting moderator: kkeithley\
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   rastar\_afk/ndevos/jdarcy to improve cleanup to control the
     processes that test starts.
@@ -802,15 +567,15 @@ Next weeks meeting moderator: kkeithley\
     -   document RC tagging guidelines in release steps document
     -   Discuss RC tagging guidelines on mailing lists
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   &lt;add stuff here&gt;
 
-\
-\
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -819,20 +584,20 @@ Next weeks meeting moderator: kkeithley\
 -   Put (even minor) interesting topics on
     <https://public.pad.fsfe.org/p/gluster-weekly-news>
 
-\
-**Wednesday, 28th Sep 2016 1200UTC (moderator: samikshan\]**\
-**Logs**\
+
+**Wednesday, 28th Sep 2016 1200UTC (moderator: samikshan\]**
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-09-28/weekly_community_meeting_28-sep-2016.2016-09-28-12.00.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-09-28/weekly_community_meeting_28-sep-2016.2016-09-28-12.00.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-09-28/weekly_community_meeting_28-sep-2016.2016-09-28-12.00.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-09-28/weekly_community_meeting_28-sep-2016.2016-09-28-12.00.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-09-28/weekly_community_meeting_28-sep-2016.2016-09-28-12.00.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting moderator: ankitraj\
-\
-**GlusterFS 4.0**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-09-28/weekly_community_meeting_28-sep-2016.2016-09-28-12.00.log.html>
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting moderator: ankitraj
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
@@ -842,8 +607,8 @@ Next weeks meeting moderator: ankitraj\
             <https://github.com/gluster/glusterd2/releases/tag/v4.0dev-1>
         -   <http://www.gluster.org/pipermail/gluster-devel/2016-September/050988.html>
 
-\
-**GlusterFS 3.9**\
+
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -856,8 +621,8 @@ Next weeks meeting moderator: ankitraj\
     -   RC1 tagging was done
     -   Release targetted for end of September
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.2
@@ -872,8 +637,8 @@ Next weeks meeting moderator: ankitraj\
 -   Maintainer: Niels de Vos
 -   Release manager for 3.8.3: ndevos
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.16>
@@ -882,8 +647,8 @@ Next weeks meeting moderator: ankitraj\
 -   Next release target: 30th of each month
 -   Release manager for 3.7.16: kshlm
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -895,8 +660,8 @@ Next weeks meeting moderator: ankitraj\
         already  effectively EOL right now, only critical fixes and
         security  vulnerabilities
 
-\
-**Related projects**\
+
+**Related projects**
 
 -   **Infrastructure**
     -   Moved  VM from 1 part of the DC to another part of the DC due to
@@ -909,7 +674,7 @@ Next weeks meeting moderator: ankitraj\
     -   misc will be at Gluster Summit if anyone has infra related
         queries
 
-\
+
 
 -   **NFS Ganesha**
     -   2.4.0 GA'd last week.  It's in Fedora 24, 25, 26
@@ -921,22 +686,22 @@ Next weeks meeting moderator: ankitraj\
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   rastar\_afk/ndevos/jdarcy to improve cleanup to control the
     processes that test starts.
 -   RC tagging to be done by this week for 3.9 by aravindavk/pranithk
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   &lt;add stuff here&gt;
 
-\
-\
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -945,21 +710,21 @@ Next weeks meeting moderator: ankitraj\
 -   Put (even minor) interesting topics on
     <https://public.pad.fsfe.org/p/gluster-weekly-news>
 
-\
-\
-**Wednesday,  21st Sep 2016 1200UTC (moderator: kshlm\]**\
-**Logs**\
+
+
+**Wednesday,  21st Sep 2016 1200UTC (moderator: kshlm\]**
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-09-21/weekly_community_meeting_21-sep-2016.2016-09-21-11.59.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-09-21/weekly_community_meeting_21-sep-2016.2016-09-21-11.59.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-09-21/weekly_community_meeting_21-sep-2016.2016-09-21-11.59.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-09-21/weekly_community_meeting_21-sep-2016.2016-09-21-11.59.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-09-21/weekly_community_meeting_21-sep-2016.2016-09-21-11.59.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting moderator: samikshan\
-\
-**GlusterFS 4.0**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-09-21/weekly_community_meeting_21-sep-2016.2016-09-21-11.59.log.html>
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting moderator: samikshan
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
@@ -970,8 +735,8 @@ Next weeks meeting moderator: samikshan\
     -   Brick multiplexing
         -   <https://www.gluster.org/pipermail/gluster-devel/2016-September/050928.html>
 
-\
-**GlusterFS 3.9**\
+
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -983,8 +748,8 @@ Next weeks meeting moderator: samikshan\
     -   release-3.9 branched
     -   Release targetted for end of September
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.2
@@ -999,8 +764,8 @@ Next weeks meeting moderator: samikshan\
 -   Maintainer: Niels de Vos
 -   Release manager for 3.8.3: ndevos
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.16>
@@ -1009,8 +774,8 @@ Next weeks meeting moderator: samikshan\
 -   Next release target: 30th of each month
 -   Release manager for 3.7.16: kshlm
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -1022,8 +787,8 @@ Next weeks meeting moderator: samikshan\
         already  effectively EOL right now, only critical fixes and
         security  vulnerabilities
 
-\
-**Related projects**\
+
+**Related projects**
 
 -   **Infrastructure**
     -   First VM running in cage
@@ -1039,8 +804,8 @@ Next weeks meeting moderator: samikshan\
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   rastar\_afk/ndevos/jdarcy to improve cleanup to control the
     processes that test starts.
@@ -1048,8 +813,8 @@ Next weeks meeting moderator: samikshan\
 -   jdarcy will bug amye regarding a public announcement for Gluster
     Summit talks
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Nigel: RHEL5 build issues
     -   Builds on EL5 failing because of events
@@ -1057,10 +822,10 @@ Next weeks meeting moderator: samikshan\
     -   Will accept changes from downstream for more modularized builds.
 -   Update on docs - rjoseph
 
-\
-\
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -1069,11 +834,11 @@ Next weeks meeting moderator: samikshan\
 -   Put (even minor) interesting topics on
     <https://public.pad.fsfe.org/p/gluster-weekly-news>
 
-\
-\
-\
-**Wednesday,  14th Sep 2016 1200UTC (moderator: samikshan\]**\
-**Logs**\
+
+
+
+**Wednesday,  14th Sep 2016 1200UTC (moderator: samikshan\]**
+**Logs**
 
 -   Minutes:
     <https://meetbot.fedoraproject.org/gluster-meeting/2016-09-14/gluster_community_meeting.2016-09-14-12.00.html>
@@ -1082,18 +847,18 @@ Next weeks meeting moderator: samikshan\
 -   Log:
     <https://meetbot.fedoraproject.org/gluster-meeting/2016-09-14/gluster_community_meeting.2016-09-14-12.00.log.html>
 
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting moderator: kshlm\
-\
-**GlusterFS 4.0**\
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting moderator: kshlm
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**GlusterFS 3.9**\
+
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -1105,8 +870,8 @@ Next weeks meeting moderator: kshlm\
     -   release-3.9 branched
     -   Release targetted for end of September
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.2
@@ -1121,8 +886,8 @@ Next weeks meeting moderator: kshlm\
 -   Maintainer: Niels de Vos
 -   Release manager for 3.8.3: ndevos
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.16>
@@ -1132,8 +897,8 @@ Next weeks meeting moderator: kshlm\
 -   Release manager for 3.7.16: &lt;need a volunteer&gt;
     (kshlm tentative)
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -1145,9 +910,9 @@ Next weeks meeting moderator: kshlm\
         already  effectively EOL right now, only critical fixes and
         security  vulnerabilities
 
-\
-\
-**Related projects**\
+
+
+**Related projects**
 
 -   **Infrastructure**
     -   Updates related to Gerrit, Jenkins, and etc.
@@ -1156,23 +921,23 @@ Next weeks meeting moderator: kshlm\
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   aravindavk to update the lists with the target dates for the 3.9
     release
 -   rastar\_afk/ndevos/jdarcy to improve cleanup to control the
     processes that test starts
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   &lt;add your stuff here&gt;
 
-\
-\
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -1181,11 +946,11 @@ Next weeks meeting moderator: kshlm\
 -   Put (even minor) interesting topics on
     <https://public.pad.fsfe.org/p/gluster-weekly-news>
 
-\
-\
-\
-**Wednesday,  7th Sep 2016 1200UTC (moderator: kshlm\]**\
-**Logs**\
+
+
+
+**Wednesday,  7th Sep 2016 1200UTC (moderator: kshlm\]**
+**Logs**
 
 -   Minutes:
     <https://meetbot.fedoraproject.org/gluster-meeting/2016-09-07/gluster-meeting.2016-09-07-17.30.html>
@@ -1194,18 +959,18 @@ Next weeks meeting moderator: kshlm\
 -   Log:
     <https://meetbot.fedoraproject.org/gluster-meeting/2016-09-07/gluster-meeting.2016-09-07-17.30.log.html>
 
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting moderator:  samikshan\
-\
-**GlusterFS 4.0**\
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting moderator:  samikshan
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**GlusterFS 3.9**\
+
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -1220,8 +985,8 @@ Next weeks meeting moderator:  samikshan\
     -   aravindavk will send out an update to the mailing list detailing
         target dates for release
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.2
@@ -1239,8 +1004,8 @@ Next weeks meeting moderator:  samikshan\
     -   ndevos will update list about the release plans.
     -   Looks like it will be an airport release
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.16>
@@ -1250,8 +1015,8 @@ Next weeks meeting moderator:  samikshan\
 -   Release manager for 3.7.16: kshlm
     -   3.7.15 was tagged and released on 1st September
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -1263,9 +1028,9 @@ Next weeks meeting moderator:  samikshan\
         already  effectively EOL right now, only critical fixes and
         security  vulnerabilities
 
-\
-\
-**Related projects**\
+
+
+**Related projects**
 
 -   **Infrastructure**
     -   Updates related to Gerrit, Jenkins, and etc.
@@ -1274,13 +1039,13 @@ Next weeks meeting moderator:  samikshan\
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   improve cleanup to control the processes that test starts
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   More review needed for
     <https://github.com/gluster/glusterdocs/pull/139>
@@ -1302,10 +1067,10 @@ Next weeks meeting moderator:  samikshan\
         from last week)
 -   (no, I haven't added state dumps yet. still running 3.8.1)
 
-\
-\
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -1314,28 +1079,28 @@ Next weeks meeting moderator:  samikshan\
 -   Put (even minor) interesting topics on
     <https://public.pad.fsfe.org/p/gluster-weekly-news>
 
-\
-\
-**Wednesday, 31 Aug 2016 1200UTC (moderator: rastar, jiffin)**\
-**Logs**\
+
+
+**Wednesday, 31 Aug 2016 1200UTC (moderator: rastar, jiffin)**
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-31/weekly_community_meeting_31aug2015.2016-08-31-12.01.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-31/weekly_community_meeting_31aug2015.2016-08-31-12.01.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-31/weekly_community_meeting_31aug2015.2016-08-31-12.01.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-31/weekly_community_meeting_31aug2015.2016-08-31-12.01.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-31/weekly_community_meeting_31aug2015.2016-08-31-12.01.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting moderator:  kshlm\
-\
-**GlusterFS 4.0**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-31/weekly_community_meeting_31aug2015.2016-08-31-12.01.log.html>
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting moderator:  kshlm
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**GlusterFS 3.9**\
+
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -1346,8 +1111,8 @@ Next weeks meeting moderator:  kshlm\
 -   Maintainers: pranithk, aravindavk, and dblack helping
     -   The feature deadline is end of August / beginning of September
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.1
@@ -1363,8 +1128,8 @@ Next weeks meeting moderator:  kshlm\
 -   Release manager for 3.8.2: 
     -   On track for being tagged later today
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.15>
@@ -1373,8 +1138,8 @@ Next weeks meeting moderator:  kshlm\
 -   Next release target: 30th of each month
 -   Release manager for 3.7.15: kshlm
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -1386,9 +1151,9 @@ Next weeks meeting moderator:  kshlm\
         already effectively EOL right now, only critical fixes and
         security vulnerabilities
 
-\
-\
-**Related projects**\
+
+
+**Related projects**
 
 -   **Infrastructure**
     -   Updates related to Gerrit, Jenkins, and etc.
@@ -1397,21 +1162,21 @@ Next weeks meeting moderator:  kshlm\
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   pranithk/aravindavk/dblack to send out a reminder about the feature
     deadline for 3.9
 
-\
-**Open Floor**\
+
+**Open Floor**
 (kkeithley) format string errors, adding smoke test, non-voting now,
-voting after the errors get cleaned up\
+voting after the errors get cleaned up
 
 -   or you can compile on 32-bit box
 
 longevity cluster (29 days running)
-<https://download.gluster.org/pub/gluster/glusterfs/dynamic-analysis/longevity/>\
+<https://download.gluster.org/pub/gluster/glusterfs/dynamic-analysis/longevity/>
 
 -   glusterd                         RSZ 22132 -&gt; 22132, VSZ  607624
     -&gt;  673160 (no change from last week)
@@ -1422,15 +1187,15 @@ longevity cluster (29 days running)
 -   glusterfsd                      RSZ 47452 -&gt; 47824, VSZ  1319908
     -&gt; 1584108 (up from 1517544)
 
-(no, I haven't added state dumps yet. still running 3.8.1)\
+(no, I haven't added state dumps yet. still running 3.8.1)
 Reminder: as discussed last week and agreed (IIRC) 3.7.x (starting with
 3.7.15) RPMs for RHEL/CentOS are no longer on d.g.o. Instead get them
 from CentOS Storage SIG. (There is a note about that in 3.7.15 folder on
-d.g.o.)\
-&lt;add your topics here&gt;\
-\
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+d.g.o.)
+&lt;add your topics here&gt;
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -1439,28 +1204,28 @@ d.g.o.)\
 -   Put (even minor) interesting topics on
     <https://public.pad.fsfe.org/p/gluster-weekly-news>
 
-\
-\
-**Wednesday, 24 Aug 2016 1200UTC (moderator: kshlm)**\
-**Logs**\
+
+
+**Wednesday, 24 Aug 2016 1200UTC (moderator: kshlm)**
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-24/weekly_community_meeting_24aug2015.2016-08-24-12.00.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-24/weekly_community_meeting_24aug2015.2016-08-24-12.00.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-24/weekly_community_meeting_24aug2015.2016-08-24-12.00.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-24/weekly_community_meeting_24aug2015.2016-08-24-12.00.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-24/weekly_community_meeting_24aug2015.2016-08-24-12.00.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting moderator: rastar\
-\
-**GlusterFS 4.0**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-24/weekly_community_meeting_24aug2015.2016-08-24-12.00.log.html>
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting moderator: rastar
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**GlusterFS 3.9**\
+
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -1471,8 +1236,8 @@ Next weeks meeting moderator: rastar\
 -   Maintainers: pranithk, aravindavk, and dblack helping
     -   The feature deadline is end of August / beginning of September
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.1
@@ -1488,8 +1253,8 @@ Next weeks meeting moderator: rastar\
 -   Release manager for 3.8.2: 
     -   On track for being tagged later today
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.15>
@@ -1498,8 +1263,8 @@ Next weeks meeting moderator: rastar\
 -   Next release target: 30th of each month
 -   Release manager for 3.7.15: kshlm
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -1511,9 +1276,9 @@ Next weeks meeting moderator: rastar\
         already     effectively EOL right now, only critical fixes and
         security     vulnerabilities
 
-\
-\
-**Related projects**\
+
+
+**Related projects**
 
 -   **Infrastructure**
     -   Updates related to Gerrit, Jenkins, and etc.
@@ -1522,8 +1287,8 @@ Next weeks meeting moderator: rastar\
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kshlm will send out a reminder for 3.7.15 time lines
 -   kshlm to send reminder to go through the 3.6 buglist one last time
@@ -1534,11 +1299,11 @@ Next weeks meeting moderator: rastar\
 -   pranithk/aravindavk/dblack to send out a reminder about the feature
     deadline for 3.9
 
-\
-**Open Floor**\
-\* restructuring bugzilla components/subcomponents\
+
+**Open Floor**
+\* restructuring bugzilla components/subcomponents
 \* longevity cluster (22 days running)
-<https://download.gluster.org/pub/gluster/glusterfs/dynamic-analysis/longevity/>\
+<https://download.gluster.org/pub/gluster/glusterfs/dynamic-analysis/longevity/>
 
 -   glusterd                         RSZ 22132 -&gt; 22132, VSZ  607624
     -&gt;  673160
@@ -1550,11 +1315,11 @@ Next weeks meeting moderator: rastar\
     -&gt; 1517544
 
 \$64M\[1\]  question: how much is memory leaking, how much is legit
-(e.g. caching)?\
-\[1\] <https://en.wikipedia.org/wiki/The_$64,000_Question>\
-\
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+(e.g. caching)?
+\[1\] <https://en.wikipedia.org/wiki/The_$64,000_Question>
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -1565,17 +1330,17 @@ Next weeks meeting moderator: rastar\
 -   Use the following etherpad for backport requests 
     <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-\
-\
-\
-\
-**Gluster community meetings**\
-\
-Location: \#gluster-meeting on irc.freenode.net\
-Time: \
-For meetings 30th March (2016) and later:\
+
+
+
+
+
+
+**Gluster community meetings**
+
+Location: \#gluster-meeting on irc.freenode.net
+Time: 
+For meetings 30th March (2016) and later:
 
 -   17:30  IST (Bangalore, etc.)
 -   14:00 CEST (Amsterdam, etc.) 
@@ -1585,8 +1350,8 @@ For meetings 30th March (2016) and later:\
 -   5:00 AM US/Canada PDT
 -   or in your local shell/terminal: **date -d "12:00 UTC"**
 
-\
-**Instructions:**\
+
+**Instructions:**
 
 -   start with \#startmeeting Gluster community weekly meeting
 -   use \#topic, \#action, \#info and \#agreed commands to make notes in
@@ -1596,29 +1361,29 @@ For meetings 30th March (2016) and later:\
 -   prepare the meeting agenda for next week, move the current page
 
      
-\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\
-\
-**Wednesday, 17 Aug 2016 1200UTC (moderator: rafi)**\
-**Logs**\
-\
+\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^\^
+
+**Wednesday, 17 Aug 2016 1200UTC (moderator: rafi)**
+**Logs**
+
 Minutes :
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-17/weekly_community_meeting_17-aug-2016.2016-08-17-12.00.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-17/weekly_community_meeting_17-aug-2016.2016-08-17-12.00.html>
 Minutes (Text)
-:<https://meetbot-raw.fedoraproject.org/gluster-meeting/2016-08-17/weekly_community_meeting_17-aug-2016.2016-08-17-12.00.txt>\
+:<https://meetbot-raw.fedoraproject.org/gluster-meeting/2016-08-17/weekly_community_meeting_17-aug-2016.2016-08-17-12.00.txt>
 log :
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-17/weekly_community_meeting_17-aug-2016.2016-08-17-12.00.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting moderator: &lt;kshlm&gt;\
-\
-**GlusterFS 4.0**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-17/weekly_community_meeting_17-aug-2016.2016-08-17-12.00.log.html>
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting moderator: &lt;kshlm&gt;
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**GlusterFS 3.9**\
+
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -1629,8 +1394,8 @@ Next weeks meeting moderator: &lt;kshlm&gt;\
 -   Maintainers: pranithk, aravindavk, and dblack helping
     -   The feature deadline is end of August / beginning of September
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.1
@@ -1646,8 +1411,8 @@ Next weeks meeting moderator: &lt;kshlm&gt;\
 -   Release manager for 3.8.2: 
     -   On track for being tagged later today
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.15>
@@ -1656,8 +1421,8 @@ Next weeks meeting moderator: &lt;kshlm&gt;\
 -   Next release target: 30th of each month
 -   Release manager for 3.7.15: kshlm
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -1669,9 +1434,9 @@ Next weeks meeting moderator: &lt;kshlm&gt;\
         already    effectively EOL right now, only critical fixes and
         security    vulnerabilities
 
-\
-\
-**Related projects**\
+
+
+**Related projects**
 
 -   **Infrastructure**
     -   Updates related to Gerrit, Jenkins, and etc.
@@ -1680,22 +1445,22 @@ Next weeks meeting moderator: &lt;kshlm&gt;\
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kshlm to setup a time to go through the 3.6 buglist one last time
     (everyone should attend).
 -   pranithk/aravindavk/dblack to send out a reminder about the feature
     deadline for 3.9
 
-\
-**Open Floor**\
+
+**Open Floor**
 \* umbrella versioning for glusterfs in bugzilla (i.e. 3.9, not 3.9.0,
-3.9.1, etc.  starting with 3.9 release)\
-&lt;add your topics here&gt;\
-\
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+3.9.1, etc.  starting with 3.9 release)
+&lt;add your topics here&gt;
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -1705,29 +1470,29 @@ Next weeks meeting moderator: &lt;kshlm&gt;\
 -   Use the following etherpad for backport requests 
     <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-      \
-**Wednesday, 10 Aug 2016 1200UTC (moderator: kshlm)**\
-**Logs**\
+
+
+      
+**Wednesday, 10 Aug 2016 1200UTC (moderator: kshlm)**
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-10/weekly_community_meeting_10aug2016.2016-08-10-12.00.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-10/weekly_community_meeting_10aug2016.2016-08-10-12.00.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-10/weekly_community_meeting_10aug2016.2016-08-10-12.00.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-10/weekly_community_meeting_10aug2016.2016-08-10-12.00.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-10/weekly_community_meeting_10aug2016.2016-08-10-12.00.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting moderator: rafi\
-\
-**GlusterFS 4.0**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-10/weekly_community_meeting_10aug2016.2016-08-10-12.00.log.html>
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting moderator: rafi
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**GlusterFS 3.9**\
+
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -1738,8 +1503,8 @@ Next weeks meeting moderator: rafi\
 -   Maintainers: pranithk, aravindavk, and dblack helping
     -   The feature deadline is end of August / beginning of September
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.1
@@ -1755,8 +1520,8 @@ Next weeks meeting moderator: rafi\
 -   Release manager for 3.8.2: 
     -   On track for being tagged later today
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.15>
@@ -1765,8 +1530,8 @@ Next weeks meeting moderator: rafi\
 -   Next release target: 30th of each month
 -   Release manager for 3.7.15: kshlm
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -1778,9 +1543,9 @@ Next weeks meeting moderator: rafi\
         already    effectively EOL right now, only critical fixes and
         security    vulnerabilities
 
-\
-\
-**Related projects**\
+
+
+**Related projects**
 
 -   **Infrastructure**
     -   Updates related to Gerrit, Jenkins, and etc.
@@ -1789,14 +1554,14 @@ Next weeks meeting moderator: rafi\
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kshlm to setup a time to go through the 3.6 buglist one last time
     (everyone should attend).
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Glusto - libraries have been ported by the QE Automation Team and
     just need your +1s on Glusto to begin configuring upstream and
@@ -1804,11 +1569,11 @@ Next weeks meeting moderator: rafi\
 -   Need some more reviews for
     <https://github.com/gluster/glusterdocs/pull/139>
     -   Also need replies to nigelb's suggestion
--   \
+-   
 
-\
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -1818,34 +1583,34 @@ Next weeks meeting moderator: rafi\
 -   Use the following etherpad for backport requests 
     <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-\
-\
-\
-\
-**Wednesday, 03 Aug 2016 1200UTC (moderator: ankitraj)**\
-**Logs**\
-\
+
+
+
+
+
+
+**Wednesday, 03 Aug 2016 1200UTC (moderator: ankitraj)**
+**Logs**
+
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-03/weekly_community_meeting_03-aug-2016.2016-08-03-12.01.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-03/weekly_community_meeting_03-aug-2016.2016-08-03-12.01.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-03/weekly_community_meeting_03-aug-2016.2016-08-03-12.01.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-03/weekly_community_meeting_03-aug-2016.2016-08-03-12.01.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-03/weekly_community_meeting_03-aug-2016.2016-08-03-12.01.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting moderator:kshlm\
-\
-\
-**GlusterFS 4.0**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-08-03/weekly_community_meeting_03-aug-2016.2016-08-03-12.01.log.html>
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting moderator:kshlm
+
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**GlusterFS 3.9**\
+
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -1855,8 +1620,8 @@ Next weeks meeting moderator:kshlm\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.9.0&hide_resolved=1>
 -   Maintainers: pranithk, aravindavk, and dblack helping
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.1
@@ -1871,8 +1636,8 @@ Next weeks meeting moderator:kshlm\
 -   Maintainer: Niels de Vos
 -   Release manager for 3.8.2: 
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.14>
@@ -1882,8 +1647,8 @@ Next weeks meeting moderator:kshlm\
 -   Maintainer: Vijay Bellur
 -   Release manager for 3.7.14: kshlm?
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -1895,8 +1660,8 @@ Next weeks meeting moderator:kshlm\
         already   effectively EOL right now, only critical fixes and
         security   vulnerabilities
 
-\
-**Related projects**\
+
+**Related projects**
 
 -   **Infrastructure**
     -   Updates related to Gerrit, Jenkins, and etc.
@@ -1905,8 +1670,8 @@ Next weeks meeting moderator:kshlm\
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kshlm, csim to chat with nigelb about setting up faux/pseudo user 
     email for gerrit, bugzilla, github
@@ -1916,17 +1681,17 @@ Next weeks meeting moderator:kshlm\
 -   kshlm to send PR for release process document update
     -   Done, <https://github.com/gluster/glusterdocs/pull/139>
 
-\
-**Open Floor**\
-Question: Use CentOS Storage SIG for 3.7 EL/EPEL instead of d.g.o?\
-longevity cluster update!\
-Glusto demo videos are available.\
+
+**Open Floor**
+Question: Use CentOS Storage SIG for 3.7 EL/EPEL instead of d.g.o?
+longevity cluster update!
+Glusto demo videos are available.
 Notice: plan to create/use a new pkg signing key starting with 3.9
 release, and a new key for every release (3.10, 3.11, 4.0, etc.) there
-after.  Affects only Fedora and Debian packages on d.g.o\
-\
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+after.  Affects only Fedora and Debian packages on d.g.o
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -1936,30 +1701,30 @@ after.  Affects only Fedora and Debian packages on d.g.o\
 -   Use the following etherpad for backport requests 
     <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-\
-**Wednesday, 27 July 2016 1200UTC (moderator: kshlm)**\
-**Logs**\
+
+
+
+**Wednesday, 27 July 2016 1200UTC (moderator: kshlm)**
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-27/weekly_community_meeting_27jul2016.2016-07-27-12.02.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-27/weekly_community_meeting_27jul2016.2016-07-27-12.02.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-27/weekly_community_meeting_27jul2016.2016-07-27-12.02.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-27/weekly_community_meeting_27jul2016.2016-07-27-12.02.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-27/weekly_community_meeting_27jul2016.2016-07-27-12.02.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting moderator: ankitraj\
-\
-\
-**GlusterFS 4.0**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-27/weekly_community_meeting_27jul2016.2016-07-27-12.02.log.html>
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting moderator: ankitraj
+
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**GlusterFS 3.9**\
+
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -1969,8 +1734,8 @@ Next weeks meeting moderator: ankitraj\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.9.0&hide_resolved=1>
 -   Maintainers: pranithk, aravindavk, and dblack helping
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.1
@@ -1985,8 +1750,8 @@ Next weeks meeting moderator: ankitraj\
 -   Maintainer: Niels de Vos
 -   Release manager for 3.8.2: 
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.14>
@@ -1996,8 +1761,8 @@ Next weeks meeting moderator: ankitraj\
 -   Maintainer: Vijay Bellur
 -   Release manager for 3.7.14: kshlm?
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -2009,8 +1774,8 @@ Next weeks meeting moderator: ankitraj\
         already   effectively EOL right now, only critical fixes and
         security   vulnerabilities
 
-\
-**Related projects**\
+
+**Related projects**
 
 -   **Infrastructure**
     -   Updates related to Gerrit, Jenkins, and etc.
@@ -2019,8 +1784,8 @@ Next weeks meeting moderator: ankitraj\
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kshlm and ndevos to respond to 
     <http://www.gluster.org/pipermail/maintainers/2016-July/001063.html>
@@ -2034,12 +1799,12 @@ Next weeks meeting moderator: ankitraj\
     -   <https://www.gluster.org/pipermail/gluster-devel/2016-July/050256.html>
 -   kshlm to setup GD2 CI on centos-ci
 
-\
-**Open Floor**\
-\
-\
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+
+**Open Floor**
+
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -2049,23 +1814,23 @@ Next weeks meeting moderator: ankitraj\
 -   Use the following etherpad for backport requests 
     <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-**Wednesday, 20 July 2016 1200UTC (moderator: kkeithley )**\
-**Logs**\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting moderator: kshlm\
-\
-\
-**GlusterFS 4.0**\
+
+
+**Wednesday, 20 July 2016 1200UTC (moderator: kkeithley )**
+**Logs**
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting moderator: kshlm
+
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**GlusterFS 3.9**\
+
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -2075,8 +1840,8 @@ Next weeks meeting moderator: kshlm\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.9.0&hide_resolved=1>
 -   Maintainers: pranithk, aravindavk, and dblack helping
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.1
@@ -2091,8 +1856,8 @@ Next weeks meeting moderator: kshlm\
 -   Maintainer: Niels de Vos
 -   Release manager for 3.8.2: 
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.14>
@@ -2102,8 +1867,8 @@ Next weeks meeting moderator: kshlm\
 -   Maintainer: Vijay Bellur
 -   Release manager for 3.7.14: Kaushal
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -2115,8 +1880,8 @@ Next weeks meeting moderator: kshlm\
         already  effectively EOL right now, only critical fixes and
         security  vulnerabilities
 
-\
-**Related projects**\
+
+**Related projects**
 
 -   **Infrastructure**
     -   Updates related to Gerrit, Jenkins, and etc.
@@ -2125,8 +1890,8 @@ Next weeks meeting moderator: kshlm\
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -    kshlm and ndevos to respond to
     <http://www.gluster.org/pipermail/maintainers/2016-July/001063.html>
@@ -2136,16 +1901,16 @@ Next weeks meeting moderator: kshlm\
 -   kshlm will start a mailing list discussion on EOLing 3.6
 -   kshlm to setup GD2 CI on centos-ci
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Glusto/Distaf distributed testing framework- request for comments
     -   <https://www.gluster.org/pipermail/gluster-devel/2016-July/050137.html>
     -   Jonathan/loadtheacc has asked for opinions from the community
--   \
+-   
 
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -2155,29 +1920,29 @@ Next weeks meeting moderator: kshlm\
 -   Use the following etherpad for backport requests 
     <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-**Wednesday, 13 July 2016 1200UTC (moderator: kkeithley)**\
-**Logs**\
+
+
+**Wednesday, 13 July 2016 1200UTC (moderator: kkeithley)**
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-13/community_meeting.2016-07-13-12.00.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-13/community_meeting.2016-07-13-12.00.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-13/community_meeting.2016-07-13-12.00.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-13/community_meeting.2016-07-13-12.00.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-13/community_meeting.2016-07-13-12.00.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting moderator: \
-\
-\
-**GlusterFS 4.0**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-13/community_meeting.2016-07-13-12.00.log.html>
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting moderator: 
+
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**GlusterFS 3.9**\
+
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -2187,8 +1952,8 @@ Next weeks meeting moderator: \
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.9.0&hide_resolved=1>
 -   Maintainers: pranithk, aravindavk, and dblack helping
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.0
@@ -2203,8 +1968,8 @@ Next weeks meeting moderator: \
 -   Maintainer: Niels de Vos
 -   Release manager for 3.8.1: 
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.13>
@@ -2216,8 +1981,8 @@ Next weeks meeting moderator: \
         <https://www.gluster.org/pipermail/gluster-devel/2016-June/049918.html>
 -   Release manager for 3.7.13: hagarth, kshlm
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -2229,8 +1994,8 @@ Next weeks meeting moderator: \
         already effectively EOL right now, only critical fixes and
         security vulnerabilities
 
-\
-**Related projects**\
+
+**Related projects**
 
 -   **Infrastructure**
     -   Updates related to Gerrit, Jenkins, and etc.
@@ -2239,8 +2004,8 @@ Next weeks meeting moderator: \
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kshlm/csim/nigelb to set up faux/pseudo user email for gerrit,
     bugzilla, github
@@ -2252,14 +2017,14 @@ Next weeks meeting moderator: \
     on public  facing machine and run it regularly
 -   kshlm to setup GD2 CI on centos-ci
 
-\
-**Open Floor**\
-&lt;add your topic here&gt;\
 
--   \
+**Open Floor**
+&lt;add your topic here&gt;
 
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+-   
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -2269,31 +2034,31 @@ Next weeks meeting moderator: \
 -   Use the following etherpad for backport requests 
     <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-**Wednesday, 06 July 2016 1200UTC (moderator: kshlm)**\
-**Logs**\
-(Meeting didn't follow because of low initial attendence)\
+
+
+**Wednesday, 06 July 2016 1200UTC (moderator: kshlm)**
+**Logs**
+(Meeting didn't follow because of low initial attendence)
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-06/weekly_community_meeting_06jul2016.2016-07-06-12.09.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-06/weekly_community_meeting_06jul2016.2016-07-06-12.09.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-06/weekly_community_meeting_06jul2016.2016-07-06-12.09.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-06/weekly_community_meeting_06jul2016.2016-07-06-12.09.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-06/weekly_community_meeting_06jul2016.2016-07-06-12.09.log.html>\
-\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting host: \
-    kkeithley\
-\
-**GlusterFS 4.0**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-07-06/weekly_community_meeting_06jul2016.2016-07-06-12.09.log.html>
+
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting host: 
+    kkeithley
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**GlusterFS 3.9**\
+
+**GlusterFS 3.9**
 
 -   Roadmap: <https://www.gluster.org/community/roadmap/3.9/>
 -   Targeted for Sept 2016
@@ -2303,9 +2068,9 @@ Next weeks meeting host: \
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.9.0&hide_resolved=1>
 -   Maintainers: pranithk, aravindavk, and dblack helping
 
-\
-\
-**GlusterFS 3.8**\
+
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Current release: 3.8.0
@@ -2320,8 +2085,8 @@ Next weeks meeting host: \
 -   Maintainer: Niels de Vos
 -   Release manager for 3.8.1: 
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.13>
@@ -2333,8 +2098,8 @@ Next weeks meeting host: \
         <https://www.gluster.org/pipermail/gluster-devel/2016-June/049918.html>
 -   Release manager for 3.7.13: hagarth, kshlm
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -2346,16 +2111,16 @@ Next weeks meeting host: \
         already effectively EOL right now, only critical fixes and
         security vulnerabilities)
 
-\
-**Related projects**\
+
+**Related projects**
 
 -   **NFS Ganesha**
     -   Updates related to NFS Ganesha and GlusterFS
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kshlm/csim/nigelb to set up faux/pseudo user email for gerrit,
     bugzilla, github
@@ -2367,14 +2132,14 @@ Next weeks meeting host: \
     on public  facing machine and run it regularly
 -   kshlm to setup GD2 CI on centos-ci
 
-\
-**Open Floor**\
-&lt;add your topic here&gt;\
 
--   \
+**Open Floor**
+&lt;add your topic here&gt;
 
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+-   
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -2384,37 +2149,37 @@ Next weeks meeting host: \
 -   Use the following etherpad for backport requests 
     <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-\
-**Wednesday, 29 June 2016 1200UTC (moderator: kshlm)**\
-\
-**Logs**\
+
+
+
+**Wednesday, 29 June 2016 1200UTC (moderator: kshlm)**
+
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-29/weekly_community_meeting_-_29jun2016.2016-06-29-12.00.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-29/weekly_community_meeting_-_29jun2016.2016-06-29-12.00.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-29/weekly_community_meeting_-_29jun2016.2016-06-29-12.00.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-29/weekly_community_meeting_-_29jun2016.2016-06-29-12.00.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-29/weekly_community_meeting_-_29jun2016.2016-06-29-12.00.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting host: kkeithley\
-\
-**GlusterFS 4.0**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-29/weekly_community_meeting_-_29jun2016.2016-06-29-12.00.log.html>
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting host: kkeithley
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**GlusterFS 3.9**\
+
+**GlusterFS 3.9**
 
 -   Targeted for Sept 2016
 -   Maintainer: pranithk, aravindavk, and dblack helping
     -   <https://www.gluster.org/pipermail/gluster-devel/2016-June/049923.html>
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   3.8.0 released
@@ -2424,8 +2189,8 @@ Next weeks meeting host: kkeithley\
 -   Maintainer: Niels de Vos
 -   Release manager for 3.8.1: 
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.13>
@@ -2437,8 +2202,8 @@ Next weeks meeting host: kkeithley\
         <https://www.gluster.org/pipermail/gluster-devel/2016-June/049918.html>
 -   Release manager for 3.7.13: hagarth, kshlm
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -2450,16 +2215,16 @@ Next weeks meeting host: kkeithley\
         already effectively EOL right now, only critical fixes and
         security vulnerabilities)
 
-\
-**Related projects**\
+
+**Related projects**
 
 -   **NFS Ganesha**
     -   Updates related to NFS Ganesha and GlusterFS
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kshlm/csim/nigelb to set up faux/pseudo user email for gerrit,
     bugzilla, github
@@ -2474,14 +2239,14 @@ Next weeks meeting host: kkeithley\
 -   kkeithley Saravanakmr with nigelb will set up Coverity, clang, etc
     on public  facing machine and run it regularly
 
-\
-**Open Floor**\
-&lt;add your topic here&gt;\
 
--   \
+**Open Floor**
+&lt;add your topic here&gt;
 
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+-   
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -2491,37 +2256,37 @@ Next weeks meeting host: kkeithley\
 -   Use the following etherpad for backport requests 
     <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-\
-\
-**Wednesday, 22 June 2016 1200UTC (moderator: kshlm)**\
-\
-**Logs**\
+
+
+
+
+**Wednesday, 22 June 2016 1200UTC (moderator: kshlm)**
+
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-22/weekly_community_meeting_-_22-jun-2016.2016-06-22-12.01.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-22/weekly_community_meeting_-_22-jun-2016.2016-06-22-12.01.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-22/weekly_community_meeting_-_22-jun-2016.2016-06-22-12.01.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-22/weekly_community_meeting_-_22-jun-2016.2016-06-22-12.01.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-22/weekly_community_meeting_-_22-jun-2016.2016-06-22-12.01.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting host: kshlm\
-\
-**GlusterFS 4.0**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-22/weekly_community_meeting_-_22-jun-2016.2016-06-22-12.01.log.html>
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting host: kshlm
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**GlusterFS 3.9**\
+
+**GlusterFS 3.9**
 
 -   Targeted for Sept 2016
 -   Maintainer: ?
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   3.8.0 tagged
@@ -2530,8 +2295,8 @@ Next weeks meeting host: kshlm\
     <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.8>
 -   Maintainer: Niels de Vos
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.12>
@@ -2540,8 +2305,8 @@ Next weeks meeting host: kshlm\
 -   Next release target: approx. 30th of each month
 -   Release manager for 3.7.12: hagarth
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -2552,16 +2317,16 @@ Next weeks meeting host: kshlm\
     -   3.6 will be EOLed with 3.9's release in September (but is
         already virtually EOLed right now)
 
-\
-**Related projects**\
+
+**Related projects**
 
 -   **NFS Ganesha**
     -   Updates related to NFS Ganesha and GlusterFS
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kshlm/csim/nigelb to set up faux/pseudo user email for gerrit,
     bugzilla, github
@@ -2579,14 +2344,14 @@ Next weeks meeting host: kshlm\
 -   kkeithley Saravanakmr with nigelb will set up Coverity, clang, etc
     on public  facing machine and run it regularly
 
-\
-**Open Floor**\
-&lt;add your topic here&gt;\
 
--   \
+**Open Floor**
+&lt;add your topic here&gt;
 
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+-   
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -2596,29 +2361,29 @@ Next weeks meeting host: kshlm\
 -   Use the following etherpad for backport requests 
     <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-**Wednesday, 15 June 2016 1200UTC (moderator: kshlm)**\
-\
-**Logs**\
+
+
+**Wednesday, 15 June 2016 1200UTC (moderator: kshlm)**
+
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-15/weekly_community_meeting_15-jun-2016.2016-06-15-11.59.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-15/weekly_community_meeting_15-jun-2016.2016-06-15-11.59.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-15/weekly_community_meeting_15-jun-2016.2016-06-15-11.59.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-15/weekly_community_meeting_15-jun-2016.2016-06-15-11.59.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-15/weekly_community_meeting_15-jun-2016.2016-06-15-11.59.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting host: kshlm\
-\
-**GlusterFS 4.0**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-15/weekly_community_meeting_15-jun-2016.2016-06-15-11.59.log.html>
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting host: kshlm
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**GlusterFS 3.9**\
+
+**GlusterFS 3.9**
 
 -   Targeted for Sept 2016
 -   Maintainer: ?
@@ -2626,8 +2391,8 @@ Next weeks meeting host: kshlm\
     -   Expected release date is just 3 months away
     -   Call for maintainer will be sent to the mailing list by ndevos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Targeted for May/Jun 2016
@@ -2639,8 +2404,8 @@ Next weeks meeting host: kshlm\
     -   Packages are being built
     -   Announcement (mailing list, blog) later today by amye
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.12>
@@ -2650,8 +2415,8 @@ Next weeks meeting host: kshlm\
 -   Next release target: approx. 30th of each month
 -   Release manager for 3.7.12: hagarth
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -2664,9 +2429,9 @@ Next weeks meeting host: kshlm\
     -   Will need a proper EOL plan
         -   Possibly lots of users still on 3.6
 
-\
-\
-**GlusterFS 3.5**\
+
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.9>
@@ -2680,16 +2445,16 @@ Next weeks meeting host: kshlm\
         seperate announcement later
     -   EOL notice to be added in the branch
 
-\
-**Related projects**\
+
+**Related projects**
 
 -   **NFS Ganesha**
     -   Updates related to NFS Ganesha and GlusterFS
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kshlm/csim/nigelb to set up faux/pseudo user email for gerrit,
     bugzilla, github
@@ -2702,9 +2467,9 @@ Next weeks meeting host: kshlm\
 -   rastar to look at 3.6 builds failures on BSD
     -   Partially done, wil be completed by next week
 
-\
-\
-**Open Floor**\
+
+
+**Open Floor**
 
 -   Bug self triage. When you open a bug for yourself, assign it
     (to yourself) and add the keyword "Triaged"
@@ -2714,15 +2479,15 @@ Next weeks meeting host: kshlm\
             -   If your patch gets commited/merged, and the commiter
                 forgets, set the bug state to MODIFIED
 
-\
+
     \* kkeithley Saravanakmr will set up Coverity, clang, etc on public 
-facing machine and run it regularly\
+facing machine and run it regularly
 
 -    (This item was moved from bug triage meeting)
--   \
+-   
 
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -2732,30 +2497,30 @@ facing machine and run it regularly\
 -   Use the following etherpad for backport requests 
     <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-**Wednesday, 08 June 2016 1200UTC (moderator: kshlm)**\
-\
-**Logs**\
+
+
+**Wednesday, 08 June 2016 1200UTC (moderator: kshlm)**
+
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-08/weekly_community_meeting_8jun2016.2016-06-08-12.00.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-08/weekly_community_meeting_8jun2016.2016-06-08-12.00.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-08/weekly_community_meeting_8jun2016.2016-06-08-12.00.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-08/weekly_community_meeting_8jun2016.2016-06-08-12.00.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-08/weekly_community_meeting_8jun2016.2016-06-08-12.00.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
-Next weeks meeting host: kshlm\
-\
-**GlusterFS 4.0**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-08/weekly_community_meeting_8jun2016.2016-06-08-12.00.log.html>
+
+**Host for next week (DON'T FORGET)**
+Next weeks meeting host: kshlm
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
     -   DHT2 server side skelton code has been posted
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Targetted for May/Jun 2016
@@ -2765,8 +2530,8 @@ Next weeks meeting host: kshlm\
     <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.8>
 -   Maintainer: Niels de Vos
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.12>
@@ -2777,8 +2542,8 @@ Next weeks meeting host: kshlm\
 -   Release manager for 3.7.12: 
 -   Need to pick a release-manager
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -2787,8 +2552,8 @@ Next weeks meeting host: kshlm\
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.10: rabhat + rtalur to help
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.9>
@@ -2798,18 +2563,18 @@ Next weeks meeting host: kshlm\
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.10: Niels de Vos
 
-\
-**Related projects**\
+
+**Related projects**
 
 -   **NFS Ganesha**
     -   Updates related to NFS Ganesha and GlusterFS
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-\
-\
-**Last weeks AIs**\
+
+
+
+**Last weeks AIs**
 
 -   kshlm/csim/nigelb to set up faux/pseudo user email for gerrit,
     bugzilla, github
@@ -2819,14 +2584,14 @@ Next weeks meeting host: kshlm\
 -   rastar to look at 3.6 builds failures on BSD
 -   kshlm/atinm to ack 3.7.12 before the end of the week
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Shyam proposed having a virtual design summit every 
 
-\
-**Recurring topics (topics that need to be handled every meeting)**\
-**Announcements / Reminders**\
+
+**Recurring topics (topics that need to be handled every meeting)**
+**Announcements / Reminders**
 
 -   If you're attending any event/conference please add the event and
     yourselves to Gluster attendance of events:
@@ -2836,33 +2601,33 @@ Next weeks meeting host: kshlm\
 -   Use the following etherpad for backport requests 
     <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-**Wednesday, 01 June 2016 1200UTC (moderator: rafi)**\
-\
-**Logs**\
+
+
+**Wednesday, 01 June 2016 1200UTC (moderator: rafi)**
+
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-01/weekly_community_meeting_01june2016.2016-06-01-12.00.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-01/weekly_community_meeting_01june2016.2016-06-01-12.00.html>
 Minutes (text) :
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-01/weekly_community_meeting_01june2016.2016-06-01-12.00.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-01/weekly_community_meeting_01june2016.2016-06-01-12.00.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-01/weekly_community_meeting_01june2016.2016-06-01-12.00.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-06-01/weekly_community_meeting_01june2016.2016-06-01-12.00.log.html>
+
+**Host for next week (DON'T FORGET)**
 
 -   Next weeks meeting host: hchirammal
 
-\
-Come back to AIs at last, try new order of agenda\
-\
-**GlusterFS 4.0**\
+
+Come back to AIs at last, try new order of agenda
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
--   \
+-   
 
-**GlusterFS 3.8**\
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Targetted for May/Jun 2016
@@ -2871,8 +2636,8 @@ Come back to AIs at last, try new order of agenda\
     <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.8>
 -   Maintainer: Niels de Vos
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.12>
@@ -2883,8 +2648,8 @@ Come back to AIs at last, try new order of agenda\
 -   Release manager for 3.7.12: 
     -   Need to pick a release-manager
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -2893,8 +2658,8 @@ Come back to AIs at last, try new order of agenda\
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.10: rabhat + rtalur to help
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.9>
@@ -2904,7 +2669,7 @@ Come back to AIs at last, try new order of agenda\
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.10: Niels de Vos
 
-\
+
 
 -   **Related projects**
 -   **NFS Ganesha**
@@ -2912,8 +2677,8 @@ Come back to AIs at last, try new order of agenda\
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Recurring topics (topics that need to be handled every meeting)**\
+
+**Recurring topics (topics that need to be handled every meeting)**
 
 -   Announcements / Reminders
     -   If you're attending any event/conference please add the event
@@ -2923,40 +2688,40 @@ Come back to AIs at last, try new order of agenda\
         <https://public.pad.fsfe.org/p/gluster-weekly-news>
     -   Use the following etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
-    -   \
+    -   
 
-\
-**This weeks AIs**\
-\* kshlm/csim/nigelb to set up faux/pseudo user email for gerrit,\
-  bugzilla, github\
-\* aravinda/amye to check on some blog posts being distorted on\
-  blog.gluster.org, josferna's post in particular\
-\* kshlm to check with reported of 3.6 leaks on backport need\
-\* rastar to look at 3.6 builds failures on BSD\
-\
-\
-**Open Floor**\
-\* Shyam proposed having a virtual design summit every \
-\
-\
-**Wednesday, 25 May 2016 1200UTC (moderator: rastar)**\
-**Logs**\
-\
-**Host for next week (DON'T FORGET)**\
+
+**This weeks AIs**
+\* kshlm/csim/nigelb to set up faux/pseudo user email for gerrit,
+  bugzilla, github
+\* aravinda/amye to check on some blog posts being distorted on
+  blog.gluster.org, josferna's post in particular
+\* kshlm to check with reported of 3.6 leaks on backport need
+\* rastar to look at 3.6 builds failures on BSD
+
+
+**Open Floor**
+\* Shyam proposed having a virtual design summit every 
+
+
+**Wednesday, 25 May 2016 1200UTC (moderator: rastar)**
+**Logs**
+
+**Host for next week (DON'T FORGET)**
 
 -   Next weeks meeting host: rastar
 
-\
-Come back to AIs at last, try new order of agenda\
-\
-**GlusterFS 4.0**\
+
+Come back to AIs at last, try new order of agenda
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
--   \
+-   
 
-**GlusterFS 3.8**\
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Targetted for May/Jun 2016
@@ -2965,8 +2730,8 @@ Come back to AIs at last, try new order of agenda\
     <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.8>
 -   Maintainer: Niels de Vos
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.12>
@@ -2977,8 +2742,8 @@ Come back to AIs at last, try new order of agenda\
 -   Release manager for 3.7.12: 
     -   Need to pick a release-manager
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -2987,8 +2752,8 @@ Come back to AIs at last, try new order of agenda\
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.10: rabhat + rtalur to help
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.9>
@@ -2998,7 +2763,7 @@ Come back to AIs at last, try new order of agenda\
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.10: Niels de Vos
 
-\
+
 
 -   **Related projects**
 -   **NFS Ganesha**
@@ -3006,8 +2771,8 @@ Come back to AIs at last, try new order of agenda\
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Recurring topics (topics that need to be handled every meeting)**\
+
+**Recurring topics (topics that need to be handled every meeting)**
 
 -   Announcements / Reminders
     -   If you're attending any event/conference please add the event
@@ -3017,35 +2782,35 @@ Come back to AIs at last, try new order of agenda\
         <https://public.pad.fsfe.org/p/gluster-weekly-news>
     -   Use the following etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
-    -   \
+    -   
 
-\
-**Last weeks AIs**\
-\* kshlm/csim/nigelb to set up faux/pseudo user email for gerrit,\
-  bugzilla, github\
-\* aravinda/amye to check on some blog posts being distorted on\
-  blog.gluster.org, josferna's post in particular\
-\* hagarth to announce release strategy after getting inputs from amye\
-\* kshlm to check with reported of 3.6 leaks on backport need\
-\* rastar to look at 3.6 builds failures on BSD\
-\
-\
-**Open Floor**\
-\* Shyam proposed having a virtual design summit every \
-\
-\
-\
-**Wednesday, 18 May 2016 1200UTC (moderator: rastar)**\
-**Logs**\
-\
-**Host for next week (DON'T FORGET)**\
+
+**Last weeks AIs**
+\* kshlm/csim/nigelb to set up faux/pseudo user email for gerrit,
+  bugzilla, github
+\* aravinda/amye to check on some blog posts being distorted on
+  blog.gluster.org, josferna's post in particular
+\* hagarth to announce release strategy after getting inputs from amye
+\* kshlm to check with reported of 3.6 leaks on backport need
+\* rastar to look at 3.6 builds failures on BSD
+
+
+**Open Floor**
+\* Shyam proposed having a virtual design summit every 
+
+
+
+**Wednesday, 18 May 2016 1200UTC (moderator: rastar)**
+**Logs**
+
+**Host for next week (DON'T FORGET)**
 
 -   Next weeks meeting host: Rastar
 
-\
-Come back to AIs at last, try new order of agenda\
-\
-**GlusterFS 3.7**\
+
+Come back to AIs at last, try new order of agenda
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.12>
@@ -3056,8 +2821,8 @@ Come back to AIs at last, try new order of agenda\
 -   Release manager for 3.7.12: 
     -   Need to pick a release-manager
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -3066,8 +2831,8 @@ Come back to AIs at last, try new order of agenda\
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.10: rabhat + rtalur to help
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.9>
@@ -3077,31 +2842,31 @@ Come back to AIs at last, try new order of agenda\
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.10: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Targetted for May/Jun 2016
 -   Planned RC1 for later this week
 -   Maintainer: Niels de Vos
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
--   \
+-   
 
-**Related projects**\
+**Related projects**
 
 -   **NFS Ganesha**
     -   Updates related to NFS Ganesha and GlusterFS
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Recurring topics (topics that need to be handled every meeting)**\
+
+**Recurring topics (topics that need to be handled every meeting)**
 
 -   Announcements / Reminders
     -   If you're attending any event/conference please add the event
@@ -3111,32 +2876,32 @@ Come back to AIs at last, try new order of agenda\
         <https://public.pad.fsfe.org/p/gluster-weekly-news>
     -   Use the following etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
-    -   \
+    -   
 
-\
-**Last weeks AIs**\
-\* kshlm/csim/nigelb to set up faux/pseudo user email for gerrit,\
-  bugzilla, github\
-\* aravinda/amye to check on some blog posts being distorted on\
-  blog.gluster.org, josferna's post in particular\
-\* hagarth to announce release strategy after getting inputs from amye\
-\* kshlm to check with reported of 3.6 leaks on backport need\
-\* Saravanakmr to add documentation on how to add blogs\
-\
-**Open Floor**\
-&lt;add your topics here&gt;\
-\
-\
-**Wednesday, 11 May 2016 1200UTC (moderator: rastar)**\
-**Logs**\
-\
-**Host for next week (DON'T FORGET)**\
+
+**Last weeks AIs**
+\* kshlm/csim/nigelb to set up faux/pseudo user email for gerrit,
+  bugzilla, github
+\* aravinda/amye to check on some blog posts being distorted on
+  blog.gluster.org, josferna's post in particular
+\* hagarth to announce release strategy after getting inputs from amye
+\* kshlm to check with reported of 3.6 leaks on backport need
+\* Saravanakmr to add documentation on how to add blogs
+
+**Open Floor**
+&lt;add your topics here&gt;
+
+
+**Wednesday, 11 May 2016 1200UTC (moderator: rastar)**
+**Logs**
+
+**Host for next week (DON'T FORGET)**
 
 -   Next weeks meeting host?
-    -   \
+    -   
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kshlm & csim to set up faux/pseudo user email for gerrit, bugzilla,
     github
@@ -3146,7 +2911,7 @@ Come back to AIs at last, try new order of agenda\
     ideas
 -   kshlm to check with reported of 3.6 leaks on backport need
 
-**GlusterFS 3.7**\
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.12>
@@ -3157,8 +2922,8 @@ Come back to AIs at last, try new order of agenda\
 -   Release manager for 3.7.12: 
     -   Need to pick a release-manager
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -3167,8 +2932,8 @@ Come back to AIs at last, try new order of agenda\
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.10: rabhat + rtalur to help
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.9>
@@ -3178,34 +2943,34 @@ Come back to AIs at last, try new order of agenda\
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.10: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Targetted for May/Jun 2016
 -   Planned RC1 for later this week
 -   Maintainer: Niels de Vos
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
--   \
+-   
 
-**Related projects**\
+**Related projects**
 
 -   **NFS Ganesha**
     -   Updates related to NFS Ganesha and GlusterFS
 -   **Samba**
     -   Updates related to Samba and GlusterFS
 
-\
-**Open Floor**\
-&lt;add your topics here&gt;\
-\
-**Recurring topics (topics that need to be handled every meeting)**\
+
+**Open Floor**
+&lt;add your topics here&gt;
+
+**Recurring topics (topics that need to be handled every meeting)**
 
 -   Announcements / Reminders
     -   If you're attending any event/conference please add the event
@@ -3216,23 +2981,23 @@ Come back to AIs at last, try new order of agenda\
     -   Use the following etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-**Wednesday, 11 May 2016 1200UTC (moderator: kshlm)**\
-**Logs**\
+
+**Wednesday, 11 May 2016 1200UTC (moderator: kshlm)**
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-05-11/weekly_community_meeting_11may2016.2016-05-11-12.07.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-05-11/weekly_community_meeting_11may2016.2016-05-11-12.07.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-05-11/weekly_community_meeting_11may2016.2016-05-11-12.07.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-05-11/weekly_community_meeting_11may2016.2016-05-11-12.07.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-05-11/weekly_community_meeting_11may2016.2016-05-11-12.07.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-05-11/weekly_community_meeting_11may2016.2016-05-11-12.07.log.html>
+
+**Host for next week (DON'T FORGET)**
 
 -   Next weeks meeting host?
     -   rastar
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kshlm & csim to set up faux/pseudo user email for gerrit, bugzilla,
     github
@@ -3256,8 +3021,8 @@ Log:
 -   kshlm to check with reported of 3.6 leaks on backport need
     -   Not done
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.12>
@@ -3268,8 +3033,8 @@ Log:
 -   Release manager for 3.7.12: 
     -   Need to pick a release-manager
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -3278,8 +3043,8 @@ Log:
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.10: rabhat (need backup here)
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.9>
@@ -3289,31 +3054,31 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.10: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Targetted for May/Jun 2016
 -   Planned RC1 for later this week
 -   Maintainer: Niels de Vos
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Proposal: Add Samba and Ganesha as topics to the general meeting
     agenda - jdarcy
     -   Agreed
     -   +1 from kkeithley, kshlm, ndevos
 
-\
-**Recurring topics (topics that need to be handled every meeting)**\
+
+**Recurring topics (topics that need to be handled every meeting)**
 
 -   Announcements / Reminders
     -   If you're attending any event/conference please add the event
@@ -3324,27 +3089,27 @@ Log:
     -   Use the following etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-**Wednesday, 4 May 2016 1200UTC (moderator: rastar)**\
-**Logs**\
+
+
+**Wednesday, 4 May 2016 1200UTC (moderator: rastar)**
+**Logs**
 15:09 &lt; zodbot&gt; Meeting ended Wed May  4 13:09:20 2016 UTC.
-Information about MeetBot at <http://wiki.debian.org/MeetBot> .\
+Information about MeetBot at <http://wiki.debian.org/MeetBot> .
 15:09 &lt; zodbot&gt; Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-05-04/weekly_community_meeting_4th_may_2016.2016-05-04-12.01.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-05-04/weekly_community_meeting_4th_may_2016.2016-05-04-12.01.html>
 15:09 &lt; zodbot&gt; Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-05-04/weekly_community_meeting_4th_may_2016.2016-05-04-12.01.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-05-04/weekly_community_meeting_4th_may_2016.2016-05-04-12.01.txt>
 15:09 &lt; zodbot&gt; Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-05-04/weekly_community_meeting_4th_may_2016.2016-05-04-12.01.log.html>\
-\
-\
-**Host for next week (DON'T FORGET)**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-05-04/weekly_community_meeting_4th_may_2016.2016-05-04-12.01.log.html>
+
+
+**Host for next week (DON'T FORGET)**
 
 -   Next weeks meeting host?
     -   rastar
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kshlm & csim to set up faux/pseudo user email for gerrit, bugzilla,
     github
@@ -3358,8 +3123,8 @@ Information about MeetBot at <http://wiki.debian.org/MeetBot> .\
 -   hagarth will start a discussion on his release-management strategy
 -   kshlm to check with reported of 3.6 leaks on backport need
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.12>
@@ -3370,8 +3135,8 @@ Information about MeetBot at <http://wiki.debian.org/MeetBot> .\
 -   Release manager for 3.7.12: 
     -   Need to pick a release-manager
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -3380,8 +3145,8 @@ Information about MeetBot at <http://wiki.debian.org/MeetBot> .\
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.10: rabhat (need backup here)
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.9>
@@ -3391,30 +3156,30 @@ Information about MeetBot at <http://wiki.debian.org/MeetBot> .\
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.10: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Targetted for May/Jun 2016
 -   Feature Freeze: April 30 2016
 -   Maintainer: Niels de Vos
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   looking out for maintainers for changelog xlator - will mail devel
     list too (overclk)
 -   Show and Tell session for Gluster 4.0 (atinm)
 
-\
-**Recurring topics (topics that need to be handled every meeting)**\
+
+**Recurring topics (topics that need to be handled every meeting)**
 
 -   Announcements / Reminders
     -   If you're attending any event/conference please add the event
@@ -3425,25 +3190,25 @@ Information about MeetBot at <http://wiki.debian.org/MeetBot> .\
     -   Use the following etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-\
- **Wednesday, 27 April 2016 1200UTC (moderator: kshlm)**\
-**Logs**\
+
+
+
+ **Wednesday, 27 April 2016 1200UTC (moderator: kshlm)**
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-04-27/weekly_community_meeting_27apr2016.2016-04-27-12.02.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-04-27/weekly_community_meeting_27apr2016.2016-04-27-12.02.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-04-27/weekly_community_meeting_27apr2016.2016-04-27-12.02.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-04-27/weekly_community_meeting_27apr2016.2016-04-27-12.02.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-04-27/weekly_community_meeting_27apr2016.2016-04-27-12.02.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-04-27/weekly_community_meeting_27apr2016.2016-04-27-12.02.log.html>
+
+**Host for next week (DON'T FORGET)**
 
 -   Next weeks meeting host?
     -   rastar
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kshlm & csim to set up faux/pseudo user email for gerrit, bugzilla,
     github
@@ -3459,8 +3224,8 @@ Log:
     -   Will nag for one more week
 -   amye to check on some blog posts being distorted on blog.gluster.org
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.12>
@@ -3471,8 +3236,8 @@ Log:
 -   Release manager for 3.7.12: 
     -   Need to pick a release-manager
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -3481,8 +3246,8 @@ Log:
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.10: rabhat (need backup here)
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.9>
@@ -3492,26 +3257,26 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.10: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Targetted for May/Jun 2016
 -   Feature Freeze: April 30 2016
 -   Maintainer: Niels de Vos
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**Open Floor**\
-??? &lt;your topic here&gt;\
-\
-**Recurring topics (topics that need to be handled every meeting)**\
+
+**Open Floor**
+??? &lt;your topic here&gt;
+
+**Recurring topics (topics that need to be handled every meeting)**
 
 -   Announcements / Reminders
     -   If you're attending any event/conference please add the event
@@ -3522,10 +3287,10 @@ Log:
     -   Use the following etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-**Wednesday, 20 April 2016 1200UTC (moderator: rastar)**\
-**Logs**\
+
+
+**Wednesday, 20 April 2016 1200UTC (moderator: rastar)**
+**Logs**
 
 -   Minutes:
     <https://meetbot.fedoraproject.org/gluster-meeting/2016-04-20/gluster_community_meeting_20-apr-2016.2016-04-20-12.01.html>
@@ -3534,15 +3299,15 @@ Log:
 -   Log:
     <https://meetbot.fedoraproject.org/gluster-meeting/2016-04-20/gluster_community_meeting_20-apr-2016.2016-04-20-12.01.log.html>
 
-\
-\
-**Host for next week (DON'T FORGET)**\
+
+
+**Host for next week (DON'T FORGET)**
 
 -   Next weeks meeting host?
     -   rastar
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kshlm & csim to set up faux/pseudo user email for gerrit, bugzilla,
     github
@@ -3555,9 +3320,9 @@ Log:
 -   jdarcy will get more technical and community leads to participate in
     the weekly meeting
     -   moved to next week
--   \
+-   
 
-**GlusterFS 3.7**\
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.11>
@@ -3567,8 +3332,8 @@ Log:
 -   Next release target: approx. 30th of each month
 -   Release manager for 3.7.11: kshlm
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -3577,8 +3342,8 @@ Log:
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.10: rabhat (need backup here)
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.9>
@@ -3588,26 +3353,26 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.10: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Targetted for May/Jun 2016
 -   Feature Freeze: April 30 2016
 -   Maintainer: Niels de Vos
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**Open Floor**\
-??? &lt;your topic here&gt;\
-\
-**Recurring topics (topics that need to be handled every meeting)**\
+
+**Open Floor**
+??? &lt;your topic here&gt;
+
+**Recurring topics (topics that need to be handled every meeting)**
 
 -   Announcements / Reminders
     -   If you're attending any event/conference please add the event
@@ -3618,9 +3383,9 @@ Log:
     -   Use the following etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-**Wednesday, 13 April 2016 1200UTC (moderator: kshlm)**\
-**Logs:**\
+
+**Wednesday, 13 April 2016 1200UTC (moderator: kshlm)**
+**Logs:**
 
 -   Minutes:
     <https://meetbot.fedoraproject.org/gluster-meeting/2016-04-13/gluster_community_meeting_13-apr-2016.2016-04-13-12.06.html>
@@ -3629,14 +3394,14 @@ Log:
 -   Log:
     <https://meetbot.fedoraproject.org/gluster-meeting/2016-04-13/gluster_community_meeting_13-apr-2016.2016-04-13-12.06.log.html>
 
-\
-**Host for next week (DON'T FORGET)**\
+
+**Host for next week (DON'T FORGET)**
 
 -   Next weeks meeting host?
     -   rastar
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kshlm & csim to set up faux/pseudo user email for gerrit, bugzilla,
     github
@@ -3650,8 +3415,8 @@ Log:
 -   ndevos to send out 3.5.9 announcement
 -   ndevos to update events page re: Incontro DevOps
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.11>
@@ -3661,8 +3426,8 @@ Log:
 -   Next release target: approx. 30th of each month
 -   Release manager for 3.7.11: kshlm
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -3671,8 +3436,8 @@ Log:
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.10: rabhat (need backup here)
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.9>
@@ -3682,28 +3447,28 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.10: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Targetted for May/Jun 2016
 -   Feature Freeze: April 30 2016
 -   Maintainer: Niels de Vos
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   ??? &lt;your topic here&gt;
 
-\
-**Recurring topics (topics that need to be handled every meeting)**\
+
+**Recurring topics (topics that need to be handled every meeting)**
 
 -   Announcements / Reminders
     -   If you're attending any event/conference please add the event
@@ -3714,37 +3479,37 @@ Log:
     -   Use the following etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-**Wednesday, 6th April 2016 1200UTC (moderator: kkeithley)**\
+
+
+**Wednesday, 6th April 2016 1200UTC (moderator: kkeithley)**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-04-06/gluster_community_weekly_meeting.2016-04-06-12.00.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-04-06/gluster_community_weekly_meeting.2016-04-06-12.00.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-04-06/gluster_community_weekly_meeting.2016-04-06-12.00.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-04-06/gluster_community_weekly_meeting.2016-04-06-12.00.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-04-06/gluster_community_weekly_meeting.2016-04-06-12.00.log.html>\
-\
-**Host for next week (DON'T FORGET)**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-04-06/gluster_community_weekly_meeting.2016-04-06-12.00.log.html>
 
--   Next weeks meeting host?\\
+**Host for next week (DON'T FORGET)**
 
-\
-**Last weeks AIs**\
+-   Next weeks meeting host?\
+
+
+**Last weeks AIs**
 
 -   kkeithley to send a mail about using sanity checker tools in the
     codebase
 -   kshlm & csim to set up faux/pseudo user email for gerrit, bugzilla,
     github
--   msvbhat to announce DiSTAF HOWTO on mailing lists\\
--   msvbhat to add links to DiSTAF on the dev workflow page.\\
+-   msvbhat to announce DiSTAF HOWTO on mailing lists\
+-   msvbhat to add links to DiSTAF on the dev workflow page.\
 -   jdarcy to share his notes from his Bangalore discussions with the
     community
 -   jdarcy to follow up on 3.6-maintainer situation
 -   ndevos to send out 3.5.9 announcement
 -   ndevos to update events page re: Incontro DevOps
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.10>
@@ -3756,8 +3521,8 @@ Log:
     -   hagarth requested for a little more help
     -   still sorting out some RPC patches
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -3766,8 +3531,8 @@ Log:
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.10: rabhat (need backup here)
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.9>
@@ -3777,27 +3542,27 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.9: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Targetted for May/Jun 2016
 -   Maintainer: Niels de Vos
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   ??? &lt;your topic here&gt;
 
-\
-**Recurring topics (topics that need to be handled every meeting)**\
+
+**Recurring topics (topics that need to be handled every meeting)**
 
 -   Announcements / Reminders
     -   If you're attending any event/conference please add the event
@@ -3808,8 +3573,8 @@ Log:
     -   Use the following etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-**Wednesday, 30th March 2016 1200UTC (moderator: jdarcy)**\
+
+**Wednesday, 30th March 2016 1200UTC (moderator: jdarcy)**
 
 -   Minutes:
     <https://meetbot.fedoraproject.org/gluster-meeting/2016-03-30/gluster_community_weekly_meeting.2016-03-30-12.02.html>
@@ -3818,14 +3583,14 @@ Log:
 -   Log:
     <https://meetbot.fedoraproject.org/gluster-meeting/2016-03-30/gluster_community_weekly_meeting.2016-03-30-12.02.log.html>
 
-\
-**Host for next week (DONT FORGET)**\
+
+**Host for next week (DONT FORGET)**
 
 -   Next weeks meeting host?
     -   kshlm
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kkeithley to send a mail about using sanity checker tools in the
     codebase
@@ -3847,8 +3612,8 @@ Log:
 -   kshlm to ask rabhat for an update on 3.6.10
     -   done
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.10>
@@ -3860,8 +3625,8 @@ Log:
     -   hagarth requested for a little more help
     -   still sorting out some RPC patches
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -3870,8 +3635,8 @@ Log:
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.10: rabhat (need backup here)
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.9>
@@ -3881,32 +3646,32 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.9: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Targetted for May/Jun 2016
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 -   txn framework submitted by kshlm
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Should we continue with rotating times?
 -   Maintainer for 3.6, as rabhat has been occupied by other things
 -   Why aren't more maintainers attending the meeting?
 -   ??? &lt;your topic here&gt;
--   \
+-   
 
-\
-\
-**Recurring topics (topics that need to be handled every meeting)**\
+
+
+**Recurring topics (topics that need to be handled every meeting)**
 
 -   Announcements / Reminders
     -   If you're attending any event/conference please add the event
@@ -3917,23 +3682,23 @@ Log:
     -   Use the following etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-**Wednesday, 23rd March 2016 1500UTC (moderator: kshlm)**\
-**Logs**\
+
+
+**Wednesday, 23rd March 2016 1500UTC (moderator: kshlm)**
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-23/weekly_community_meeting.2016-03-23-15.01.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-23/weekly_community_meeting.2016-03-23-15.01.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-23/weekly_community_meeting.2016-03-23-15.01.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-23/weekly_community_meeting.2016-03-23-15.01.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-23/weekly_community_meeting.2016-03-23-15.01.log.html>\
-\
-**Host for next week (DONT FORGET)**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-23/weekly_community_meeting.2016-03-23-15.01.log.html>
+
+**Host for next week (DONT FORGET)**
 
 -   Next weeks meeting host?
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kkeithley to send a mail about using sanity checker tools in the
     codebase
@@ -3955,9 +3720,9 @@ Log:
 -   ndevos to reach out to packagers about 3.5.9 packaging
     -   Not done
 
-\
-\
-**GlusterFS 3.7**\
+
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.9>
@@ -3967,8 +3732,8 @@ Log:
 -   Next release target: approx. 30th of each month
 -   Release manager for 3.7.9: hagarth
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -3977,8 +3742,8 @@ Log:
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.10: rabhat
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.9>
@@ -3988,28 +3753,28 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.9: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Targetted for May/Jun 2016
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   ??? &lt;your topic here&gt;
 -   ANNOUNCEMENT: Next weeks meeting 30/Mar/2016 will be held
     at 1200UTC.
 
-\
-**Recurring topics (topics that need to be handled every meeting)**\
+
+**Recurring topics (topics that need to be handled every meeting)**
 
 -   Announcements / Reminders
     -   If you're attending any event/conference please add the event
@@ -4020,24 +3785,24 @@ Log:
     -   Use the following etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-**Wednesday, 16th March 2016 1200UTC (moderator: kshlm)**\
-**Logs**\
+
+
+**Wednesday, 16th March 2016 1200UTC (moderator: kshlm)**
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-16/gluster_community_meeting.2016-03-16-12.06.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-16/gluster_community_meeting.2016-03-16-12.06.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-16/gluster_community_meeting.2016-03-16-12.06.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-16/gluster_community_meeting.2016-03-16-12.06.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-16/gluster_community_meeting.2016-03-16-12.06.log.html>\
-\
-**Host for next week (DONT FORGET)**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-16/gluster_community_meeting.2016-03-16-12.06.log.html>
+
+**Host for next week (DONT FORGET)**
 
 -   Next weeks meeting host?
 
-\
-\
-**Last weeks AIs**\
+
+
+**Last weeks AIs**
 
 -   kkeithley to send a mail about using sanity checker tools in the
     codebase
@@ -4053,8 +3818,8 @@ Log:
 -   rabhat to open a 3.6.10 tracker and close the .9 tracker, kshlm will
     ping him to do it.
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.9>
@@ -4063,8 +3828,8 @@ Log:
 -   Next release target: approx. 30th of each month
 -   Release manager for 3.7.9: hagarth
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.10> 
@@ -4073,8 +3838,8 @@ Log:
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.10: rabhat
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.9>
@@ -4084,28 +3849,28 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.9: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   Targetted for May/Jun 2016
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   ??? &lt;your topic here&gt;
 -   ANNOUNCEMENT: Next weeks meeting 23/Mar/2016 will be held
     at 1500UTC.
 
-\
-**Recurring topics (topics that need to be handled every meeting)**\
+
+**Recurring topics (topics that need to be handled every meeting)**
 
 -   Announcements / Reminders
     -   If you're attending any event/conference please add the event
@@ -4116,24 +3881,24 @@ Log:
     -   Use the following etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-\
-**Wednesday, 9th March 2016 1500UTC (moderator: kshlm)**\
-**Logs**\
+
+
+
+**Wednesday, 9th March 2016 1500UTC (moderator: kshlm)**
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-09/weekly_gluster_community_meeting_09-mar-2016.2016-03-09-15.01.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-09/weekly_gluster_community_meeting_09-mar-2016.2016-03-09-15.01.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-09/weekly_gluster_community_meeting_09-mar-2016.2016-03-09-15.01.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-09/weekly_gluster_community_meeting_09-mar-2016.2016-03-09-15.01.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-09/weekly_gluster_community_meeting_09-mar-2016.2016-03-09-15.01.log.html>\
-\
-**Host for next week**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-03-09/weekly_gluster_community_meeting_09-mar-2016.2016-03-09-15.01.log.html>
+
+**Host for next week**
 
 -   Next weeks meeting host?
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   kkeithley to send a mail about using sanity checker tools in the
     codebase
@@ -4168,8 +3933,8 @@ Log:
     -   Need to send PRs to update the doc
     -   overclk will send 1st PR
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.9>
@@ -4182,8 +3947,8 @@ Log:
     -   Could not be tagged as 2-3 crucial patches aren't merged yet
     -   New target is end of week (11th/12th March)
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.9>
@@ -4195,8 +3960,8 @@ Log:
     -   Bugzilla cleanup still to be done
     -   New tracker needs to be opened
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.9>
@@ -4207,27 +3972,27 @@ Log:
 -   Maintainer for 3.5.9: Niels de Vos
     -   3.5.8 announced on 3rd March
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   ??? &lt;your topic here&gt;
 -   ANNOUNCEMENT: Next weeks meeting 16/Mar/2016 will be held
     at 1200UTC.
 
-\
-**Recurring topics (topics that need to be handled every meeting)**\
+
+**Recurring topics (topics that need to be handled every meeting)**
 
 -   Announcements / Reminders
     -   If you're attending any event/conference please add the event
@@ -4238,11 +4003,11 @@ Log:
     -   Use the following etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-\
-**Wednesday, 2nd March 2016 (moderator: kshlm)**\
-**Logs**\
+
+
+
+**Wednesday, 2nd March 2016 (moderator: kshlm)**
+**Logs**
 
 -   Minutes:
     <https://meetbot.fedoraproject.org/gluster-meeting/2016-03-02/gluster_community_weekly_meeting_02-mar-2016.2016-03-02-12.00.html>
@@ -4251,8 +4016,8 @@ Log:
 -   Log:
     <https://meetbot.fedoraproject.org/gluster-meeting/2016-03-02/gluster_community_weekly_meeting_02-mar-2016.2016-03-02-12.00.log.html>
 
-\
-**Last weeks AIs**\
+
+**Last weeks AIs**
 
 -   aravindavk to add Gluster Eventing & REST API support in 3.8 roadmap
     -   Done
@@ -4283,10 +4048,10 @@ Log:
     -   <http://thread.gmane.org/gmane.comp.file-systems.gluster.maintainers/437>
 -   ndevos to announce 3.5.8 availability later this week
     -   Was waiting for DEBs. RPMs already built.
-    -   \
+    -   
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.7> needs
@@ -4299,8 +4064,8 @@ Log:
     -   Not tagged in time
     -   hagarth out sick
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.9>
@@ -4311,8 +4076,8 @@ Log:
     -   Release tagged
     -   Announcement pending packages
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.8>
@@ -4324,20 +4089,20 @@ Log:
     -   Announcement to be done
     -   No urgently required changes for 3.5.9 yet.
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   ??? &lt;your topic here&gt;
 -   overclk: MAINTAINER addition -
@@ -4346,8 +4111,8 @@ Log:
 -   ANNOUNCEMENT: Next weeks meeting (and the one on 25th) will be held
     at 1500UTC.
 
-\
-**Recurring topics (topics that need to be handled every meeting)**\
+
+**Recurring topics (topics that need to be handled every meeting)**
 
 -   Next weeks meeting host?
     -   kshlm
@@ -4360,18 +4125,18 @@ Log:
     -   Use the following etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-**Wednesday, 24th February 2016 (moderator: atinm)**\
-**Logs**\
+
+
+**Wednesday, 24th February 2016 (moderator: atinm)**
+**Logs**
 Minutes:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-02-24/gluster_community_weekly_meeting.2016-02-24-12.00.html>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-02-24/gluster_community_weekly_meeting.2016-02-24-12.00.html>
 Minutes (text):
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-02-24/gluster_community_weekly_meeting.2016-02-24-12.00.txt>\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-02-24/gluster_community_weekly_meeting.2016-02-24-12.00.txt>
 Log:
-<https://meetbot.fedoraproject.org/gluster-meeting/2016-02-24/gluster_community_weekly_meeting.2016-02-24-12.00.log.html>\
-\
-**Last weeks AIs**\
+<https://meetbot.fedoraproject.org/gluster-meeting/2016-02-24/gluster_community_weekly_meeting.2016-02-24-12.00.log.html>
+
+**Last weeks AIs**
 
 -   ndevos to send out a reminder to the maintainers about more actively
     enforcing backports of bugfixes
@@ -4391,8 +4156,8 @@ Log:
 -   kshlm to ping rabhat for an update on 3.6.9
     -   Done
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.7> needs
@@ -4403,8 +4168,8 @@ Log:
 -   Next release target: approx. 30th of each month
 -   Release manager for 3.7.9: raghug
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.9>
@@ -4413,8 +4178,8 @@ Log:
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.9: rabhat?
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.8>
@@ -4424,25 +4189,25 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.8: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   ??? &lt;your topic here&gt;
 
-\
-**Recurring topics (topics that need to be handled every meeting)**\
+
+**Recurring topics (topics that need to be handled every meeting)**
 
 -   Next weeks meeting host? &lt;josferna&gt;
 -   Announcements / Reminders
@@ -4454,18 +4219,18 @@ Log:
     -   Use the following etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-**Wednesday, 17th February 2016 (moderator: kshlm)**\
-**Logs**\
+
+
+**Wednesday, 17th February 2016 (moderator: kshlm)**
+**Logs**
 Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2016-02-17/weekly_gluster_community_meeting_-_1722016.2016-02-17-12.00.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2016-02-17/weekly_gluster_community_meeting_-_1722016.2016-02-17-12.00.html>
 Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2016-02-17/weekly_gluster_community_meeting_-_1722016.2016-02-17-12.00.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2016-02-17/weekly_gluster_community_meeting_-_1722016.2016-02-17-12.00.txt>
 Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2016-02-17/weekly_gluster_community_meeting_-_1722016.2016-02-17-12.00.log.html>\
-\
-**Last weeks AIs**\
+<http://meetbot.fedoraproject.org/gluster-meeting/2016-02-17/weekly_gluster_community_meeting_-_1722016.2016-02-17-12.00.log.html>
+
+**Last weeks AIs**
 
 -   ndevos to send out a reminder to the maintainers about more actively
     enforcing backports of bugfixes
@@ -4491,9 +4256,9 @@ Log:
     hosting community meetings.
     -   atinm will collaborate with hagarth to get this done
 
-\
-\
-**GlusterFS 3.7**\
+
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.7> needs
@@ -4509,8 +4274,8 @@ Log:
 -   raghug volunteered to release 3.7.9
     -   3.7.9 will be released on schedule, end of february.
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.9>
@@ -4521,8 +4286,8 @@ Log:
     -   .9 was scheduled for this weekend
     -   kshlm will ping rabhat for an update
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.8>
@@ -4535,18 +4300,18 @@ Log:
     -   3.5.8 has been tagged on 16th feb
     -   Announcement is pending debs being built
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 -   seek() support merged into master
     -   ndevos will update on the remaining todos
 
-\
-\
-**GlusterFS 4.0**\
+
+
+**GlusterFS 4.0**
 Tracker:
-<https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>\
+<https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
     -   GD2
@@ -4564,18 +4329,18 @@ Tracker:
         -   aravindavk has updated the Eventing spec under review in
             gluster-specs
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   ??? &lt;your topic here&gt;
 
-\
+
 
 -   Next weeks meeting host? 
     -   atinm - via unapposed after meeting votes. (2 FOR
         (kshlm, ndevos) 0 AGAINST)
 
-\
+
 
 -   Announcements
     -   Weekly reminder to announce Gluster attendance of events:
@@ -4585,11 +4350,11 @@ Tracker:
     -   Etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-\
-**Wednesday, 10th February 2016 (moderator: kshlm)**\
-**Logs:**\
+
+
+
+**Wednesday, 10th February 2016 (moderator: kshlm)**
+**Logs:**
 
 -   Minutes:
     <http://meetbot.fedoraproject.org/gluster-meeting/2016-02-10/weekly_gluster_community_meeting.2016-02-10-12.01.html>
@@ -4598,8 +4363,8 @@ Tracker:
 -   Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2016-02-10/weekly_gluster_community_meeting.2016-02-10-12.01.log.html>
 
-    \
-**AIs from last meeting**\
+    
+**AIs from last meeting**
 
 -   ndevos to send out a reminder to the maintainers about more actively
     enforcing backports of bugfixes
@@ -4637,8 +4402,8 @@ Tracker:
 -   Humble will try to fix the search results on RTD
     -   Next week
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.7> needs
@@ -4652,8 +4417,8 @@ Tracker:
         -   3.7.8 tagged
         -   Release announcement to be done, kshlm volunteered
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.9>
@@ -4662,8 +4427,8 @@ Tracker:
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.8: rabhat/kshlm
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.8>
@@ -4674,31 +4439,31 @@ Tracker:
 -   Maintainer for 3.5.8: Niels de Vos
 -   3.5.8 was on track for 10th Feb, 2016
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
     -   Seek() merged into master. ndevos will update about tasks still
         to be done
 
-\
-\
-**GlusterFS 4.0**\
+
+
+**GlusterFS 4.0**
 Tracker:
-<https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>\
+<https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
 -   4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
-    -   \
--   \
+    -   
+-   
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Gerrit/Jenkins migration on Friday 12th Feb, 2016 -
     <http://thread.gmane.org/gmane.comp.file-systems.gluster.infra/901>
 -   ??? &lt;your topic here&gt;
 
-\
+
 
 -   Next weeks meeting host? 
 -   Announcements
@@ -4709,43 +4474,43 @@ Tracker:
     -   Etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-**Wednesday, 3rd February 2016 (moderator:kshlm)**\
-\
-**Logs:**\
+
+
+**Wednesday, 3rd February 2016 (moderator:kshlm)**
+
+**Logs:**
 Minutes:
-<https://meetbot-raw.fedoraproject.org/gluster-meeting/2016-02-03/gluster_community_weekly_meeting.2016-02-03-18.00.html>\
+<https://meetbot-raw.fedoraproject.org/gluster-meeting/2016-02-03/gluster_community_weekly_meeting.2016-02-03-18.00.html>
 Minutes (text):
-<https://meetbot-raw.fedoraproject.org/gluster-meeting/2016-02-03/gluster_community_weekly_meeting.2016-02-03-18.00.txt>\
+<https://meetbot-raw.fedoraproject.org/gluster-meeting/2016-02-03/gluster_community_weekly_meeting.2016-02-03-18.00.txt>
 Log:
-<https://meetbot-raw.fedoraproject.org/gluster-meeting/2016-02-03/gluster_community_weekly_meeting.2016-02-03-18.00.log.html>\
-\
-**AIs from last meeting**\
+<https://meetbot-raw.fedoraproject.org/gluster-meeting/2016-02-03/gluster_community_weekly_meeting.2016-02-03-18.00.log.html>
+
+**AIs from last meeting**
 \* ndevos to send out a reminder to the maintainers about more actively
-enforcing backports of bugfixes\
+enforcing backports of bugfixes
 
 -   - next week
 
 \* kshlm & csim to set up faux/pseudo user email for gerrit, bugzilla,
-github\
+github
 
 -   - next week
 
 \* rastar and msvbhat to consolidate and publish testing matrix on
-gluster.org in two weeks time, amye can help\
+gluster.org in two weeks time, amye can help
 
 -   - next week
 
 \* kkeithley to send a mail about using sanity checker tools in the
-codebase\
+codebase
 
 -   - two weeks from now
 
-\* atinm to talk to kshlm on announcing 3.6.8 - Done\
-\
-\
-**GlusterFS 3.7**\
+\* atinm to talk to kshlm on announcing 3.6.8 - Done
+
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.7>
@@ -4759,8 +4524,8 @@ codebase\
 -     \* 3.7.7 will be release once all the blocker patches pass NetBSD
 -       regression runs and are merged  (atinm, 12:18:32)
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.8>
@@ -4774,8 +4539,8 @@ codebase\
 -       12:20:26)
 -     \* 3.6.9 is planned on 20th Jan 2016  (atinm, 12:21:30)
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.8>
@@ -4786,27 +4551,27 @@ codebase\
 -   Maintainer for 3.5.8: Niels de Vos
 -   3.5.8 will be released by end of this week  (atinm, 12:24:24)
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-\
-**GlusterFS 4.0**\
+
+
+**GlusterFS 4.0**
 Tracker:
-<https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>\
+<https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
   \* ACTION: atinm to move all the design docs of GD2 to
-glusterfs-specs\
-    (atinm, 12:37:01)\
-  \* 4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>\
-    (atinm, 12:38:34)\
-**Open Floor**\
+glusterfs-specs
+    (atinm, 12:37:01)
+  \* 4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
+    (atinm, 12:38:34)
+**Open Floor**
 
 -   Why is the community meeting so silent?
 -   Next weeks meeting host - kshlm
 
-\
+
 
 -   Announcements
     -   Weekly reminder to announce Gluster attendance of events:
@@ -4816,35 +4581,35 @@ glusterfs-specs\
     -   Etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-\
-\
-**Wednesday, 27th January 2016 (moderator:?)**\
-\
-**Logs:**\
+
+
+
+
+**Wednesday, 27th January 2016 (moderator:?)**
+
+**Logs:**
 Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-27/gluster_community_weekly_meeting.2016-01-27-12.00.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-27/gluster_community_weekly_meeting.2016-01-27-12.00.html>
 Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-27/gluster_community_weekly_meeting.2016-01-27-12.00.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-27/gluster_community_weekly_meeting.2016-01-27-12.00.txt>
 Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-27/gluster_community_weekly_meeting.2016-01-27-12.00.log.html>\
-\
-**AIs from last meeting**\
+<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-27/gluster_community_weekly_meeting.2016-01-27-12.00.log.html>
+
+**AIs from last meeting**
 \* ndevos to send out a reminder to the maintainers about more actively
-enforcing backports of bugfixes (this year)\
+enforcing backports of bugfixes (this year)
 \* kshlm & csim to set up faux/pseudo user email for gerrit, bugzilla, 
-github (after csim comes back on 4th Jan)\
+github (after csim comes back on 4th Jan)
 \* rastar and msvbhat to consolidate and publish testing matrix on
-gluster.org. amye can help post Jan 1\
+gluster.org. amye can help post Jan 1
 \* kkeithley to send a mail about using sanity checker tools in the
-codebase\
-\* kshlm to write up a README for glusterfs-specs\
-\* kshlm to announce the availability of 3.6.8\
-\* atinm to move all the design docs of GD2 to glusterfs-specs\
-\
-\
-**GlusterFS 3.7**\
+codebase
+\* kshlm to write up a README for glusterfs-specs
+\* kshlm to announce the availability of 3.6.8
+\* atinm to move all the design docs of GD2 to glusterfs-specs
+
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.7>
@@ -4858,8 +4623,8 @@ codebase\
 -     \* 3.7.7 will be release once all the blocker patches pass NetBSD
 -       regression runs and are merged  (atinm, 12:18:32)
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.8>
@@ -4873,8 +4638,8 @@ codebase\
 -       12:20:26)
 -     \* 3.6.9 is planned on 20th Jan 2016  (atinm, 12:21:30)
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.8>
@@ -4885,22 +4650,22 @@ codebase\
 -   Maintainer for 3.5.8: Niels de Vos
 -   3.5.8 will be released by end of this week  (atinm, 12:24:24)
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-\
-**GlusterFS 4.0**\
+
+
+**GlusterFS 4.0**
 Tracker:
-<https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>\
+<https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
   \* ACTION: atinm to move all the design docs of GD2 to
-glusterfs-specs\
-    (atinm, 12:37:01)\
-  \* 4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>\
-    (atinm, 12:38:34)\
-**Open Floor**\
+glusterfs-specs
+    (atinm, 12:37:01)
+  \* 4.0 roadmap page :<https://www.gluster.org/community/roadmap/4.0/>
+    (atinm, 12:38:34)
+**Open Floor**
 
 -   (add your topic here)
 -   Fedora 24 will ship with Python3 as default. GA is May. What is our
@@ -4923,21 +4688,21 @@ glusterfs-specs\
     -   Etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-\
-\
-**Wednesday, 13th January 2016 (moderator: atinm)**\
-\
-**Logs:**\
+
+
+
+
+**Wednesday, 13th January 2016 (moderator: atinm)**
+
+**Logs:**
 Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-13/gluster_community_weekly_meeting.2016-01-13-12.00.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-13/gluster_community_weekly_meeting.2016-01-13-12.00.html>
 Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-13/gluster_community_weekly_meeting.2016-01-13-12.00.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-13/gluster_community_weekly_meeting.2016-01-13-12.00.txt>
 Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-13/gluster_community_weekly_meeting.2016-01-13-12.00.log.html>\
-\
-**AIs from last meeting**\
+<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-13/gluster_community_weekly_meeting.2016-01-13-12.00.log.html>
+
+**AIs from last meeting**
 
 -   ndevos to send out a reminder to the maintainers about more actively
     enforcing backports of bugfixes (this year) - carried forward
@@ -4951,9 +4716,9 @@ Log:
     merge strategies to the maintainers list - Done
 -   kshlm to write up a README for glusterfs-specs.
 
-\
-\
-**GlusterFS 3.7**\
+
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.7>
@@ -4962,8 +4727,8 @@ Log:
 -   Next release target: approx. 30th of each month
 -   Release Manager for 3.7.7: pranithk
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.8>
@@ -4972,8 +4737,8 @@ Log:
 -   Target next release: approx. 20th of each month (26th this time)
 -   Maintainer for 3.6.8: kshlm
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.8>
@@ -4983,18 +4748,18 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.8: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-\
-**GlusterFS 4.0**\
+
+
+**GlusterFS 4.0**
 Tracker:
-<https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>\
-\
-**Open Floor**\
+<https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
+
+**Open Floor**
 
 -   (add your topic here)
 -   Announcements
@@ -5005,21 +4770,21 @@ Tracker:
     -   Etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-\
+
+
+
 **Wednesday, ~~30th Decmber 2015~~ 6th January 2016 (moderator:
-kshlm)**\
-\
-**Logs:**\
+kshlm)**
+
+**Logs:**
 Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-06/weekly_gluster_community_meeting.2016-01-06-12.03.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-06/weekly_gluster_community_meeting.2016-01-06-12.03.html>
 Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-06/weekly_gluster_community_meeting.2016-01-06-12.03.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-06/weekly_gluster_community_meeting.2016-01-06-12.03.txt>
 Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-06/weekly_gluster_community_meeting.2016-01-06-12.03.log.html>\
-\
-**AIs from last week**\
+<http://meetbot.fedoraproject.org/gluster-meeting/2016-01-06/weekly_gluster_community_meeting.2016-01-06-12.03.log.html>
+
+**AIs from last week**
 
 -   ndevos to send out a reminder to the maintainers about more actively
     enforcing backports of bugfixes (next year)
@@ -5052,9 +4817,9 @@ Log:
     -   Done.
     -   More information would be helpful
 
-\
-\
-**GlusterFS 3.7**\
+
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.7>
@@ -5063,8 +4828,8 @@ Log:
 -   Next release target: approx. 30th of each month
 -   Release Manager for 3.7.7: pranithk
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.8>
@@ -5075,8 +4840,8 @@ Log:
     -   3.6.8 tagged on 6th Jan.
     -   Release announcement pending
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.8>
@@ -5086,18 +4851,18 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.8: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-\
-**GlusterFS 4.0**\
+
+
+**GlusterFS 4.0**
 Tracker:
-<https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>\
-\
-**Open Floor**\
+<https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
+
+**Open Floor**
 
 -   (add your topic here)
 -   Announcements
@@ -5108,22 +4873,22 @@ Tracker:
     -   Etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-\
-\
-**Wednesday, 23 December 2015 (moderator: kshlm):**\
-\
-**Logs:**\
+
+
+
+
+**Wednesday, 23 December 2015 (moderator: kshlm):**
+
+**Logs:**
 Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-23/gluster_weekly_community_meeting_23-12-2015.2015-12-23-12.01.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-23/gluster_weekly_community_meeting_23-12-2015.2015-12-23-12.01.html>
 Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-23/gluster_weekly_community_meeting_23-12-2015.2015-12-23-12.01.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-23/gluster_weekly_community_meeting_23-12-2015.2015-12-23-12.01.txt>
 Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-23/gluster_weekly_community_meeting_23-12-2015.2015-12-23-12.01.log.html>\
-\
-\
-**AIs from last week**\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-23/gluster_weekly_community_meeting_23-12-2015.2015-12-23-12.01.log.html>
+
+
+**AIs from last week**
 
 -   ndevos to send out a reminder to the maintainers about more actively
     enforcing backports of bugfixes
@@ -5156,9 +4921,9 @@ Log:
     merge strategies to the maintainers list
     -   Not done, carried forward
 
-\
-\
-**GlusterFS 3.7**\
+
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.7>
@@ -5169,8 +4934,8 @@ Log:
     -   hagarth will volunteer someone if no one volunteers
         -   pranithk is the release-manager
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.8>
@@ -5181,8 +4946,8 @@ Log:
     -   kshlm will manage 3.6.8
     -   3.6.8 has slipped schedule, and retargetted to 26th.
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.8>
@@ -5192,20 +4957,20 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.8: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-\
-**GlusterFS 4.0**\
+
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -5219,25 +4984,25 @@ Log:
     -   details will be available at
         <https://wiki.centos.org/SpecialInterestGroup/Storage/Gluster/CI>
 
-\
-\
-=====================================================================================================================================  \
-\
-**Wednesday, 16th December 2015 (moderator: ndevos):**\
-\
-**Logs:**\
+
+
+=====================================================================================================================================  
+
+**Wednesday, 16th December 2015 (moderator: ndevos):**
+
+**Logs:**
 14:00 &lt; zodbot&gt; Meeting ended Wed Dec 16 13:00:23 2015 UTC.
-Information about MeetBot at <http://wiki.debian.org/MeetBot> .\
+Information about MeetBot at <http://wiki.debian.org/MeetBot> .
 14:00 &lt; zodbot&gt; Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-16/weekly_gluster_community_meeting.2015-12-16-12.01.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-16/weekly_gluster_community_meeting.2015-12-16-12.01.html>
 14:00 &lt; zodbot&gt; Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-16/weekly_gluster_community_meeting.2015-12-16-12.01.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-16/weekly_gluster_community_meeting.2015-12-16-12.01.txt>
 14:00 &lt; zodbot&gt; Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-16/weekly_gluster_community_meeting.2015-12-16-12.01.log.html>\
-\
-\
-\
-**AIs from last week**\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-16/weekly_gluster_community_meeting.2015-12-16-12.01.log.html>
+
+
+
+**AIs from last week**
 
 -   ndevos to send out a reminder to the maintainers about more actively
     enforcing backports of bugfixes
@@ -5258,9 +5023,9 @@ Information about MeetBot at <http://wiki.debian.org/MeetBot> .\
 -   rastar to continue the discussion on rebase+fast forward as an
     option to gerrit submit type
 
-\
-\
-**GlusterFS 3.7**\
+
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.7>
@@ -5270,8 +5035,8 @@ Information about MeetBot at <http://wiki.debian.org/MeetBot> .\
 -   Release Manager for 3.7.7: ?
     -   hagarth will volunteer someone if no one volunteers
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.8>
@@ -5282,8 +5047,8 @@ Information about MeetBot at <http://wiki.debian.org/MeetBot> .\
 -   3.6.7 Release announcement will follow once packages have
     been built.
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.8>
@@ -5293,20 +5058,20 @@ Information about MeetBot at <http://wiki.debian.org/MeetBot> .\
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.8: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-\
-**GlusterFS 4.0**\
+
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -5315,20 +5080,20 @@ Information about MeetBot at <http://wiki.debian.org/MeetBot> .\
 -   Etherpad for backport requests 
     <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-      \
-      \
-**Wednesday, 9th December 2015:**\
-\
-**Logs:**\
-\
+      
+      
+**Wednesday, 9th December 2015:**
+
+**Logs:**
+
 Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-09/gluster_community_weekly_meeting.2015-12-09-12.00.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-09/gluster_community_weekly_meeting.2015-12-09-12.00.html>
 Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-09/gluster_community_weekly_meeting.2015-12-09-12.00.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-09/gluster_community_weekly_meeting.2015-12-09-12.00.txt>
 Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-09/gluster_community_weekly_meeting.2015-12-09-12.00.log.html>\
-\
-**AIs from last week**\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-12-09/gluster_community_weekly_meeting.2015-12-09-12.00.log.html>
+
+**AIs from last week**
 
 -   ndevos send out a reminder to the maintainers about more actively
     enforcing backports of bugfixes 
@@ -5365,9 +5130,9 @@ Log:
 -   atinm, kshlm to review IPv6 patchset
 -   hagarth to post Gluster Monthly News this week
 
-\
-\
-**GlusterFS 3.7**\
+
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.7>
@@ -5377,8 +5142,8 @@ Log:
 -   Release Manager for 3.7.7: ?
     -   hagarth will volunteer someone if no one volunteers
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.8>
@@ -5389,8 +5154,8 @@ Log:
 -   3.6.7 Release announcement will follow once packages have
     been built.
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.7>
@@ -5400,20 +5165,20 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.7: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-\
-**GlusterFS 4.0**\
+
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -5425,15 +5190,15 @@ Log:
     <http://www.gluster.org/pipermail/gluster-devel/2015-November/thread.html#47125>
     ?
 
-   \
-   \
-=====================================================================================================================================  \
-**Wednesday, 2nd December 2015:**\
-\
-**Logs:**\
-&lt;add the links here&gt;\
-\
-**AIs from last week**\
+   
+   
+=====================================================================================================================================  
+**Wednesday, 2nd December 2015:**
+
+**Logs:**
+&lt;add the links here&gt;
+
+**AIs from last week**
 
 -   ndevos send out a reminder to the maintainers about more actively
     enforcing backports of bugfixes 
@@ -5469,9 +5234,9 @@ Log:
 -    jdarcy to bug     amye about disucssion on long-term releases 
 -   hagarth\_ to     start a thread on review backlog 
 
-\
-\
-**GlusterFS 3.7**\
+
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.7>
@@ -5481,8 +5246,8 @@ Log:
 -   Release Manager for 3.7.7: ?
     -   hagarth will volunteer someone if no one volunteers
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.8>
@@ -5493,8 +5258,8 @@ Log:
 -   3.6.7 Release announcement will follow once packages have
     been built.
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.7>
@@ -5504,19 +5269,19 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.7: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -5525,15 +5290,15 @@ Log:
 -   Etherpad for backport requests 
     <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-\
-\
-**Wednesday, 25 November 2015:**\
-\
-**Logs:**\
-<https://meetbot-raw.fedoraproject.org/gluster-meeting/2015-11-25/gluster_community_weekly.2015-11-25-12.03.html>\
-\
-**AIs from last week**\
+
+
+
+**Wednesday, 25 November 2015:**
+
+**Logs:**
+<https://meetbot-raw.fedoraproject.org/gluster-meeting/2015-11-25/gluster_community_weekly.2015-11-25-12.03.html>
+
+**AIs from last week**
 
 -   ndevos send out a reminder to the maintainers about more actively
     enforcing backports of bugfixes 
@@ -5598,9 +5363,9 @@ Log:
             ten, whatever) patches for the "senior staff" to review.
     -   hagarth will start this discsussion
 
-\
-\
-**GlusterFS 3.7**\
+
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.7>
@@ -5610,8 +5375,8 @@ Log:
 -   Release Manager for 3.7.7: ?
     -   hagarth will volunteer someone if no one volunteers
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.7>
@@ -5622,8 +5387,8 @@ Log:
 -   3.6.7 tagged today!
 -   Release announcement will follow once packages have been built.
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.7>
@@ -5633,19 +5398,19 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.7: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -5664,18 +5429,18 @@ Log:
     -   Etherpad for backport requests 
         <https://public.pad.fsfe.org/p/gluster-backport-requests>
 
-\
-**Wedneday, 18 November 2015:**\
-\
-**Logs:**\
+
+**Wedneday, 18 November 2015:**
+
+**Logs:**
 Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-11-18/gluster-meeting.2015-11-18-12.01.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-11-18/gluster-meeting.2015-11-18-12.01.html>
 Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-11-18/gluster-meeting.2015-11-18-12.01.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-11-18/gluster-meeting.2015-11-18-12.01.txt>
 Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-11-18/gluster-meeting.2015-11-18-12.01.log.html>\
-\
-**AIs from last week:**\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-11-18/gluster-meeting.2015-11-18-12.01.log.html>
+
+**AIs from last week:**
 
 -   kshlm to check back with misc on the new jenkins slaves - started 
 -   ndevos send out a reminder to the maintainers about more actively
@@ -5702,8 +5467,8 @@ Log:
 -   raghu to send a note in ML to ignore BSD failures - Done
     <https://www.gluster.org/pipermail/gluster-devel/2015-November/047082.html>
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.7>
@@ -5712,8 +5477,8 @@ Log:
 -   Next release target: approx. 30th of each month
 -   Release Manager for 3.7.7: ?
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.7>
@@ -5722,8 +5487,8 @@ Log:
 -   Target next release: approx. 20th of each month
 -   Maintainer for 3.6.7: Raghavendra Gowdappa
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.7>
@@ -5733,19 +5498,19 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.7: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -5783,23 +5548,23 @@ Log:
 -   Find an accountable way to ask for backports - Ran out of time.
     Carrying this to next week.
 
-\
-\
-**Wedneday, 4 November 2015:**\
-\
-**Logs:**\
+
+
+**Wedneday, 4 November 2015:**
+
+**Logs:**
 14:19 \#gluster-meeting: &lt; zodbot&gt; Meeting ended Wed Nov  4
 13:19:55 2015 UTC. Information about MeetBot at
-<http://wiki.debian.org/MeetBot> .\
+<http://wiki.debian.org/MeetBot> .
 14:19 \#gluster-meeting: &lt; zodbot&gt; Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-11-04/gluster-meeting.2015-11-04-12.11.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-11-04/gluster-meeting.2015-11-04-12.11.html>
 14:19 \#gluster-meeting: &lt; zodbot&gt; Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-11-04/gluster-meeting.2015-11-04-12.11.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-11-04/gluster-meeting.2015-11-04-12.11.txt>
 14:19 \#gluster-meeting: &lt; zodbot&gt; Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-11-04/gluster-meeting.2015-11-04-12.11.log.html>\
-\
-\
-**AIs from last week:**\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-11-04/gluster-meeting.2015-11-04-12.11.log.html>
+
+
+**AIs from last week:**
 
 -   kshlm to check back with misc on the new jenkins slaves
 -   krishnan\_p and atinmu will remind developers to not work in
@@ -5824,8 +5589,8 @@ Log:
 -   overclk to review <http://review.gluster.org/#/c/12321/>
 -   set up faux/pseudo user email for gerrit, bugzilla, github
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.7>
@@ -5834,8 +5599,8 @@ Log:
 -   Next release target: approx. 30th of each month
 -   Release Manager for 3.7.7: ?
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.7>
@@ -5844,8 +5609,8 @@ Log:
 -   Target next release: approx. 20th of each month
 -   Maintainer for 3.6.7: Raghavendra Gowdappa
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.7>
@@ -5855,19 +5620,19 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.7: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -5902,20 +5667,20 @@ Log:
     -   are there any other tools we could be using?
     -   Need help getting access to Coverity? Just ask!
 
-\
-\
-**Wednesday, 28th October 2015 :**\
-\
-**Logs:**\
-\
+
+
+**Wednesday, 28th October 2015 :**
+
+**Logs:**
+
 (09:19:13 AM) zodbot: Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-10-28/gluster-meeting.2015-10-28-12.00.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-10-28/gluster-meeting.2015-10-28-12.00.html>
 (09:19:13 AM) zodbot: Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-10-28/gluster-meeting.2015-10-28-12.00.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-10-28/gluster-meeting.2015-10-28-12.00.txt>
 (09:19:13 AM) zodbot: Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-10-28/gluster-meeting.2015-10-28-12.00.log.html>\
-\
-**AIs from last week:**\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-10-28/gluster-meeting.2015-10-28-12.00.log.html>
+
+**AIs from last week:**
 
 -   kshlm to check back with misc on the new jenkins slaves
 -   krishnan\_p and atinmu will remind developers to not work in
@@ -5937,8 +5702,8 @@ Log:
     partially done
 -   atinm to send a monthly update for 4.0 initiative.
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.6>
@@ -5947,8 +5712,8 @@ Log:
 -   Next release target: approx. 30th of each month
 -   Release Manager for 3.7.6: Raghavendra Talur
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.7>
@@ -5957,8 +5722,8 @@ Log:
 -   Target next release: approx. 20th of each month
 -   Maintainer for 3.6.7: Raghavendra Gowdappa
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.7>
@@ -5968,19 +5733,19 @@ Log:
 -   Target next release: approx. 10th of each month
 -   Maintainer for 3.5.7: Niels de Vos
 
-\
-**GlusterFS 3.8**\
+
+**GlusterFS 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -5989,13 +5754,13 @@ Log:
 -   How to manage a bot user for our Github organization
     <https://www.gluster.org/pipermail/gluster-infra/2015-October/001459.html>
 
-      \
-**Wednesday, 21st October 2015 :**\
-\
-**Logs:**\
-\
-\
-**AIs from last week:**\
+      
+**Wednesday, 21st October 2015 :**
+
+**Logs:**
+
+
+**AIs from last week:**
 
 -   kshlm to check back with misc on the new jenkins slaves
 -   krishnan\_p and atinmu will remind developers to not work in
@@ -6017,8 +5782,8 @@ Log:
 -   kkeithley to post details of the plan on closing bugs filed against
     mainline and pre-release
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.6>
@@ -6027,8 +5792,8 @@ Log:
 -   Next release target: approx. 30th of each month
 -   Release Engineer for 3.7.6: Raghavendra Talur
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.6>
@@ -6036,8 +5801,8 @@ Log:
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.6.6&hide_resolved=1>
 -   Target next release: approx. 20th of each month
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.7>
@@ -6046,42 +5811,42 @@ Log:
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: approx. 10th of each month
 
-\
-**Glusterfs 3.8**\
+
+**Glusterfs 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
 -   REMINDER to put (even minor) interesting topics on
     <https://public.pad.fsfe.org/p/gluster-weekly-news>
--   \
+-   
 
-\
-\
-\
-=================================================\
-\
-\
-**Wednesday, 14th October 2015 :**\
-\
-**Logs:**\
+
+
+
+=================================================
+
+
+**Wednesday, 14th October 2015 :**
+
+**Logs:**
 
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2015-10-14/gluster-meeting.2015-10-14-12.01.html>
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2015-10-14/gluster-meeting.2015-10-14-12.01.txt>
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2015-10-14/gluster-meeting.2015-10-14-12.01.log.html>
 
-\
-**AIs from last week:**\
+
+**AIs from last week:**
 
 -   kshlm to check back with misc on the new jenkins slaves
 -   krishnan\_p will add information about GlusterD-2.0 to the weekly
@@ -6107,8 +5872,8 @@ Log:
 -   All the leads to update community on the outcomes of the design
     discussions - DONE
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.5>
@@ -6117,8 +5882,8 @@ Log:
 -   Next release target: approx. 30th of each month
 -   Release Engineer for 3.7.6: Pranith
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.6>
@@ -6126,8 +5891,8 @@ Log:
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.6.6&hide_resolved=1>
 -   Target next release: approx. 20th of each month
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.7>
@@ -6136,19 +5901,19 @@ Log:
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: approx. 10th of each month
 
-\
-**Glusterfs 3.8**\
+
+**Glusterfs 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -6169,15 +5934,15 @@ Log:
 -   What's our position on the syscall wrappers? Are we supposed to be
     using them?
 
-\
-\
-\
-=================================================\
-\
-\
-**Wednesday, 7th October 2015 (moderated by rafi):**\
-\
-**Logs:**\
+
+
+
+=================================================
+
+
+**Wednesday, 7th October 2015 (moderated by rafi):**
+
+**Logs:**
 
 -   Minutes:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-10-07/gluster-meeting.2015-10-07-12.02.html>
@@ -6186,8 +5951,8 @@ Log:
 -   Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-10-07/gluster-meeting.2015-10-07-12.02.log.html>
 
-\
-**AIs from last week:**\
+
+**AIs from last week:**
 
 -   kshlm to check back with misc on the new jenkins slaves 
     -   moved to the next week
@@ -6229,8 +5994,8 @@ Log:
     changes and creates repo under github.com/gluster
     -   done
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.5>
@@ -6239,8 +6004,8 @@ Log:
 -   Next release target: approx. 30th of each month
 -   Release Engineer for 3.7.5: Pranith
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.6>
@@ -6248,8 +6013,8 @@ Log:
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.6.6&hide_resolved=1>
 -   Target next release: approx. 20th of each month
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.7>
@@ -6258,19 +6023,19 @@ Log:
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: approx. 10th of each month
 
-\
-**Glusterfs 3.8**\
+
+**Glusterfs 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -6283,12 +6048,12 @@ Log:
         -   Identify a list of tests to be run for every minor and major
             release?
 
-\
-\
-=================================================\
-**Wednesday, 30th September 2015 (moderated by kshlm):**\
-\
-Logs:\
+
+
+=================================================
+**Wednesday, 30th September 2015 (moderated by kshlm):**
+
+Logs:
 
 -   Minutes:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-09-30/gluster-meeting.2015-09-30-12.02.html>
@@ -6297,8 +6062,8 @@ Logs:\
 -   Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-09-30/gluster-meeting.2015-09-30-12.02.log.html>
 
-\
-**Action items from last week**\
+
+**Action items from last week**
 
 -   kshlm to check back with misc on the new jenkins slaves
     -   Moved to next week
@@ -6336,8 +6101,8 @@ Logs:\
     <http://blog.gluster.org/2015/08/welcome-to-the-new-gluster-community-lead/>
     to the mailing lists and provide a general intro - DONE
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.5>
@@ -6346,8 +6111,8 @@ Logs:\
 -   Next release target: approx. 30th of each month
 -   Release Engineer for 3.7.5: Pranith
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.6>
@@ -6355,8 +6120,8 @@ Logs:\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.6.6&hide_resolved=1>
 -   Target next release: approx. 20th of each month
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.7>
@@ -6365,19 +6130,19 @@ Logs:\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: approx. 10th of each month
 
-\
-**Glusterfs 3.8**\
+
+**Glusterfs 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -6390,11 +6155,11 @@ Logs:\
         -   Identify a list of tests to be run for every minor and major
             release?
 
-\
-\
-**================================================================================================================================**\
-**Wednesday, 23rd September 2015:**\
-Logs:\
+
+
+**================================================================================================================================**
+**Wednesday, 23rd September 2015:**
+Logs:
 
 -   ...
 -   15:04 &lt; zodbot&gt; Meeting ended Wed Sep 23 13:04:45 2015 UTC.
@@ -6406,8 +6171,8 @@ Logs:\
 -   15:04 &lt; zodbot&gt; Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-09-23/gluster-meeting.2015-09-23-12.01.log.html>
 
-\
-**Action items from last week**\
+
+**Action items from last week**
 
 -   kshlm to check back with misc on the new jenkins slaves
 -   krishnan\_p to update Gluster News about Gluster.next progress
@@ -6420,8 +6185,8 @@ Logs:\
 -   jdarcy (and/or others) will post version of the NSR spec "pretty
     soon"
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.5>
@@ -6430,8 +6195,8 @@ Logs:\
 -   Next release target: approx. 30th of each month
 -   Release Engineer for 3.7.5: Pranith
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.6>
@@ -6439,8 +6204,8 @@ Logs:\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.6.6&hide_resolved=1>
 -   Target next release: approx. 20th of each month
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.7>
@@ -6449,19 +6214,19 @@ Logs:\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: approx. 10th of each month
 
-\
-**Glusterfs 3.8**\
+
+**Glusterfs 3.8**
 
 -   <https://public.pad.fsfe.org/p/gluster-3.8-features>
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Testing for various releases
 -   posting
@@ -6474,11 +6239,11 @@ Logs:\
     <https://public.pad.fsfe.org/p/gluster-weekly-news>
 -   ... add your own topic here
 
-\
-\
-**================================================================================================================================**\
-**Wednesday, 16th September 2015:**\
-Logs:\
+
+
+**================================================================================================================================**
+**Wednesday, 16th September 2015:**
+Logs:
 
 -   ...
 -   15:03 &lt; zodbot&gt; Meeting ended Wed Sep 16 13:03:11 2015 UTC.
@@ -6489,10 +6254,10 @@ Logs:\
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-09-16/gluster-meeting.2015-09-16-12.01.txt>
 -   15:03 &lt; zodbot&gt; Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-09-16/gluster-meeting.2015-09-16-12.01.log.html>
--   \
+-   
 
-\
-**Action items from last week**\
+
+**Action items from last week**
 
 -   kshlm to check back with misc on the new jenkins slaves
 -   krishnan\_p to update Gluster News about Gluster.next progress
@@ -6506,8 +6271,8 @@ Logs:\
 -   closing old bugs on unsupported versions and removing unsupported
     versions from bugzilla
 
-\
-**GlusterFS 3.7**\
+
+**GlusterFS 3.7**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.4>
@@ -6515,16 +6280,16 @@ Logs:\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.4&hide_resolved=1>
 -   Next release target: Last week of September
 
-\
-**GlusterFS 3.6**\
+
+**GlusterFS 3.6**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.6>
 -   Open BZ's:
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.6.6&hide_resolved=1>
 
-\
-**GlusterFS 3.5**\
+
+**GlusterFS 3.5**
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.7>
@@ -6533,19 +6298,19 @@ Logs:\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: TBD
 
-\
-**Glusterfs 3.8**\
+
+**Glusterfs 3.8**
 
 -   ...
 
-\
-**GlusterFS 4.0**\
+
+**GlusterFS 4.0**
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-**Open Floor**\
+
+**Open Floor**
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -6553,12 +6318,12 @@ Logs:\
     <https://public.pad.fsfe.org/p/gluster-weekly-news>
 -   ... add your own topic here
 
-\
-**================================================================================================================================**\
-\
-\
-**Wednesday, 9th September 2015:**\
-Logs:\
+
+**================================================================================================================================**
+
+
+**Wednesday, 9th September 2015:**
+Logs:
 
 -   &lt;zodbot&gt; Meeting ended Wed Sep  9 13:05:58 2015 UTC.
     Information about MeetBot at <http://wiki.debian.org/MeetBot>
@@ -6569,20 +6334,20 @@ Logs:\
 -   &lt;zodbot&gt; Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-09-09/gluster-meeting.2015-09-09-12.00.log.html>
 
-Action items from last week:\
-\
+Action items from last week:
+
    \* msvbhat/rastar to send update mailing list with a DiSTAF how-to
-and start discussion on enhancements to DiSTAF\
-   \* kshlm to check back with misc on the new jenkins slaves.\
-   \* krishnan\_p to update Gluster News about Gluster.next progress\
+and start discussion on enhancements to DiSTAF
+   \* kshlm to check back with misc on the new jenkins slaves.
+   \* krishnan\_p to update Gluster News about Gluster.next progress
    \* hagarth to post a note on gluster-devel asking for volunteers for
-the role of release maintainer for 3.7.5\
+the role of release maintainer for 3.7.5
    \* poornimag to send a mail on gluster-devel asking for volunteers to
-backport glfs\_fini patches to release-3.5\
+backport glfs\_fini patches to release-3.5
    \* rastar to initiate discussion on exploring the different
-approaches towards doing GlusterFS release management and announcements\
-\
-GlusterFS 3.7:\
+approaches towards doing GlusterFS release management and announcements
+
+GlusterFS 3.7:
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.4>
@@ -6590,38 +6355,38 @@ GlusterFS 3.7:\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.4&hide_resolved=1>
 -   Next release target: Last week of September
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.4>
 -   Open BZ's:
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.6.4&hide_resolved=1>
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
       Tracker:
-<https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.6>\
+<https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.6>
 
 -   Open BZ's:
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.6>
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: TBD
 
-\
-Glusterfs 3.8\
+
+Glusterfs 3.8
 
 -   Discussion:
     <http://www.gluster.org/pipermail/gluster-users/2015-July/022722.html>
 
-\
-GlusterFS 4.0\
+
+GlusterFS 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Open Floor'\
+
+Open Floor'
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -6643,43 +6408,43 @@ Open Floor'\
     -   This will be added to the list of things to consider
     -   Email to Kyle (Jepsen author) sent.  Cc-d jdarcy and kshlm.
 
-\
-**================================================================================================================================**\
-\
-**Previous Gluster Community Meetings**\
-\
-**Wednesday, 2nd September 2015:**\
-Logs:\
+
+**================================================================================================================================**
+
+**Previous Gluster Community Meetings**
+
+**Wednesday, 2nd September 2015:**
+Logs:
 15:01 &lt; zodbot&gt; Meeting ended Wed Sep  2 13:01:08 2015 UTC.
-Information about MeetBot at <http://wiki.debian.org/MeetBot> .\
+Information about MeetBot at <http://wiki.debian.org/MeetBot> .
 15:01 &lt; zodbot&gt; Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-09-02/gluster-meeting.2015-09-02-12.00.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-09-02/gluster-meeting.2015-09-02-12.00.html>
 15:01 &lt; zodbot&gt; Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-09-02/gluster-meeting.2015-09-02-12.00.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-09-02/gluster-meeting.2015-09-02-12.00.txt>
 15:01 &lt; zodbot&gt; Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-09-02/gluster-meeting.2015-09-02-12.00.log.html>\
-\
-\
-Action items from last week:\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-09-02/gluster-meeting.2015-09-02-12.00.log.html>
+
+
+Action items from last week:
     \* raghu to fill in the contents for release schedule and ask tigert
-to\
+to
        push the page in gluster.org - done
-(<http://www.gluster.org/community/release-schedule/)> \
+(<http://www.gluster.org/community/release-schedule/)> 
    \* msvbhat/rtalur to send update mailing list with a DiSTAF how-to
-and\
-   \*  start discussion on enhancements to DiSTAF\
-   \* kshlm to checkback with misc on the new jenkins slaves.\
+and
+   \*  start discussion on enhancements to DiSTAF
+   \* kshlm to checkback with misc on the new jenkins slaves.
    \* kslm to send  out an announcement regarding the approaching
-deadline for Gluster 3.7 next week. - done\
+deadline for Gluster 3.7 next week. - done
    \* hchiramm\_ to improve release documentation - not done -
-superseded by another AI on rastar\
+superseded by another AI on rastar
    \* raghu to announce 3.6.5 on mailing lists - done
-(<http://www.gluster.org/pipermail/gluster-devel/2015-August/046570.html)>\
-   \* krishnan\_p to update Gluster News about Gluster.next progress\
+(<http://www.gluster.org/pipermail/gluster-devel/2015-August/046570.html)>
+   \* krishnan\_p to update Gluster News about Gluster.next progress
     \* krishnan\_p to send an email about nanomsg.org to gluster-dev -
-done\
-\
-GlusterFS 3.7:\
+done
+
+GlusterFS 3.7:
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.4>
@@ -6687,83 +6452,83 @@ GlusterFS 3.7:\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.4&hide_resolved=1>
 -   Next release target: Last week of August
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.4>
 -   Open BZ's:
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.6.4&hide_resolved=1>
 
-\
-GlusterFS 3.5\
-      \
-      poornimag needs help to backport glfs\_fini patches to 3.5  \
+
+GlusterFS 3.5
+      
+      poornimag needs help to backport glfs\_fini patches to 3.5  
       Tracker:
-<https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.6>\
+<https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.6>
 
 -   Open BZ's:
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.6>
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: TBD
 
-\
-Glusterfs 3.8\
+
+Glusterfs 3.8
 
 -   Discussion:
     <http://www.gluster.org/pipermail/gluster-users/2015-July/022722.html>
 
-\
-GlusterFS 4.0\
+
+GlusterFS 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Open Floor'\
+
+Open Floor'
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
 -   REMINDER to put (even minor) interesting topics on
     <https://public.pad.fsfe.org/p/gluster-weekly-news>
 
-\
-===============================================================================\
-\
-**Gluster community meetings**\
-\
-**Wednesday, 26th August 2015:**\
-Logs:\
+
+===============================================================================
+
+**Gluster community meetings**
+
+**Wednesday, 26th August 2015:**
+Logs:
     Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-26/gluster-meeting.2015-08-26-12.00.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-26/gluster-meeting.2015-08-26-12.00.html>
    Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-26/gluster-meeting.2015-08-26-12.00.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-26/gluster-meeting.2015-08-26-12.00.txt>
 
 -    Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-08-26/gluster-meeting.2015-08-26-12.00.log.html>
 
-    \
-\
-Action items from last week:\
+    
+
+Action items from last week:
     \* raghu to fill in the contents for release schedule and ask tigert
-to\
-       push the page in gluster.org\
+to
+       push the page in gluster.org
    \* msvbhat to  do 3.7.3 announcement on the gluster blog and social
-media\
+media
    \* msvbhat/rtalur to send update mailing list with a DiSTAF how-to
-and\
-   \*  start discussion on enhancements to DiSTAF.\
-   \* kshlm to checkback with misc on the new jenkins slaves.\
-   \* poornimag needs help to backport glfs\_fini patches to 3.5  \
+and
+   \*  start discussion on enhancements to DiSTAF.
+   \* kshlm to checkback with misc on the new jenkins slaves.
+   \* poornimag needs help to backport glfs\_fini patches to 3.5  
    \* kslm to send  out an announcement regarding the approaching
-deadline\
-   \*  for Gluster 3.7 next week.\
-   \* raghu to make 3.6.5 this Friday.\
-   \* hchiramm\_ to improve release documentation\
-   \* on Saravana\_ to send out a mail to gluster-infra\
-\
-\
-GlusterFS 3.7:\
+deadline
+   \*  for Gluster 3.7 next week.
+   \* raghu to make 3.6.5 this Friday.
+   \* hchiramm\_ to improve release documentation
+   \* on Saravana\_ to send out a mail to gluster-infra
+
+
+GlusterFS 3.7:
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.4>
@@ -6771,16 +6536,16 @@ GlusterFS 3.7:\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.4&hide_resolved=1>
 -   Next release target: Last week of August
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.4>
 -   Open BZ's:
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.6.4&hide_resolved=1>
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.6>
@@ -6789,20 +6554,20 @@ GlusterFS 3.5\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: TBD
 
-\
-Glusterfs 3.8\
+
+Glusterfs 3.8
 
 -   Discussion:
     <http://www.gluster.org/pipermail/gluster-users/2015-July/022722.html>
 
-\
-GlusterFS 4.0\
+
+GlusterFS 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Open Floor'\
+
+Open Floor'
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -6815,7 +6580,7 @@ Open Floor'\
     <http://www.gluster.org/mailman/listinfo/gluster-users>
 
         This should be something similar to :
-<https://www.redhat.com/mailman/listinfo/libguestfs> -&gt; FAQ\
+<https://www.redhat.com/mailman/listinfo/libguestfs> -&gt; FAQ
 
 -   FAQ should contain: 
 -   1\. getting gluster version and giving the same while raising a question.
@@ -6826,39 +6591,39 @@ Open Floor'\
 -   and etc.,
 -   FAQ should aid user and raise question with most required info.    
 
-===============================================================================\
-\
-\
-**Wednesday, 19th August 2015:**\
-Logs:\
+===============================================================================
+
+
+**Wednesday, 19th August 2015:**
+Logs:
 Minutes :
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-19/gluster-meeting.2015-08-19-12.01.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-19/gluster-meeting.2015-08-19-12.01.html>
 Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-19/gluster-meeting.2015-08-19-12.01.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-19/gluster-meeting.2015-08-19-12.01.txt>
 Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-19/gluster-meeting.2015-08-19-12.01.log.html>\
-\
-    \
-\
-Action items from last week:\
-\* tigert to send a reminder mail to ask for feedback for gluster\
-  calendar integration done\
-\* raghu to fill in the contents for release schedule and ask tigert to\
-  push the page in gluster.org\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-19/gluster-meeting.2015-08-19-12.01.log.html>
+
+    
+
+Action items from last week:
+\* tigert to send a reminder mail to ask for feedback for gluster
+  calendar integration done
+\* raghu to fill in the contents for release schedule and ask tigert to
+  push the page in gluster.org
 \* rtalur to setup a new project gerrit specs in review.gluster.org
-done\
+done
 \* msvbhat to  do 3.7.3 announcement on the gluster blog and social
-media\
-\* pranithk to write up a post announcing EC's production readiness\
-\* msvbhat/rtalur to send update mailing list with a DiSTAF how-to and\
-  start discussion on enhancements to DiSTAF.\
-\* kshlm  to test the new jenkins slave in ci.gluster.org\
-\* poornimag to backport one of the libgfapi related changes into 3.5\
-\* Instead of maintaining a public pad, integrate the gluster event\
-  details in gluster.org, tigert / hchiramm to work on it done\
-\* kkeithley to drop a follow up mail about spurious failure fixes done\
-\
-GlusterFS 3.7:\
+media
+\* pranithk to write up a post announcing EC's production readiness
+\* msvbhat/rtalur to send update mailing list with a DiSTAF how-to and
+  start discussion on enhancements to DiSTAF.
+\* kshlm  to test the new jenkins slave in ci.gluster.org
+\* poornimag to backport one of the libgfapi related changes into 3.5
+\* Instead of maintaining a public pad, integrate the gluster event
+  details in gluster.org, tigert / hchiramm to work on it done
+\* kkeithley to drop a follow up mail about spurious failure fixes done
+
+GlusterFS 3.7:
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.4>
@@ -6866,16 +6631,16 @@ GlusterFS 3.7:\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.4&hide_resolved=1>
 -   Next release target: Last week of August
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.4>
 -   Open BZ's:
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.6.4&hide_resolved=1>
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.6>
@@ -6884,20 +6649,20 @@ GlusterFS 3.5\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: TBD
 
-\
-Glusterfs 3.8\
+
+Glusterfs 3.8
 
 -   Discussion:
     <http://www.gluster.org/pipermail/gluster-users/2015-July/022722.html>
 
-\
-GlusterFS 4.0\
+
+GlusterFS 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Open Floor'\
+
+Open Floor'
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -6910,7 +6675,7 @@ Open Floor'\
     <http://www.gluster.org/mailman/listinfo/gluster-users>
 
         This should be something similar to :
-<https://www.redhat.com/mailman/listinfo/libguestfs> -&gt; FAQ\
+<https://www.redhat.com/mailman/listinfo/libguestfs> -&gt; FAQ
 
 -   FAQ should contain: 
 -   1\. getting gluster version and giving the same while raising a question.
@@ -6921,10 +6686,10 @@ Open Floor'\
 -   and etc.,
 -   FAQ should aid user and raise question with most required info.    
 
-\
-==================================================================================================\
-Location: \#gluster-meeting on irc.freenode.net\
-Time: (need to sanity check times with the zone changes)\
+
+==================================================================================================
+Location: \#gluster-meeting on irc.freenode.net
+Time: (need to sanity check times with the zone changes)
 
 -   17:30  IST (Bangalore, etc.)
 -   12:00  **UTC**
@@ -6934,9 +6699,9 @@ Time: (need to sanity check times with the zone changes)\
 -   5:00 AM US/Canada PDT
 -   or in your local shell/terminal: **date -d "12:00 UTC"**
 
-\
-\
-Instructions:\
+
+
+Instructions:
 
 -   start with \#startmeeting
 -   use \#topic, \#action, \#info and \#agreed commands to make notes in
@@ -6945,17 +6710,17 @@ Instructions:\
 -   when done, paste the links to the logs in this etherpad
 -   prepare the meeting agenda for next week, move the current age
 
-\
-**Wednesday, 12th August 2015:**\
-Logs:\
+
+**Wednesday, 12th August 2015:**
+Logs:
 Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-12/gluster-meeting.2015-08-12-11.59.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-12/gluster-meeting.2015-08-12-11.59.html>
 Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-12/gluster-meeting.2015-08-12-11.59.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-12/gluster-meeting.2015-08-12-11.59.txt>
 Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-12/gluster-meeting.2015-08-12-11.59.log.html>\
-\
-Action items from last week:\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-12/gluster-meeting.2015-08-12-11.59.log.html>
+
+Action items from last week:
 
 -    tigert  summarize options for integrating a calendar on the
     website, call for feedback done
@@ -6973,8 +6738,8 @@ Action items from last week:\
     Gl4.0 this week &lt;done&gt;
 -   rafi need to add a new topic for GlusterFS 3.8 &lt;done&gt;
 
-\
-GlusterFS 3.7:\
+
+GlusterFS 3.7:
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.4>
@@ -6982,16 +6747,16 @@ GlusterFS 3.7:\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.4&hide_resolved=1>
 -   Next release target: Last week of August
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.4>
 -   Open BZ's:
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.6.4&hide_resolved=1>
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.6>
@@ -7000,20 +6765,20 @@ GlusterFS 3.5\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: TBD
 
-\
-Glusterfs 3.8\
+
+Glusterfs 3.8
 
 -   Discussion:
     <http://www.gluster.org/pipermail/gluster-users/2015-July/022722.html>
 
-\
-GlusterFS 4.0\
+
+GlusterFS 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Open Floor'\
+
+Open Floor'
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -7023,13 +6788,13 @@ Open Floor'\
     from google itseems. How can we make this better
 -   Spurious failures - status
 
-\
-\
-======================================================================================================================================================\
-**Gluster community meetings**\
-\
-Location: \#gluster-meeting on irc.freenode.net\
-Time: (need to sanity check times with the zone changes)\
+
+
+======================================================================================================================================================
+**Gluster community meetings**
+
+Location: \#gluster-meeting on irc.freenode.net
+Time: (need to sanity check times with the zone changes)
 
 -   17:30  IST (Bangalore, etc.)
 -   12:00  **UTC**
@@ -7039,9 +6804,9 @@ Time: (need to sanity check times with the zone changes)\
 -   5:00 AM US/Canada PDT
 -   or in your local shell/terminal: **date -d "12:00 UTC"**
 
-\
-\
-Instructions:\
+
+
+Instructions:
 
 -   start with \#startmeeting
 -   use \#topic, \#action, \#info and \#agreed commands to make notes in
@@ -7050,17 +6815,17 @@ Instructions:\
 -   when done, paste the links to the logs in this etherpad
 -   prepare the meeting agenda for next week, move the current age
 
-\
-**Wednesday, 5th August 2015:**\
-Logs:\
+
+**Wednesday, 5th August 2015:**
+Logs:
 Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-05/gluster-meeting.2015-08-05-12.00.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-05/gluster-meeting.2015-08-05-12.00.html>
 Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-05/gluster-meeting.2015-08-05-12.00.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-05/gluster-meeting.2015-08-05-12.00.txt>
 Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-05/gluster-meeting.2015-08-05-12.00.log.html>\
-\
-Action items from last week:\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-08-05/gluster-meeting.2015-08-05-12.00.log.html>
+
+Action items from last week:
 
 -   tigert summarize options for integrating a calendar on the website,
     call for feedback
@@ -7076,8 +6841,8 @@ Action items from last week:\
 -   kshlm to test the new jenkins slave in ci.gluster.org - did some
     tests, but misc did most of the testing. I'll continue this week.
 
-\
-GlusterFS 3.7:\
+
+GlusterFS 3.7:
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.4>
@@ -7085,16 +6850,16 @@ GlusterFS 3.7:\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.4&hide_resolved=1>
 -   Next release target: Last week of August
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.4>
 -   Open BZ's:
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.6.4&hide_resolved=1>
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.6>
@@ -7103,14 +6868,14 @@ GlusterFS 3.5\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: TBD
 
-\
-GlusterFS 4.0\
+
+GlusterFS 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Open Floor'\
+
+Open Floor'
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -7120,10 +6885,10 @@ Open Floor'\
     from google itseems. How can we make this better
 -   ...your topic here?
 
-\
-\
-**Wednesday, 29th July 2015:**\
-Logs:\
+
+
+**Wednesday, 29th July 2015:**
+Logs:
 
 -   Minutes:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-07-29/gluster-meeting.2015-07-29-12.01.html>
@@ -7132,8 +6897,8 @@ Logs:\
 -   Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-07-29/gluster-meeting.2015-07-29-12.01.log.html>
 
-\
-Action Items from Last week:\
+
+Action Items from Last week:
 
 -   \* kshlm to send update on gluster-office-hours spreadsheet - done
 -   \* hchiramm to update about packaging emails  - Deferred ( Aug
@@ -7148,8 +6913,8 @@ Action Items from Last week:\
 -   \* overclk to create a feature page about lockdep in couple of
     week's time
 
-\
-GlusterFS 3.7:\
+
+GlusterFS 3.7:
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.3>
@@ -7158,16 +6923,16 @@ GlusterFS 3.7:\
 -   3.7.3 released
 -   Target next release: TBD
 
-\
-GlusterFS 3.6:\
+
+GlusterFS 3.6:
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.4>
 -   Open BZ's:
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.6.4&hide_resolved=1>
 
-\
-GlusterFS 3.5:\
+
+GlusterFS 3.5:
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.6>
@@ -7176,31 +6941,31 @@ GlusterFS 3.5:\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: TBD
 
-\
-GlusterFS 4.0:\
+
+GlusterFS 4.0:
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Open Floor / Bring your own topic:\
+
+Open Floor / Bring your own topic:
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
 -   regression test failures
 
-\
-**Wednesday, 22nd July 2015:**\
-Logs:\
-   \
+
+**Wednesday, 22nd July 2015:**
+Logs:
+   
  Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-07-22/gluster-meeting.2015-07-22-12.02.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-07-22/gluster-meeting.2015-07-22-12.02.html>
  Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-07-22/gluster-meeting.2015-07-22-12.02.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-07-22/gluster-meeting.2015-07-22-12.02.txt>
  Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-07-22/gluster-meeting.2015-07-22-12.02.log.html>\
-\
-Action Items from Last week:\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-07-22/gluster-meeting.2015-07-22-12.02.log.html>
+
+Action Items from Last week:
 
 -   hchiramm to update about packaging emails  \#Deferred ( Aug
     2nd week)
@@ -7218,8 +6983,8 @@ Action Items from Last week:\
 -   overclk should have created a feature page about lockdep - Moved to
     2 weeks
 
-\
-GlusterFS 3.7:\
+
+GlusterFS 3.7:
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.3>
@@ -7227,16 +6992,16 @@ GlusterFS 3.7:\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.3&hide_resolved=1>
 -   Target release for 3.7.3: the week of 15th of July
 
-\
-GlusterFS 3.6:\
+
+GlusterFS 3.6:
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.4>
 -   Open BZ's:
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.6.4&hide_resolved=1>
 
-\
-GlusterFS 3.5:\
+
+GlusterFS 3.5:
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.6>
@@ -7245,14 +7010,14 @@ GlusterFS 3.5:\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: TBD
 
-\
-GlusterFS 4.0:\
+
+GlusterFS 4.0:
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Open Floor / Bring your own topic:\
+
+Open Floor / Bring your own topic:
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -7260,11 +7025,11 @@ Open Floor / Bring your own topic:\
     <https://public.pad.fsfe.org/p/gluster-weekly-news>
 -   ...your topic here?
 
-\
-\
-**Wednesday, 15th July 2015:**\
-\
-Logs\
+
+
+**Wednesday, 15th July 2015:**
+
+Logs
 
 -   \[Minutes:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-07-15/gluster-meeting.2015-07-15-12.01.html>
@@ -7273,8 +7038,8 @@ Logs\
 -   Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-07-15/gluster-meeting.2015-07-15-12.01.log.html>
 
-\
-Action Items\
+
+Action Items
 
 -   spot will ask about a potential Justin replacement
 -   hchiramm to update about packaging emails :TBD
@@ -7297,8 +7062,8 @@ Action Items\
 -   *HELP*: &lt;someone&gt; propose a roster/schedule for hosting the
     weekly meeting (all     maintainers should participate)
 
-\
-GlusterFS 3.7\
+
+GlusterFS 3.7
 
 -   Atin released and announced glusterfs-3.7.2 the end of last week
 -   Tracker:
@@ -7307,8 +7072,8 @@ GlusterFS 3.7\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.3&hide_resolved=1>
 -   Target release for 3.7.3: the week of 15th of July
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.4>
@@ -7316,8 +7081,8 @@ GlusterFS 3.6\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.6.4&hide_resolved=1>
 -   Target next release: ASAP, blocked on NetBSD compile fixes
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.6>
@@ -7326,25 +7091,25 @@ GlusterFS 3.5\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: TBD
 
-\
-Gluster 4.0\
+
+Gluster 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Open Floor / Bring Your Own Topic\
+
+Open Floor / Bring Your Own Topic
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
 -   ...your topic here?
 
-\
-\
-\
-**Wednesday, 8th July 2015:**\
-\
-Logs\
+
+
+
+**Wednesday, 8th July 2015:**
+
+Logs
 
 -   ...paste zodbot output here
 -   15:10 &lt; zodbot&gt; Meeting ended Wed Jul  8 13:10:26 2015 UTC.
@@ -7355,10 +7120,10 @@ Logs\
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-07-08/gluster-meeting.2015-07-08-12.01.txt>
 -   15:10 &lt; zodbot&gt; Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-07-08/gluster-meeting.2015-07-08-12.01.log.html>
--   \
+-   
 
-\
-Action Items\
+
+Action Items
 
 -   kkeithley to check on new Forge hand-off from JustinClift
 -   hchiramm to updpate about packaging emails
@@ -7373,8 +7138,8 @@ Action Items\
 -   krishnan\_p to send out email on devel list about improving our
     epoll solution
 
-\
-GlusterFS 3.7\
+
+GlusterFS 3.7
 
 -   Atin released and announced glusterfs-3.7.2 the end of last week
 -   Tracker:
@@ -7383,8 +7148,8 @@ GlusterFS 3.7\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.3&hide_resolved=1>
 -   Target release for 3.7.3: TBD
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.4>
@@ -7394,8 +7159,8 @@ GlusterFS 3.6\
     -   glusterfs-3.6.4beta2 was targetted for Wednesday last week
         (June 6)
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.6>
@@ -7404,14 +7169,14 @@ GlusterFS 3.5\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: TBD
 
-\
-Gluster 4.0\
+
+Gluster 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Open Floor / Bring Your Own Topic\
+
+Open Floor / Bring Your Own Topic
 
 -   Gluster 3.8 plans
 -   IRC office hours
@@ -7421,18 +7186,18 @@ Open Floor / Bring Your Own Topic\
     meeting (all maintainers should participate)
 -   ...your topic here?
 
-\
-\
-\
-**Wednesday, 1st July 2015:**\
-\
-Logs\
+
+
+
+**Wednesday, 1st July 2015:**
+
+Logs
 
 -   <http://meetbot-raw.fedoraproject.org/teams/gluster-meeting/gluster-meeting.2015-07-01-12.05.html>
 -   <http://meetbot.fedoraproject.org/teams/gluster-meeting/gluster-meeting.2015-07-01-12.05.log.html>
 
-\
-Action Items\
+
+Action Items
 
 -   JustinClift to demo the new Forge this week
 -   hchiramm to updpate about packaging emails
@@ -7451,8 +7216,8 @@ Action Items\
 -   krishnan\_p to send out email on devel list about improving our
     epoll solution
 
-\
-GlusterFS 3.7\
+
+GlusterFS 3.7
 
 -   Atin released and announced glusterfs-3.7.2 the end of last week
 -   Tracker:
@@ -7461,8 +7226,8 @@ GlusterFS 3.7\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.3&hide_resolved=1>
 -   Target release for 3.7.3: TBD
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.4>
@@ -7472,8 +7237,8 @@ GlusterFS 3.6\
     -   glusterfs-3.6.4beta2 was targetted for Wednesday last week
         (June 6)
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.5>
@@ -7482,14 +7247,14 @@ GlusterFS 3.5\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: before the end of June
 
-\
-Gluster 4.0\
+
+Gluster 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Open Floor / Bring Your Own Topic\
+
+Open Floor / Bring Your Own Topic
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -7497,11 +7262,11 @@ Open Floor / Bring Your Own Topic\
     meeting (all maintainers should participate)
 -   ...your topic here?
 
-\
-\
-**Wednesday, 24th June 2015:**\
-\
-Logs\
+
+
+**Wednesday, 24th June 2015:**
+
+Logs
 
 -   Minutes:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-06-24/gluster-meeting.2015-06-24-12.02.html>
@@ -7510,8 +7275,8 @@ Logs\
 -   Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-06-24/gluster-meeting.2015-06-24-12.02.log.html>
 
-\
-Action Items\
+
+Action Items
 
 -   JustinClift to demo the new Forge next week
 -   hchiramm to udpate about packaging emails
@@ -7529,8 +7294,8 @@ Action Items\
 -   krishnan\_p to send out email on devel list about improving our
     epoll solution
 
-\
-GlusterFS 3.7\
+
+GlusterFS 3.7
 
 -   Atin released and announced glusterfs-3.7.2 the end of last week
 -   Tracker:
@@ -7539,8 +7304,8 @@ GlusterFS 3.7\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.3&hide_resolved=1>
 -   Target release for 3.7.3: TBD
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.4>
@@ -7550,8 +7315,8 @@ GlusterFS 3.6\
     -   glusterfs-3.6.4beta2 was targetted for Wednesday last week
         (June 6)
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.5>
@@ -7560,23 +7325,23 @@ GlusterFS 3.5\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: before the end of June
 
-\
-Gluster 4.0\
+
+Gluster 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Open Floor / Bring Your Own Topic\
-\
-**Wednesday, 17 June 2015:**\
-\
-Logs:\
+
+Open Floor / Bring Your Own Topic
+
+**Wednesday, 17 June 2015:**
+
+Logs:
 
 -   ... paste zodbot URLs here
 
-\
-Action Items from last week:\
+
+Action Items from last week:
 
 -   JustinClift will demo the new Forge next week (week of 22 June)
 -   hchiramm\_ will send out a call (email and blog?) for volunteers for
@@ -7591,8 +7356,8 @@ Action Items from last week:\
     presentations on the community lists
 -   hagarth should remove the meeting invite request
 
-\
-GlusterFS 3.7\
+
+GlusterFS 3.7
 
 -   Atin released and announced glusterfs-3.7.2 the end of last week
 -   Tracker:
@@ -7601,8 +7366,8 @@ GlusterFS 3.7\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.3&hide_resolved=1>
 -   Target release for 3.7.3: TBD
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.4>
@@ -7612,8 +7377,8 @@ GlusterFS 3.6\
     -   glusterfs-3.6.4beta2 was targetted for Wednesday last week
         (June 6)
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.5>
@@ -7622,26 +7387,26 @@ GlusterFS 3.5\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: before the end of June
 
-\
-Gluster 4.0\
+
+Gluster 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Open Floor / Bring Your Own Topic\
+
+Open Floor / Bring Your Own Topic
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
 -   ...your topic here?
 
-\
-\
-**Previous meetings**\
-\
-**Wednesday, 17 June 2015:**\
-\
-Logs:\
+
+
+**Previous meetings**
+
+**Wednesday, 17 June 2015:**
+
+Logs:
 
 -   ... paste zodbot URLs here
 -   15:14 \#gluster-meeting: &lt; zodbot&gt; Meeting ended Wed Jun 17
@@ -7654,9 +7419,9 @@ Logs:\
 -   15:14 \#gluster-meeting: &lt; zodbot&gt; Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-06-17/gluster-meeting.2015-06-17-12.00.log.html>
 
-\
-\
-Action Items from last week:\
+
+
+Action Items from last week:
 
 -   JustinClift will have something to say about the Gluster Forge v2 on
     the June 10 meeting (try again on the 17th)
@@ -7677,8 +7442,8 @@ Action Items from last week:\
 -   \[for next week, 24 June\] hagarth should remove the meeting invite
     request
 
-\
-GlusterFS 3.7\
+
+GlusterFS 3.7
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.2>
@@ -7686,8 +7451,8 @@ GlusterFS 3.7\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.2&hide_resolved=1>
 -   Target release for 3.7.2: week of June 15
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.4>
@@ -7697,8 +7462,8 @@ GlusterFS 3.6\
     -   glusterfs-3.6.4beta2 was targetted for Wednesday last week
         (June 6)
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.5>
@@ -7707,14 +7472,14 @@ GlusterFS 3.5\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: before the end of June
 
-\
-Gluster 4.0\
+
+Gluster 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Open Floor / Bring Your Own Topic\
+
+Open Floor / Bring Your Own Topic
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -7725,12 +7490,12 @@ Open Floor / Bring Your Own Topic\
 -   NetBSD regression improvements
 -   ...your topic here?
 
-\
-\
-\
-**Wednesday, 10 June 2015:**\
-\
-Logs:\
+
+
+
+**Wednesday, 10 June 2015:**
+
+Logs:
 
 -   15:09 &lt; zodbot&gt; Meeting ended Wed Jun 10 13:09:17 2015 UTC.
     Information about MeetBot at <http://wiki.debian.org/MeetBot> .
@@ -7741,8 +7506,8 @@ Logs:\
 -   15:09 &lt; zodbot&gt; Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-06-10/gluster-meeting.2015-06-10-12.01.log.html>
 
-\
-Action Items from last week:\
+
+Action Items from last week:
 
 -   JustinClift will have something to say about the Gluster Forge v2 on
     the June 10 meeting
@@ -7762,8 +7527,8 @@ Action Items from last week:\
 -   EVERYONE Announce participation and times of Gluster related
     presentations on the community lists
 
-\
-GlusterFS 3.7\
+
+GlusterFS 3.7
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.2>
@@ -7771,8 +7536,8 @@ GlusterFS 3.7\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.2&hide_resolved=1>
 -   Target release for 3.7.2: week of June 15
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.4>
@@ -7782,8 +7547,8 @@ GlusterFS 3.6\
     -   glusterfs-3.6.4beta2 is targetted for the end of this week
         (June 5)
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.5>
@@ -7792,14 +7557,14 @@ GlusterFS 3.5\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: TBD
 
-\
-Gluster 4.0\
+
+Gluster 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Open Floor / Bring Your Own Topic\
+
+Open Floor / Bring Your Own Topic
 
 -   Weekly reminder to announce Gluster attendance of events:
     <https://public.pad.fsfe.org/p/gluster-events>
@@ -7808,11 +7573,11 @@ Open Floor / Bring Your Own Topic\
     -   NetBSD regression problematic still
 -   Board
 
-\
-\
-**Wednesday, 3 June 2015:**\
-\
-Logs:\
+
+
+**Wednesday, 3 June 2015:**
+
+Logs:
 
 -   14:50 &lt; zodbot&gt; Minutes:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-06-03/gluster-meeting.2015-06-03-12.01.html>
@@ -7821,8 +7586,8 @@ Logs:\
 -   14:50 &lt; zodbot&gt; Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-06-03/gluster-meeting.2015-06-03-12.01.log.html>
 
-\
-Action Items from last week:\
+
+Action Items from last week:
 
 -   JustinClift will have something to say about the Gluster Forge v2 on
     the June 10 meeting
@@ -7840,8 +7605,8 @@ Action Items from last week:\
 -   hchiramm\_ will send out a call (email and blog?) for volunteers for
     helping with the packaging
 
-\
-GlusterFS 3.7\
+
+GlusterFS 3.7
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.2>
@@ -7849,8 +7614,8 @@ GlusterFS 3.7\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.2&hide_resolved=1>
 -   Target release for 3.7.2: week of June 10
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.4>
@@ -7860,8 +7625,8 @@ GlusterFS 3.6\
     -   glusterfs-3.6.4beta2 is targetted for the end of next week
         (June 5)
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.5>
@@ -7870,22 +7635,22 @@ GlusterFS 3.5\
 -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 -   Target next release: TBD
 
-\
-Gluster 4.0\
+
+Gluster 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Open Floor / Bring Your Own Topic\
+
+Open Floor / Bring Your Own Topic
 
 -   ... add your topic here
 
-\
-\
-2015-05-27\
-\
-Logs:\
+
+
+2015-05-27
+
+Logs:
 
 -   15:04 &lt; zodbot&gt; Meeting ended Wed May 27 13:04:56 2015 UTC.
     Information about MeetBot at <http://wiki.debian.org/MeetBot> .
@@ -7896,8 +7661,8 @@ Logs:\
 -   15:04 &lt; zodbot&gt; Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-05-27/gluster-meeting.2015-05-27-12.01.log.html>
 
-\
-Action items from last meeting:\
+
+Action items from last meeting:
 
 -   raghu to release 3.6.4beta1 by the end of next week
     -   In progress
@@ -7909,9 +7674,9 @@ Action items from last meeting:\
 -   hchiramm\_\_ to provide an update on new documentation workflow in
     the mailing lists
 
-\
-\
-GlusterFS 3.7\
+
+
+GlusterFS 3.7
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.1>
@@ -7919,8 +7684,8 @@ GlusterFS 3.7\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.1&hide_resolved=1>
 -   Target release: TBD
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.3>
@@ -7930,8 +7695,8 @@ GlusterFS 3.6\
     -   3.6.3 is released
     -   Next Release - 3.6.4
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.4>
@@ -7944,15 +7709,15 @@ GlusterFS 3.5\
     -   3.5.4beta1 is almost available.  ETA for beginning of next week
 -   3.5.4 will be included in Fedora 20+21
 
-\
-GlusterFS 4.0\
+
+GlusterFS 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   jdarcy will post a GlusterFS 4.0 update to the list(s)
 
-\
-Other Topics\
+
+Other Topics
 
 -   <https://glusternew-tigert.rhcloud.com>
     -   To be discussed on-list
@@ -7997,16 +7762,16 @@ Other Topics\
     -   CentOS Storage SIG
         -   ???
 
-\
-\
-2015-05-20\
-\
-Logs:\
+
+
+2015-05-20
+
+Logs:
 
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2015-05-20/gluster-meeting.2015-05-20-12.04.html>
 
-\
-Action items from last meeting:\
+
+Action items from last meeting:
 
 -   raghu to create new 3.6.4 tracker bug today
     -   Done
@@ -8022,9 +7787,9 @@ Action items from last meeting:\
     lists
 -   tigert will announce planet.gluster.org and include the rss urls too
 
-\
-\
-GlusterFS 3.7\
+
+
+GlusterFS 3.7
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.1>
@@ -8032,8 +7797,8 @@ GlusterFS 3.7\
     <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&id=glusterfs-3.7.1&hide_resolved=1>
 -   Target release: TBD
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.3>
@@ -8043,8 +7808,8 @@ GlusterFS 3.6\
     -   3.6.3 is released
     -   Next Release - 3.6.4
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.4>
@@ -8057,30 +7822,30 @@ GlusterFS 3.5\
     -   3.5.4beta1 is almost available.  ETA for beginning of next week
 -   3.5.4 will be included in Fedora 20+21
 
-\
-GlusterFS 4.0\
+
+GlusterFS 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   jdarcy will post a GlusterFS 4.0 update to the list(s)
 
-\
-Other Topics\
+
+Other Topics
 
 -   <https://glusternew-tigert.rhcloud.com>
     -   To be discussed on-list
 -   Testing - can we include quick tests that stress Gluster by using
     multiple threads, clients, doing simple things?
 
-\
-2015-05-06\
-\
-Logs:\
+
+2015-05-06
+
+Logs:
 
 -   <https://meetbot.fedoraproject.org/gluster-meeting/2015-05-06/gluster-meeting.2015-05-06-12.01.html>
 
-\
-Action items from last meeting:\
+
+Action items from last meeting:
 
 -   hagarth to release 3.7.0beta1 this week
     -   We should announce a test day for it right after that
@@ -8104,8 +7869,8 @@ Action items from last meeting:\
     lists
 -   spot to bring up the Branding? question for it in response
 
-\
-GlusterFS 3.7\
+
+GlusterFS 3.7
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.0>
@@ -8121,8 +7886,8 @@ GlusterFS 3.7\
     -   Spurious failure list:
         <https://public.pad.fsfe.org/p/gluster-spurious-failures>
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.3>
@@ -8134,8 +7899,8 @@ GlusterFS 3.6\
     -   raghu will create a 3.6.4 tracker bug today, and will generate a
         3.6.4beta1 by the end of next week
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.4>
@@ -8148,15 +7913,15 @@ GlusterFS 3.5\
     -   3.5.4beta1 is almost available.  ETA for beginning of next week
 -   3.5.4 will be included in Fedora 20+21
 
-\
-GlusterFS 4.0\
+
+GlusterFS 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   jdarcy will post a GlusterFS 4.0 update to the list(s)
 
-\
-Other Topics\
+
+Other Topics
 
 -   Infra issues (gerrit etc.)
 -   Doc update
@@ -8170,16 +7935,16 @@ Other Topics\
 -   Testing - can we include quick tests that stress Gluster by using
     multiple threads, clients, doing simple things?
 
-\
-\
-2015-04-29\
-\
-Logs:\
+
+
+2015-04-29
+
+Logs:
 
 -   <https://meetbot.fedoraproject.org/gluster-meeting/2015-04-29/gluster-meeting.2015-04-29-12.01.html>
 
-\
-Action items from last meeting:\
+
+Action items from last meeting:
 
 -   overclk will review the Overlay feature page by next meeting :)
     -   In progress
@@ -8208,8 +7973,8 @@ Action items from last meeting:\
     -   Done:
         <https://www.gluster.org/pipermail/gluster-devel/2015-April/044635.html>
 
-\
-GlusterFS 3.7\
+
+GlusterFS 3.7
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.0>
@@ -8225,8 +7990,8 @@ GlusterFS 3.7\
 -   We haven't had a test day yet have we?
     -   Let's get one done on (say) 29th April?
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.3>
@@ -8238,8 +8003,8 @@ GlusterFS 3.6\
     -   raghu will create a 3.6.4 tracker bug today, and will generate a
         3.6.4beta1 by the end of next week
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.4>
@@ -8252,15 +8017,15 @@ GlusterFS 3.5\
     -   3.5.4beta1 is almost available.  ETA for beginning of next week
 -   3.5.4 will be included in Fedora 20+21
 
-\
-GlusterFS 4.0\
+
+GlusterFS 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   jdarcy will post a GlusterFS 4.0 update to the list(s)
 
-\
-Other Topics\
+
+Other Topics
 
 -   vdsm-3.6 and glusterfs-3.7
     -   vdsm team needs (wants) 3.7 sooner rather than later; should we
@@ -8269,16 +8034,16 @@ Other Topics\
 -   <https://glusternew-tigert.rhcloud.com>
     -   To be discussed on-list
 
-\
-\
-2015-04-22\
-\
-Logs:\
+
+
+2015-04-22
+
+Logs:
 
 -   <https://meetbot.fedoraproject.org/gluster-meeting/2015-04-22/gluster-meeting.2015-04-22-12.01.html>
 
-\
-Action items from last meeting:\
+
+Action items from last meeting:
 
 -   jdarcy should probably still write the segfault identifier
     -   JustinClift has seen jdarcy writing patches for segfaults, so
@@ -8304,8 +8069,8 @@ Action items from last meeting:\
         is working ok again.
     -   Hopefully this means by next meeting. :)
 
-\
-GlusterFS 3.7\
+
+GlusterFS 3.7
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.0>
@@ -8319,8 +8084,8 @@ GlusterFS 3.7\
 -   We haven't had a test day yet have we?
     -   Let's get one done on (say) 29th April?
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.3>
@@ -8333,8 +8098,8 @@ GlusterFS 3.6\
     -   raghu will create a 3.6.4 tracker bug today, and will generate a
         3.6.4beta1 by the end of next week
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.4>
@@ -8346,16 +8111,16 @@ GlusterFS 3.5\
 -   More patches merged, plan for a beta later this week
 -   waiting for RPMs before announcing 3.5.4beta1
 
-\
-GlusterFS 4.0\
+
+GlusterFS 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   \#action meeting on 17 April
 
-\
-Other agenda items:\
-\
+
+Other agenda items:
+
 
 -   Consider alternating time zones
     -   There are members of the other hemisphere that would like to be
@@ -8367,16 +8132,16 @@ Other agenda items:\
                 general response to the concept is like and decide from
                 there
 
-\
-\
-15th April 2015\
-\
-Logs\
+
+
+15th April 2015
+
+Logs
 
 -   <https://meetbot.fedoraproject.org/gluster-meeting/2015-04-15/gluster-meeting.2015-04-15-12.01.html>
 
-\
-Action items from last meeting\
+
+Action items from last meeting
 
 -   Pranith should report progress on the oVirt Hyperconvergence feature
     page
@@ -8402,8 +8167,8 @@ Action items from last meeting\
             is not
     -   \#action jdarcy to finish this up
 
-\
-GlusterFS 3.7\
+
+GlusterFS 3.7
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.0>
@@ -8416,8 +8181,8 @@ GlusterFS 3.7\
     to release-3.7
 -    <http://review.gluster.org/#/c/10157/> merged on master
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.3>
@@ -8432,8 +8197,8 @@ GlusterFS 3.6\
     to help out
 -   \#info 3.6.3 GA on 16 April
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.4>
@@ -8445,16 +8210,16 @@ GlusterFS 3.5\
 -   More patches merged, plan for a beta later this week
 -   waiting for RPMs before announcing 3.5.3beta1
 
-\
-GlusterFS 4.0\
+
+GlusterFS 4.0
 
 -   Tracker:
     <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 -   \#action meeting on 17 April
 
-\
-\
-Other items\
+
+
+Other items
 
 -   Gluster Summit:
     <http://www.gluster.org/community/documentation/index.php/GlusterSummit2015>
@@ -8480,14 +8245,14 @@ Other items\
     -   JustinClift would like to get the Google OAuth plugin working
         soon too.  Google's OpenID support ceases in 5 days after all.
 
-\
-\
-8th April 2015\
-\
-Action items from last meeting\
+
+
+8th April 2015
+
+Action items from last meeting
 
 -   tigert to continue investigating the blog post duplication
-    -   \
+    -   
 -   hchiramm will share the o**utc**ome of the non-mailinglist packagng
     discussions on the mailinglist (including the Board)
     -   TBD
@@ -8496,26 +8261,26 @@ Action items from last meeting\
     -   from the oVirt side:
         <http://www.ovirt.org/Features/GlusterFS-Hyperconvergence>
 -   spot to reach out to community about website messaging (slogan)
-    -   \
+    -   
 -   hagarth to carry forward discussion on automated builds for various
     platforms in gluster-infra ML
-    -   \
+    -   
 -   telmich will send an email to the gluster-users list about Gluster
     support in QEMU on Debian/Ubuntu
-    -   \
+    -   
 -   hagarth will post more details about an overlay xlator
     (container targetted) when he has a bit more clarity (and post
     his hacks)
-    -   \
+    -   
 -   firemanxbr to submit a patch for 3.6.3, change IP addr.
-    -   \
+    -   
 -   jdarcy to schedule a 4.0 catch up meeting next week
-    -   \
+    -   
 -   kshlm to propose gluster winter of code ideas on blog/mailing lists.
-    -   \
+    -   
 
-\
-GlusterFS 3.7\
+
+GlusterFS 3.7
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.7.0>
@@ -8525,8 +8290,8 @@ GlusterFS 3.7\
     -   Spurious failure list:
         <https://public.pad.fsfe.org/p/gluster-spurious-failures>
 
-\
-GlusterFS 3.6\
+
+GlusterFS 3.6
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.6.3>
@@ -8538,8 +8303,8 @@ GlusterFS 3.6\
         Jenkins regression test issues and el5 distro breakage
     -   beta2 released 04/01
 
-\
-GlusterFS 3.5\
+
+GlusterFS 3.5
 
 -   Tracker:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.5.4>
@@ -8550,14 +8315,14 @@ GlusterFS 3.5\
     delayed due to Jenkins issues and el5 distro breakage
 -   More patches merged, plan for a beta later this week
 
-\
-GlusterFS 3.4\
+
+GlusterFS 3.4
 
 -   3.4.7 released today:
     <https://www.gluster.org/pipermail/gluster-users/2015-April/021433.html>
 
-\
-GlusterFS 4.0\
+
+GlusterFS 4.0
 
 -   Tracker needs creating:
     <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-4.0.0>
@@ -8565,34 +8330,34 @@ GlusterFS 4.0\
         -   jdarcy:
             <https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0>
 
-\
-Other items\
 
--   \
+Other items
 
-\
+-   
+
+
 Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-04-08/gluster-meeting.2015-04-08-12.01.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-04-08/gluster-meeting.2015-04-08-12.01.html>
 Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-04-08/gluster-meeting.2015-04-08-12.01.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-04-08/gluster-meeting.2015-04-08-12.01.txt>
 Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-04-08/gluster-meeting.2015-04-08-12.01.log.html>\
-\
-\
-1 April 2015\
-\
-Meeting Agenda\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-04-08/gluster-meeting.2015-04-08-12.01.log.html>
+
+
+1 April 2015
+
+Meeting Agenda
 
 -   logs: <http://meetbot.fedoraproject.org/gluster-meeting/2015-04-01>
 
-\
+
 
 -   Roll call
     -   hagarth
 
-\
-\
-Action items from the last meeting(s)\
+
+
+Action items from the last meeting(s)
 
 -   tigert to continue investigating the blog post duplication
     -   not resolved, uncertain as to cause
@@ -8635,7 +8400,7 @@ Action items from the last meeting(s)\
     -   Done
 -   kshlm to propose gluster winter of code ideas on blog/mailing lists.
 
-\
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -8648,9 +8413,9 @@ Action items from the last meeting(s)\
             Jenkins regression test issues and el5 distro breakage
         -   beta2 released 04/01
     -   Other?
-        -   \
+        -   
 
-\
+
 
 -   Gluster 3.5
     -   Tracker:
@@ -8663,7 +8428,7 @@ Action items from the last meeting(s)\
         breakage
     -   More patches merged, plan for a beta later this week
 
-\
+
 
 -   Gluster 3.4
     -   Tracker:
@@ -8676,7 +8441,7 @@ Action items from the last meeting(s)\
         -   testing?
         -   GA? Before March 31?
 
-\
+
 
 -   Gluster next
     -   3.7:
@@ -8685,7 +8450,7 @@ Action items from the last meeting(s)\
         <http://www.gluster.org/community/documentation/index.php/Planning40>
         -   results of the meeting from 26 Feb?
 
-\
+
 
 -   Other Agenda items
     -   docs
@@ -8694,24 +8459,24 @@ Action items from the last meeting(s)\
     -   Gluster ~~Summer~~  Winter of Code
     -   Static Analysis results
 
-\
-\
-25 March 2015\
-\
-Meeting Agenda\
+
+
+25 March 2015
+
+Meeting Agenda
 
 -   logs: <http://meetbot.fedoraproject.org/gluster-meeting/2015-03-25/>
 
-\
+
 
 -   Roll call
     -   hagarth
     -   kkeithley
     -   tigert
 
-\
-\
-Action items from the last meeting(s)\
+
+
+Action items from the last meeting(s)
 
 -   tigert to continue investigating the blog post duplication
     -   not resolved, uncertain as to cause
@@ -8755,7 +8520,7 @@ Action items from the last meeting(s)\
 -   dlambrig to contact other devs about the spurious failures
     -   JustinClift to follow up with dlambrig about this, no status
 
-\
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -8768,9 +8533,9 @@ Action items from the last meeting(s)\
             Jenkins regression test issues and el5 distro breakage
         -   beta2 by EOW
     -   Other?
-        -   \
+        -   
 
-\
+
 
 -   3.5.4
     -   Tracker:
@@ -8783,7 +8548,7 @@ Action items from the last meeting(s)\
         breakage
     -   More patches merged, plan for a beta later this week
 
-\
+
 
 -   3.4.7
     -   Tracker:
@@ -8796,7 +8561,7 @@ Action items from the last meeting(s)\
         -   testing?
         -   GA? Before March 31?
 
-\
+
 
 -   Gluster next
     -   3.7:
@@ -8805,7 +8570,7 @@ Action items from the last meeting(s)\
         <http://www.gluster.org/community/documentation/index.php/Planning40>
         -   results of the meeting from 26 Feb?
 
-\
+
 
 -   Other Agenda items
     -   Fix regression tests with spurious failures
@@ -8814,20 +8579,20 @@ Action items from the last meeting(s)\
     -   Gluster Summit Barcelona, second week in May
     -   Gluster ~~Summer~~  Winter of Code
 
-\
-\
-\
-\
-18 March 2015\
-\
-Meeting Agenda\
-\
+
+
+
+
+18 March 2015
+
+Meeting Agenda
+
 
 -   Roll call
 
-\
-\
-Action items from the last meeting(s)\
+
+
+Action items from the last meeting(s)
 
 -   tigert to continue investigating the blog post duplication
     -   not resolved, uncertain as to cause
@@ -8875,7 +8640,7 @@ Action items from the last meeting(s)\
 -   dlambrig to contact other devs about the spurious failures
     -   JustinClift to follow up with dlambrig about this, no status
 
-\
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -8888,9 +8653,9 @@ Action items from the last meeting(s)\
             Jenkins regression test issues and el5 distro breakage
         -   beta2 by EOW
     -   Other?
-        -   \
+        -   
 
-\
+
 
 -   3.5.4
     -   Tracker:
@@ -8903,7 +8668,7 @@ Action items from the last meeting(s)\
         breakage
     -   More patches merged, plan for a beta later this week
 
-\
+
 
 -   3.4.7
     -   Tracker:
@@ -8916,7 +8681,7 @@ Action items from the last meeting(s)\
         -   testing?
         -   GA? Before March 31?
 
-\
+
 
 -   Gluster next
     -   3.7:
@@ -8925,7 +8690,7 @@ Action items from the last meeting(s)\
         <http://www.gluster.org/community/documentation/index.php/Planning40>
         -   results of the meeting from 26 Feb?
 
-\
+
 
 -   Other Agenda items
     -   Fix regression tests with spurious failures
@@ -8933,26 +8698,26 @@ Action items from the last meeting(s)\
     -   Awesum Web Presence
     -   Gluster Summit Barcelone, second week in May
 
-\
-\
-\
-\
-\
-11 March 2015\
-\
-Meeting Log\
+
+
+
+
+
+11 March 2015
+
+Meeting Log
 
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2015-03-11/gluster-meeting.2015-03-11-12.01.html>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
 
-\
-\
-Action items from the last meeting(s)\
+
+
+Action items from the last meeting(s)
 
 -   tigert to continue investigating the blog post duplication
     -   Still working on this
@@ -8996,7 +8761,7 @@ Action items from the last meeting(s)\
 -   dlambrig to contact other devs about the spurious failures
     -   JustinClift to follow up with dlambrig about this
 
-\
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -9008,9 +8773,9 @@ Action items from the last meeting(s)\
         -   Schedule: release 3.6.3 ~~before Feb 20~~ - delayed due to
             Jenkins regression test issues and el5 distro breakage
     -   Other?
-        -   \
+        -   
 
-\
+
 
 -   3.5.4
     -   Tracker:
@@ -9021,9 +8786,9 @@ Action items from the last meeting(s)\
     -   Schedule: 3.5 beta/update somewhere next week ~~(week of
         20 Feb)~~ - delayed due to Jenkins issues and el5 distro
         breakage
-    -   \
+    -   
 
-\
+
 
 -   3.4.7
     -   Tracker:
@@ -9032,7 +8797,7 @@ Action items from the last meeting(s)\
         -   3.4.7beta1 is released
         -   Lala is firing scratch builds
 
-\
+
 
 -   Gluster next
     -   3.7:
@@ -9041,36 +8806,36 @@ Action items from the last meeting(s)\
         <http://www.gluster.org/community/documentation/index.php/Planning40>
         -   results of the meeting from 26 Feb?
 
-\
+
 
 -   Other Agenda items
-    -   \
+    -   
 
-\
-\
-\
-**4 March 2015**\
-\
-Meeting Log\
+
+
+
+**4 March 2015**
+
+Meeting Log
 
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2015-03-04/gluster-meeting.2015-03-04-12.00.html>
 -   ...paste zodbot \#endmeeting links here and post them to
     gluster-users@, gluster-devel@ and board@
 
-\
-Etherpad\
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name
 
-\
+
 
 -   Action Items from the last meeting(s)
     -   hchiramm and spot will check the blog duplication backend
@@ -9105,8 +8870,8 @@ Meeting Agenda\
         his hacks)
         -   TBD
 
-\
-\
+
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -9120,9 +8885,9 @@ Meeting Agenda\
         -   raghu suggests we wait another week to see how things go,
             and decide on eta at next meeting
     -   Other?
-        -   \
+        -   
 
-\
+
 
 -   3.5.4
     -   Tracker:
@@ -9133,16 +8898,16 @@ Meeting Agenda\
     -   Schedule: 3.5 beta/update somewhere next week ~~(week of
         20 Feb)~~ - delayed due to Jenkins issues and el5 distro
         breakage
-    -   \
+    -   
 
-\
+
 
 -   3.4.7
     -   Tracker:
         <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.4.7>
     -   Schedule: 
 
-\
+
 
 -   Gluster next
     -   3.7:
@@ -9155,7 +8920,7 @@ Meeting Agenda\
         <http://www.gluster.org/community/documentation/index.php/Planning40>
         -   results of the meeting from 26 Feb?
 
-\
+
 
 -   Other Agenda items
     -   Upcoming talks at conferences:
@@ -9165,21 +8930,21 @@ Meeting Agenda\
         -   <http://www.gluster.org/pipermail/gluster-devel/2015-January/043608.html>
             <http://www.gluster.org/pipermail/gluster-devel/2015-February/043727.html>
 
-\
+
 
 -   Website practical plans
     -   tigert will share an update about this
 
-\
+
 
 -   ... \[add your additional items here\]
 
-\
-\
-\
-**25 February 2015**\
-\
-Meeting Log\
+
+
+
+**25 February 2015**
+
+Meeting Log
 
 -   ...paste zodbot \#endmeeting links here and post them to
     gluster-users@, gluster-devel@ and board@
@@ -9190,20 +8955,20 @@ Meeting Log\
 -   14:05 &lt; zodbot&gt; Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-02-25/gluster-meeting.2015-02-25-12.01.log.html>
 
-\
-Etherpad\
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name
 
-\
+
 
 -   Action  Items
     -   Last meeting
@@ -9230,8 +8995,8 @@ Meeting Agenda\
         -   jimjag to engage the board, asking for their direction and
             input for both 3.7, and 4.0 releases
 
-\
-\
+
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -9243,9 +9008,9 @@ Meeting Agenda\
         -   Schedule: release 3.6.3 ~~before Feb 20~~ - delayed due to
             Jenkins regression test issues
     -   Other?
-        -   \
+        -   
 
-\
+
 
 -   3.5.4
     -   Tracker:
@@ -9255,16 +9020,16 @@ Meeting Agenda\
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
     -   Schedule: 3.5 beta/update somewhere next week ~~(week of
         20 Feb)~~ - delayed due to Jenkins issues
-    -   \
+    -   
 
-\
+
 
 -   3.4.7
     -   Tracker:
         <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.4.7>
     -   Schedule: 
 
-\
+
 
 -   Gluster next
     -   3.7:
@@ -9275,31 +9040,31 @@ Meeting Agenda\
         -   Meeting tomorrow 11:00 UTC:
             <http://www.gluster.org/pipermail/gluster-devel/2015-February/043960.html>
 
-\
+
 
 -   Other Agenda items
     -   Upcoming talks at conferences:
         <https://public.pad.fsfe.org/p/gluster-events>
     -   GSOC 2015
 
-\
+
 
 -   Update?
 -   <http://www.gluster.org/pipermail/gluster-devel/2015-January/043608.html>
     <http://www.gluster.org/pipermail/gluster-devel/2015-February/043727.html>
 
-\
+
 
 -   Website practical plans \[tigert\]
     -   Mail thread for reference:
         <http://www.gluster.org/pipermail/gluster-infra/2015-February/000772.html>
 -   ... \[add your additional items here\]
 
-\
-\
-**18 February 2015**\
-\
-Meeting Log\
+
+
+**18 February 2015**
+
+Meeting Log
 
 -   14:07 &lt; zodbot&gt; Minutes:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-02-18/gluster-meeting.2015-02-18-12.03.html>
@@ -9308,20 +9073,20 @@ Meeting Log\
 -   14:07 &lt; zodbot&gt; Log:
     <http://meetbot.fedoraproject.org/gluster-meeting/2015-02-18/gluster-meeting.2015-02-18-12.03.log.html>
 
-\
-Etherpad\
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name
 
-\
+
 
 -   Action  Items
     -   Last meeting
@@ -9346,8 +9111,8 @@ Meeting Agenda\
         -   jimjag to engage the board, asking for their direction and
             input for both 3.7, and 4.0 releases
 
-\
-\
+
+
 
 -   Gluster 3.6
     -   AI: raghu\` will send a notification about 3.6.3beta1 to the
@@ -9360,9 +9125,9 @@ Meeting Agenda\
         -   Next Release - 3.6.3
         -   Schedule: release 3.6.3 before Feb 20
     -   Other?
-        -   \
+        -   
 
-\
+
 
 -   3.5.4
     -   Tracker:
@@ -9371,16 +9136,16 @@ Meeting Agenda\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.4>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
     -   Schedule: 3.5 beta/update somewhere next week (week of 20 Feb)
-    -   \
+    -   
 
-\
+
 
 -   3.4.7
     -   Tracker:
         <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.4.7>
     -   Schedule: 
 
-\
+
 
 -   Gluster next
     -   3.7:
@@ -9388,7 +9153,7 @@ Meeting Agenda\
     -   4.0:
         <http://www.gluster.org/community/documentation/index.php/Planning40>
 
-\
+
 
 -   Other Agenda items
     -   Upcoming talks at conferences:
@@ -9399,38 +9164,38 @@ Meeting Agenda\
             <http://www.gluster.org/pipermail/gluster-devel/2015-February/043727.html>
     -   ... \[add your additional items here\]
 
-\
-\
-**11 February 2015**\
-\
-Meeting Log\
+
+
+**11 February 2015**
+
+Meeting Log
 
 -   Paste from fedorabot
 -   email them to gluster-users@gluster.org, gluster-devel@gluster.org
     and board@gluster.org
 
 14:14 &lt; zodbot&gt; Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-02-11/gluster-meeting.2015-02-11-12.01.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-02-11/gluster-meeting.2015-02-11-12.01.html>
 14:14 &lt; zodbot&gt; Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-02-11/gluster-meeting.2015-02-11-12.01.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-02-11/gluster-meeting.2015-02-11-12.01.txt>
 14:14 &lt; zodbot&gt; Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-02-11/gluster-meeting.2015-02-11-12.01.log.html>\
-\
-\
-\
-Etherpad\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-02-11/gluster-meeting.2015-02-11-12.01.log.html>
+
+
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name
 
-\
+
 
 -   Action  Items
     -   Last meeting
@@ -9452,8 +9217,8 @@ Meeting Agenda\
         -   hagarth to carry forward discussion on automated builds for
             various platforms in gluster-infra ML.
 
-\
-\
+
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -9464,9 +9229,9 @@ Meeting Agenda\
         -   Next Release - 3.6.3
         -   Schedule: 
     -   Other?
-        -   \
+        -   
 
-\
+
 
 -   3.5.4
     -   Tracker:
@@ -9475,9 +9240,9 @@ Meeting Agenda\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.4>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
     -   Schedule: 
-    -   \
+    -   
 
-\
+
 
 -   3.4.7
     -   Tracker:
@@ -9486,7 +9251,7 @@ Meeting Agenda\
     -   in another meeting, still working the memory leak. Otherwise
         no change.
 
-\
+
 
 -   Gluster next
     -   3.7:
@@ -9494,7 +9259,7 @@ Meeting Agenda\
     -   4.0:
         <http://www.gluster.org/community/documentation/index.php/Planning40>
 
-\
+
 
 -   Other Agenda items
     -   Maintainer responsibilities
@@ -9514,38 +9279,38 @@ Meeting Agenda\
     -   The gluster board's input and direction on our features for
         3.7/4.0 would be cool.  Can JimJag engage them for this?
 
-\
-\
-\
-**4 February 2015**\
-\
-Meeting Log\
+
+
+
+**4 February 2015**
+
+Meeting Log
 
 -   Paste from fedorabot
 
 14:02 &lt; zodbot&gt; Meeting ended Wed Feb  4 13:02:32 2015 UTC.
-Information about MeetBot at <http://wiki.debian.org/MeetBot> .\
+Information about MeetBot at <http://wiki.debian.org/MeetBot> .
 14:02 &lt; zodbot&gt; Minutes:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-02-04/gluster-meeting.2015-02-04-12.00.html>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-02-04/gluster-meeting.2015-02-04-12.00.html>
 14:02 &lt; zodbot&gt; Minutes (text):
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-02-04/gluster-meeting.2015-02-04-12.00.txt>\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-02-04/gluster-meeting.2015-02-04-12.00.txt>
 14:02 &lt; zodbot&gt; Log:
-<http://meetbot.fedoraproject.org/gluster-meeting/2015-02-04/gluster-meeting.2015-02-04-12.00.log.html>\
-\
-\
-Etherpad\
+<http://meetbot.fedoraproject.org/gluster-meeting/2015-02-04/gluster-meeting.2015-02-04-12.00.log.html>
+
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name
 
-\
+
 
 -   Action  Items
     -   Last meeting
@@ -9566,8 +9331,8 @@ Meeting Agenda\
             various platforms in gluster-infra ML.
             -   TBD
 
-\
-\
+
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -9577,9 +9342,9 @@ Meeting Agenda\
     -   Next Release - 3.6.3
     -   Schedule - TBD
     -   Other?
-    -   \
+    -   
 
-\
+
 
 -   3.5.4
     -   Tracker:
@@ -9588,9 +9353,9 @@ Meeting Agenda\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.4>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
     -   Schedule - TBD
-    -   \
+    -   
 
-\
+
 
 -   3.4.7
     -   Tracker:
@@ -9601,13 +9366,13 @@ Meeting Agenda\
     -   in another meeting, still working the memory leak. Otherwise
         no change.
 
-\
+
 
 -   Gluster next
     -   3.7
     -   4.0
 
-\
+
 
 -   Other Agenda items
     -   Upcoming talks at conferences:
@@ -9618,22 +9383,22 @@ Meeting Agenda\
     -   Small file performance
     -   liburcu installation on jenkins slaves
 
-\
-\
-**28 January 2015**\
-\
-Meeting Log\
+
+
+**28 January 2015**
+
+Meeting Log
 
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2015-01-28/gluster-meeting.2015-01-28-12.02.html>
 
-\
-Etherpad\
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
@@ -9643,7 +9408,7 @@ Meeting Agenda\
         -   JustinClift - arrived late
         -   purpleidea
 
-\
+
 
 -   Action  Items
     -   Last meeting
@@ -9675,8 +9440,8 @@ Meeting Agenda\
             in gluster-devel
             -   DONE
 
-\
-\
+
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -9686,9 +9451,9 @@ Meeting Agenda\
     -   Next Release - 3.6.3
     -   Schedule - TBD
     -   Other?
-    -   \
+    -   
 
-\
+
 
 -   3.5.4
     -   Tracker:
@@ -9697,9 +9462,9 @@ Meeting Agenda\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.4>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
     -   Schedule - TBD
-    -   \
+    -   
 
-\
+
 
 -   3.4.7
     -   Tracker:
@@ -9710,13 +9475,13 @@ Meeting Agenda\
     -   in another meeting, still working the memory leak. Otherwise
         no change.
 
-\
+
 
 -   Gluster next
     -   3.7
     -   4.0
 
-\
+
 
 -   Other Agenda items
     -   Upcoming talks at conferences
@@ -9724,21 +9489,21 @@ Meeting Agenda\
         <http://www.gluster.org/pipermail/gluster-devel/2015-January/043608.html>
     -   Small file performance
 
-\
-**21 January 2015**\
-\
-Meeting Log\
+
+**21 January 2015**
+
+Meeting Log
 
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2015-01-21/gluster-meeting.2015-01-21-12.01.html>
 
-\
-Etherpad\
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
@@ -9746,7 +9511,7 @@ Meeting Agenda\
         -   hagarth - Vijay
         -   kkeithley - Kaleb (but on another call, so 10%)
 
-\
+
 
 -   Agenda  Items
     -   Last meeting
@@ -9775,8 +9540,8 @@ Meeting Agenda\
             -   started, still WIP:
                 <http://www.gluster.org/community/documentation/index.php/Features/Improved_POSIX_ACLs>
 
-\
-\
+
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -9788,9 +9553,9 @@ Meeting Agenda\
     -   Next Release - 3.6.2
     -   Schedule - GA, week of 1/19
     -   Other?
-    -   \
+    -   
 
-\
+
 
 -   3.5.4
     -   Tracker:
@@ -9799,9 +9564,9 @@ Meeting Agenda\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.4>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
     -   Schedule - TBD
-    -   \
+    -   
 
-\
+
 
 -   3.4.7
     -   Tracker:
@@ -9812,36 +9577,36 @@ Meeting Agenda\
     -   in another meeting, still working the memory leak. Otherwise
         no change.
 
-\
+
 
 -   Gluster next
     -   3.7
     -   4.0
 
-\
+
 
 -   Other Agenda items
     -   Unit test / cmockery
     -   Upcoming talks at conferences
 
-\
-\
-\
-\
-**14 January 2015**\
-\
-Meeting Log\
+
+
+
+
+**14 January 2015**
+
+Meeting Log
 
 -   ...paste zodbot output from \#endmeeting
 
-\
-Etherpad\
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
@@ -9849,7 +9614,7 @@ Meeting Agenda\
         -   hagarth - Vijay
         -   ndevos - Niels
 
-\
+
 
 -   Agenda  Items
     -   Last meeting
@@ -9895,8 +9660,8 @@ Meeting Agenda\
         -   spot will send out an email with upcoming Gluster events and
             meetups
 
-\
-\
+
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -9908,9 +9673,9 @@ Meeting Agenda\
     -   Next Release - 3.6.2
     -   Schedule - GA TBD, most likely in the week of 01/12
     -   Other?
-    -   \
+    -   
 
-\
+
 
 -   3.5.4
     -   Tracker:
@@ -9919,9 +9684,9 @@ Meeting Agenda\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.4>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
     -   Schedule - TBD
-    -   \
+    -   
 
-\
+
 
 -   3.4.7
     -   Tracker:
@@ -9930,43 +9695,43 @@ Meeting Agenda\
         <https://bugzilla.redhat.com/show_bug.cgi?id=1154714>
     -   Schedule  - TBD
 
-\
+
 
 -   Gluster next
     -   3.7
     -   4.0
     -   Small file performance
 
-\
+
 
 -   Other Agenda items
     -   Upcoming talks at conferences
-    -   \
+    -   
 
-\
-\
-\
-**7 January 2015**\
-\
-Meeting Log\
+
+
+
+**7 January 2015**
+
+Meeting Log
 
 -   ...paste zodbot output from \#endmeeting
 
-\
-Etherpad\
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name
-        -   \
+        -   
 
-\
+
 
 -   Agenda  Items
     -   Last meeting
@@ -10014,8 +9779,8 @@ Meeting Agenda\
         -   hagarth to contact Rikki Endsley about fixing the twitter
             glusterfs domain squatter problem
 
-\
-\
+
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -10027,9 +9792,9 @@ Meeting Agenda\
     -   Next Release - 3.6.2
     -   Schedule - GA TBD, most likely in the week of 01/12
     -   Other?
-    -   \
+    -   
 
-\
+
 
 -   3.5.4
     -   Tracker:
@@ -10038,9 +9803,9 @@ Meeting Agenda\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.4>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
     -   Schedule - TBD
-    -   \
+    -   
 
-\
+
 
 -   3.4.7
     -   Tracker:
@@ -10049,43 +9814,43 @@ Meeting Agenda\
         <https://bugzilla.redhat.com/show_bug.cgi?id=1154714>
     -   Schedule  - TBD
 
-\
+
 
 -   Gluster next
     -   3.7
     -   4.0
     -   Small file performance
 
-\
+
 
 -   Other Agenda items
     -   Patches to release branches.
     -   Duplication of posts on Facebook?
     -   Announcing events: FOSDEM, devconf.cz, ...
 
-\
-\
-**17 December 2014**\
-\
-Meeting Log\
+
+
+**17 December 2014**
+
+Meeting Log
 
 -   ...paste zodbot output from \#endmeeting
 
-\
-Etherpad\
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name
-        -   \
+        -   
 
-\
+
 
 -   Agenda  Items
     -   Last meeting
@@ -10144,8 +9909,8 @@ Meeting Agenda\
                 should co-ordinate.
         -   Discuss stabiity issues and directions
 
-\
-\
+
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -10157,9 +9922,9 @@ Meeting Agenda\
     -   Next Release - 3.6.2
     -   Schedule - GA TBD
     -   Other?
-    -   \
+    -   
 
-\
+
 
 -   3.5.4
     -   Tracker:
@@ -10168,9 +9933,9 @@ Meeting Agenda\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.4>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
     -   Schedule - TBD
-    -   \
+    -   
 
-\
+
 
 -   3.4.7
     -   Tracker:
@@ -10179,14 +9944,14 @@ Meeting Agenda\
         <https://bugzilla.redhat.com/show_bug.cgi?id=1154714>
     -   Schedule  - TBD
 
-\
+
 
 -   Gluster next
     -   3.7
     -   4.0
     -   Small file performance
 
-\
+
 
 -   Other Agenda items
     -   Ubuntu issue?
@@ -10203,30 +9968,30 @@ Meeting Agenda\
         <https://github.com/purpleidea/puppet-gluster/commit/9b5f690da9f6c000325682f5b8e0b8003eeb5219#diff-7cb3f60a533975d869ffd4a772d66cfeR1>
         -   (Will merge to master soon, after some brief testing)
 
-\
-\
-\
-**10 December 2014**\
-\
-Meeting Log\
+
+
+
+**10 December 2014**
+
+Meeting Log
 
 -   ...paste zodbot output from \#endmeeting
 
-\
-Etherpad\
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name
-        -   \
+        -   
 
-\
+
 
 -   Agenda  Items
     -   Last meeting
@@ -10250,7 +10015,7 @@ Meeting Agenda\
         -   davemc to chat semiosis on ubuntu release
         -   follow up on Rackspace regressions
 
-\
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -10262,9 +10027,9 @@ Meeting Agenda\
     -   Next Release - 3.6.2
     -   Schedule - GA on 10th December
     -   Other?
-    -   \
+    -   
 
-\
+
 
 -   3.5.4
     -   Tracker:
@@ -10273,9 +10038,9 @@ Meeting Agenda\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.4>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
     -   Schedule - TBD
-    -   \
+    -   
 
-\
+
 
 -   3.4.7
     -   Tracker:
@@ -10284,35 +10049,35 @@ Meeting Agenda\
         <https://bugzilla.redhat.com/show_bug.cgi?id=1154714>
     -   Schedule  - TBD
 
-\
+
 
 -   Gluster next
     -   BitRot hangout done yesterday
     -   Features for 3.7
     -   Small file performance
 
-\
+
 
 -   Other Agenda items
     -   Ubuntu issue?
     -   Gerrit upgrade
 
-\
-\
-**3rd December 2014**\
-\
-Meeting Log\
 
--   \
 
-\
-Etherpad\
+**3rd December 2014**
+
+Meeting Log
+
+-   
+
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
@@ -10321,7 +10086,7 @@ Meeting Agenda\
         -   Vijay
         -   Deb
 
-\
+
 
 -   Agenda  Items
     -   Last meeting
@@ -10350,7 +10115,7 @@ Meeting Agenda\
         -   davemc to chat semiosis on ubuntu release
         -   follow up on Rackspace regressions
 
-\
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -10362,9 +10127,9 @@ Meeting Agenda\
     -   Next Release - 3.6.2
     -   Schedule - GA on 10th December
     -   Other?
-    -   \
+    -   
 
-\
+
 
 -   3.5.4
     -   Tracker:
@@ -10373,9 +10138,9 @@ Meeting Agenda\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.4>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
     -   Schedule - TBD
-    -   \
+    -   
 
-\
+
 
 -   3.4.7
     -   Tracker:
@@ -10385,14 +10150,14 @@ Meeting Agenda\
     -   **3.4.6 announced 18-Nov**
     -   Schedule  - TBD
 
-\
+
 
 -   Gluster next
     -   BitRot hangout done yesterday
     -   Features for 3.7
     -   Small file performance
 
-\
+
 
 -   Other Agenda items
     -   Ubuntu issue?
@@ -10400,21 +10165,21 @@ Meeting Agenda\
     -   Application list that supports Gluster:
         <http://www.gluster.org/community/documentation/index.php/Native_Gluster_support_in_Applications>
 
-\
-**26th November 2014**\
-\
-Meeting Log\
 
--   \
+**26th November 2014**
 
-\
-Etherpad\
+Meeting Log
+
+-   
+
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
@@ -10423,7 +10188,7 @@ Meeting Agenda\
         -   Vijay
         -   Deb
 
-\
+
 
 -   Agenda  Items
     -   Last meeting
@@ -10449,7 +10214,7 @@ Meeting Agenda\
             website
             -   Still needs to be done
 
-\
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -10461,9 +10226,9 @@ Meeting Agenda\
     -   Glusterfs packaging in CentOS
     -   Target next release ("Early and often" Mantra)
     -   Other?
-    -   \
+    -   
 
-\
+
 
 -   3.5.3
     -   Tracker:
@@ -10473,7 +10238,7 @@ Meeting Agenda\
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
     -   **3.5.3 announced 18-Nov**
 
-\
+
 
 -   3.4.6
     -   Tracker:
@@ -10481,35 +10246,35 @@ Meeting Agenda\
     -   Tracker for 3.4.7
         <https://bugzilla.redhat.com/show_bug.cgi?id=1154714>
     -   **3.4.6 announced 18-Nov**
-    -   \
+    -   
 
-\
+
 
 -   Gluster next
     -   Fail on first future feature release:
     -   Small file performance
 
-\
+
 
 -   Other Agenda items
     -   Ubuntu issue?
     -   Gerrit upgrade
 
-\
-**19th November 2014**\
-\
-Meeting Log\
+
+**19th November 2014**
+
+Meeting Log
 
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2014-11-19/gluster-meeting.2014-11-19-12.04.html>
 
-\
-Etherpad\
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
@@ -10519,13 +10284,13 @@ Meeting Agenda\
         -   hchiramm -  Humble
         -   JustinClift (last few minutes)
 
-\
+
 
 -   Agenda  Items
     -   Last meeting
         -    hagarth to update maintainers file
             -   TBD
-        -   \
+        -   
         -   *ACTION*: hagarth to send an email about release maintainer
             for 3.6 
             -    Done
@@ -10545,7 +10310,7 @@ Meeting Agenda\
             website
             -   Still needs to be done
 
-\
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -10557,9 +10322,9 @@ Meeting Agenda\
     -   Glusterfs packaging in CentOS
     -   Target next release ("Early and often" Mantra)
     -   Other?
-    -   \
+    -   
 
-\
+
 
 -   3.5.3
     -   Tracker:
@@ -10569,7 +10334,7 @@ Meeting Agenda\
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
     -   **3.5.3 nnounced 18-Nov**
 
-\
+
 
 -   3.4.6
     -   Tracker:
@@ -10579,12 +10344,12 @@ Meeting Agenda\
     -   **3.4.6 announced 18-Nov**
     -   Query: how long do we support 3.4 futures?
 
-\
+
 
 -   Gluster next
     -    jdarcy to convene a meeting to discuss improvements in small
         file performance
-        -   \
+        -   
     -   other targets?
         -    Features beyond 3.6.0 from
             <http://www.gluster.org/community/doFeatures?>
@@ -10596,7 +10361,7 @@ Meeting Agenda\
             -   Some items need to be turned into feature pages (others
                 already exist as such)
 
-\
+
 
 -   Other Agenda items
 -   Getting GlusterFS into Ubuntu is blocked on hagarth's review of the
@@ -10607,30 +10372,30 @@ Meeting Agenda\
     -   3.6 -- <http://review.gluster.org/8351>;
     -   3.5 -- <http://review.gluster.org/7605>
 
-\
+
 
 -   We   would like to ask for folks who would like to hold a 10 minute
     GHO   (Gluster Hangout) video recording on any topic. 
     -   We need volunteers! contact davemc
 
-\
-\
-\
-\
-12th November 2014\
-\
-Meeting Log\
+
+
+
+
+12th November 2014
+
+Meeting Log
 
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2014-11-12/gluster-meeting.2014-11-12-12.03.html>
 
-\
-Etherpad\
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
@@ -10643,8 +10408,8 @@ Meeting Agenda\
     -   Kaleb - kkeithley
     -   ndevos - Niels de Vos
 
-\
-\
+
+
 
 -   Agenda  Items
     -   Last meeting
@@ -10660,7 +10425,7 @@ Meeting Agenda\
         -   TBD  ndevos, lalatenduM, kkeithley and Humble to propose a
             long term solution to the packaging problem in CentOS/RHEL
 
-\
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -10676,7 +10441,7 @@ Meeting Agenda\
     -   Other?
     -   \~300 3.6.0 downloads though 9-Nov-2014
 
-\
+
 
 -   3.5.3
     -   Tracker:
@@ -10688,7 +10453,7 @@ Meeting Agenda\
         -   libgfapi symbol versions? IOW beta3, or ?
         -   \#agreed, libgfapi symbol versions will be in 3.5.4
 
-\
+
 
 -   3.4.6
     -   Tracker:
@@ -10701,12 +10466,12 @@ Meeting Agenda\
         -   libgfapi symbol versions? IOW beta3, or ?
         -   \#agreed libgfapi symbol versions will be in 3.4.7
 
-\
+
 
 -   Gluster next
     -    jdarcy to convene a meeting to discuss improvements in small
         file performance
-        -   \
+        -   
     -   other targets?
         -    Features beyond 3.6.0 from
             <http://www.gluster.org/community/doFeatures?>
@@ -10718,7 +10483,7 @@ Meeting Agenda\
             -   Some items need to be turned into feature pages (others
                 already exist as such)
 
-\
+
 
 -   Other Agenda items
     -   We  would like to ask for folks who would like to hold a 10
@@ -10735,30 +10500,30 @@ Meeting Agenda\
             -   Others
         -   We need volunteers! contact davemc
 
-\
-\
-6th November 2014\
-\
-Meeting Log\
+
+
+6th November 2014
+
+Meeting Log
 
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2014-10-29/gluster-meeting.2014-10-29-12.02.html>
 
-\
-Etherpad\
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name
     -    
 
-\
-\
+
+
 
 -   Agenda  Items
     -   Last meeting
@@ -10776,7 +10541,7 @@ Meeting Agenda\
         -   review Humbles suggestion for moving to 3.6.1 quickly
             -    
 
-\
+
 
 -   Gluster 3.6
     -   Tracker:
@@ -10794,7 +10559,7 @@ Meeting Agenda\
     -   Long term solution for packaging
     -   Other?
 
-\
+
 
 -   3.5
     -   Tracker:
@@ -10804,7 +10569,7 @@ Meeting Agenda\
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
     -   **Targeted release date?**
 
-\
+
 
 -   3.4
     -   Tracker:
@@ -10819,7 +10584,7 @@ Meeting Agenda\
         <https://bugzilla.redhat.com/show_bug.cgi?id=1154714>
     -   **Targeted Release date?**
 
-\
+
 
 -   Gluster next
     -   get wider review of small file ideas for doable and practical
@@ -10850,27 +10615,27 @@ Meeting Agenda\
             -   Others
         -   We need volunteers! contact davemc
 
-\
-**29th October 2014**\
-\
-Meeting Log\
+
+**29th October 2014**
+
+Meeting Log
 
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2014-10-29/gluster-meeting.2014-10-29-12.02.html>
 
-\
-Etherpad\
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name 
 
-\
+
 
 -   Agenda Items
     -   FreeBSD Maintainer
@@ -10880,7 +10645,7 @@ Meeting Agenda\
         setup
         -    Justin to be pinged for update
 
-\
+
 
 -   davemc to get the GlusterFS Consultants and Support Company's page
     online
@@ -10892,7 +10657,7 @@ Meeting Agenda\
             discussed
             -   Updates?
 
-\
+
 
 -   3.6
     -   Release readiness check (Hagarth?)
@@ -10905,12 +10670,12 @@ Meeting Agenda\
         -   Blockers for release?
             -   <https://bugzilla.redhat.com/show_bugusers/.cgi?id=1155489>
 
-\
+
 
 -    update  on RHEL-6.6 issue (ndevos, kkeithley?)
     -    
 
-\
+
 
 -   POODLE security issue
     -   patch <http://review.gluster.org/#/c/8962/> (reviewers needed)
@@ -10918,16 +10683,16 @@ Meeting Agenda\
     -    davemc to draft advisory text from
         <http://review.gluster.org/#/c/8962>
 
-\
+
 
 -   GlusterFS and POODLE
 
-\
+
 
 -   This is related to CVE-2014-3566 a.k.a. POODLE. See 
     <http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2014-3566>
 
-\
+
 
 -   Since POODLE is specific to CBC cipher modes in  SSLv3,there is no
     way to prevent SSLv3 fallback on a system with an unpatched version
@@ -10936,15 +10701,15 @@ Meeting Agenda\
     they wish.  for this reason, we have changed the default cipher-mode
     specifications in the GlusterFS code.
 
-\
+
 
 -   The ssl-authz.t test script provides an example of how to combine
     the CBC exclusion with other criteria in a script. Ssl-authz.t can
     be found at
     <https://github.com/gluster/glusterfs/blob/master/tests/features/ssl-authz.t>
 
-\
-\
+
+
 
 -   Other 3.6
     -   Release outreach
@@ -10952,7 +10717,7 @@ Meeting Agenda\
         -   GHO video
     -   other?
 
-\
+
 
 -   3.5
     -   Tracker:
@@ -10961,9 +10726,9 @@ Meeting Agenda\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.3>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
     -   Targeted release?
-        -   \
+        -   
 
-\
+
 
 -   3.4
     -   Tracker:
@@ -10982,7 +10747,7 @@ Meeting Agenda\
         -   memory leak, 1127140
         -   rebalance data loss 1151308
         -   DHT rebalance 1151397
--   \
+-   
 -   GlusterFS next
     -   get wider review of small file ideas for doable and practical
         -   Updates?
@@ -10999,7 +10764,7 @@ Meeting Agenda\
                 <https://docs.google.com/document/d/1BRO_wv8xomPJ2NGFF9DvxXGiKkJzhZqb6wSqpSW_uDI/edit?usp=sharing>
             -   Some items need to be turned into feature pages (others
                 already exist as such)
--   \
+-   
 -   Other Agenda items
     -     set up  discussion on community involvement and beta testing 
         -   TBD, ideas welcome
@@ -11009,28 +10774,28 @@ Meeting Agenda\
             -   ndevos: ACK
             -   purpleidea: ACK
 
-\
-\
-**22nd October 2014**\
-\
-Meeting Log\
+
+
+**22nd October 2014**
+
+Meeting Log
 
 -    <http://meetbot.fedoraproject.org/gluster-meeting/2014-10-22/gluster-meeting.2014-10-22-12.01.html>
 
-\
-Etherpad\
+
+Etherpad
 
 -   <https://public.pad.fsfe.org/p/gluster-community-meetings>
 
-\
-Meeting Agenda\
-\
+
+Meeting Agenda
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name ;)
 
-\
+
 
 -   Agenda Items
     -   FreeBSD port maintainer
@@ -11061,7 +10826,7 @@ Meeting Agenda\
     -   Infrastructure for Tiering/Bitrot?waiting to see next steps
         -   Updates/discusssion?
 
-\
+
 
 -   3.4
     -   Tracker:
@@ -11081,7 +10846,7 @@ Meeting Agenda\
         -   rebalance data loss 1151308
         -   DHT rebalance 1151397
 
-\
+
 
 -   3.5
     -   Tracker:
@@ -11091,7 +10856,7 @@ Meeting Agenda\
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
     -   Targeted release?
 
-\
+
 
 -   3.6
     -   <http://www.gluster.org/community/doFeatures> beyond 3.6.0
@@ -11117,7 +10882,7 @@ Meeting Agenda\
             -   have a gluster-release RPM, I think we've settled on the
                 details, need to deploy it
 
-\
+
 
 -   GlusterFS next
     -   get wider review of small file ideas for doable and practical
@@ -11133,29 +10898,29 @@ Meeting Agenda\
             -   Some items need to be turned into feature pages (others
                 already exist as such)
 
-\
+
 
 -   Other Agenda items
     -     set up  discussion on community involvement and beta testing 
         -   TBD, ideas welcome
 
-\
-\
-\
-\
-**15th October 2014**\
-\
-Meeting Log\
+
+
+
+
+**15th October 2014**
+
+Meeting Log
 
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2014-10-15/gluster-meeting.2014-10-15-12.03.html>
 
-\
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name ;)
 
-\
+
 
 -   Agenda items
     -   hagarth to send out documentation pointers to new features in
@@ -11196,7 +10961,7 @@ Meeting Log\
             -   I have some valgrind logs of that  that I'm analyzing,
                 anyone else want to look at them?
     -   correct 3.6.0 dates in website
-        -   \
+        -   
     -   get wider review of small file ideas for doable and practical
         -   Are these sufficient?
             -   <http://supercolony.gluster.org/pipermail/gluster-devel/2014-October/042423.html>
@@ -11221,7 +10986,7 @@ Meeting Log\
             -   Injection to DB
             -   Via changelog
 
-\
+
 
 -   3.4
     -   Tracker:
@@ -11232,7 +10997,7 @@ Meeting Log\
         -   waiting for +1s on Raghavendra's DHT patches to merge
         -   now waiting for Pranith's associated AFR patches and review
 
-\
+
 
 -   3.5
     -   Tracker:
@@ -11241,7 +11006,7 @@ Meeting Log\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.3>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 
-\
+
 
 -   3.6
     -   <http://www.gluster.org/community/documentation/index.php/Planning36>
@@ -11256,12 +11021,12 @@ Meeting Log\
             -   <http://www.gluster.org/communitgluster> mailing list
                 devy/documentation/index.php/Planning36
 
-\
+
 
 -   Future
     -   get wider review of small file ideas for doable and practical
 
-\
+
 
 -   Other agenda items?
     -   About new multi node automation framework hosted in github
@@ -11273,21 +11038,21 @@ Meeting Log\
     -   RHEL-6.6 rh-common channel now provides glusterfs-3.6 (client)
         packages, conflicting with community versions
 
-\
-\
-**8th October 2014**\
-\
-Meeting Log\
+
+
+**8th October 2014**
+
+Meeting Log
 
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2014-10-08/gluster-meeting.2014-10-08-12.05.html>
 
-\
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name ;)
 
-\
+
 
 -   Agenda items from last meeting
     -   Humble to invite Soumya Deb to the Weekly GlusterFS Community
@@ -11337,20 +11102,20 @@ Meeting Log\
         page online
         -   Still TBD
         -    Soumya will be sending out an email  regarding this..
-        -   \
+        -   
     -   kkeithley to put 3.6.0 beta / rc on the Longevity Cluster
         -   Done
         -   see:
             <http://download.gluster.org/pub/gluster/glusterfs/dynamic-analysis/>
 
-\
+
 
 -   3.4
     -   Tracker:
         <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.4.6>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.4,n,z>
 
-\
+
 
 -   3.5
     -   Tracker:
@@ -11359,7 +11124,7 @@ Meeting Log\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.3>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 
-\
+
 
 -   3.6
     -   <http://www.gluster.org/community/documentation/index.php/Planning36>
@@ -11369,7 +11134,7 @@ Meeting Log\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.6.0>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.6,n,z>
 
-\
+
 
 -   Other agenda items?
     -   small-file performance feature page proposal at
@@ -11378,29 +11143,29 @@ Meeting Log\
             lookup-unhashed=auto for Gluster 3.7 seems tentatively
             accepted
 
-\
-\
-**1st October 2014**\
-\
-No meeting this week, due to long weekend in India\
-\
-\
-**24th September 2014**\
-\
-**Meeting Log**\
-\
+
+
+**1st October 2014**
+
+No meeting this week, due to long weekend in India
+
+
+**24th September 2014**
+
+**Meeting Log**
+
 
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2014-09-24/gluster-meeting.2014-09-24-12.07.html>
 
-\
-**Agenda**\
-\
+
+**Agenda**
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name ;)
 
-\
+
 
 -   Action items from last meeting
     -   ndevos and hagarth to discuss on gluster-devel (by 24th Sept)
@@ -11420,7 +11185,7 @@ No meeting this week, due to long weekend in India\
         -   Done -
             <http://supercolony.gluster.org/pipermail/gluster-users/2014-September/018814.html>
 
-\
+
 
 -   3.4
     -   Tracker:
@@ -11429,7 +11194,7 @@ No meeting this week, due to long weekend in India\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.4.6>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.4,n,z>
 
-\
+
 
 -   3.5
     -   Tracker:
@@ -11438,7 +11203,7 @@ No meeting this week, due to long weekend in India\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.3>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.5,n,z>
 
-\
+
 
 -   3.6
     -   <http://www.gluster.org/community/documentation/index.php/Planning36>
@@ -11448,29 +11213,29 @@ No meeting this week, due to long weekend in India\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.6.0>
     -   <http://review.gluster.org/#/q/status:open+project:glusterfs+branch:release-3.6,n,z>
 
-\
+
 
 -   Other items for discussion
     -   Add things here :)
 
-\
-\
-**17th September 2014**\
-\
-**Meeting Log**\
-\
+
+
+**17th September 2014**
+
+**Meeting Log**
+
 
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2014-09-17/gluster-meeting.2014-09-17-12.02.html>
 
-\
-**Agenda**\
-\
+
+**Agenda**
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name ;)
 
-\
+
 
 -   Action items from last meeting
     -   davemc to get the GlusterFS Consultants and Support Company's
@@ -11502,7 +11267,7 @@ No meeting this week, due to long weekend in India\
         gluster-devel and gluser-users
         -   After backups are working and tested.  Won't be this week.
 
-\
+
 
 -   3.4
     -   Tracker:
@@ -11510,7 +11275,7 @@ No meeting this week, due to long weekend in India\
     -   Open BZ's:
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.4.6>
 
-\
+
 
 -   3.5
     -   Tracker:
@@ -11518,7 +11283,7 @@ No meeting this week, due to long weekend in India\
     -   Open BZ's:
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.3>
 
-\
+
 
 -   3.6
     -   <http://www.gluster.org/community/documentation/index.php/Planning36>
@@ -11527,29 +11292,29 @@ No meeting this week, due to long weekend in India\
     -   Open BZ's:
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.6.0>
 
-\
+
 
 -   Other items to discuss
-    -   \
+    -   
 
-\
-\
-**10th September 2014**\
-\
-**Meeting Log**\
-\
+
+
+**10th September 2014**
+
+**Meeting Log**
+
 
 -   <http://meetbot.fedoraproject.org/gluster-meeting/2014-09-10/gluster-meeting.2014-09-10-12.01.html>
 
-\
-**Agenda**\
-\
+
+**Agenda**
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name ;)
 
-\
+
 
 -   Action items from last meeting
     -   JustinClift to email the GlusterFS Consultants data to davemc
@@ -11567,11 +11332,11 @@ No meeting this week, due to long weekend in India\
         -   Done -
             <http://supercolony.gluster.org/pipermail/gluster-devel/2014-September/042188.html>
         -   New slot is 8:30 PM IST / 15:00 UTC / 8:00 AM US PDT,
-            starting next meeting (17th Sep)\\
+            starting next meeting (17th Sep)\
     -   hagarth to send out a response to andersb\_'s email
         -   TBD later today
 
-\
+
 
 -   3.4
     -   3.4.6beta1 was released Monday (8 September) RPMs at
@@ -11583,7 +11348,7 @@ No meeting this week, due to long weekend in India\
     -   Looks like there will be a 3.4.6 beta2 when the outstanding
         patches are merged
 
-\
+
 
 -   3.5
     -   Tracker:
@@ -11593,7 +11358,7 @@ No meeting this week, due to long weekend in India\
     -   Does the rough ETA for 3.5.3 beta of this week look realistic
         still?
 
-\
+
 
 -   3.6
     -   <http://www.gluster.org/community/documentation/index.php/Planning36>
@@ -11602,7 +11367,7 @@ No meeting this week, due to long weekend in India\
     -   Open BZ's:
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.6.0>
 
-\
+
 
 -   Other items to discuss
     -   Problems with Gerrit :(
@@ -11621,18 +11386,18 @@ No meeting this week, due to long weekend in India\
             \#1127140
     -   Replacement for Gluster Forge
 
-\
-\
-3rd September 2014\
-\
-**Agenda**\
-\
+
+
+3rd September 2014
+
+**Agenda**
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name ;)
 
-\
+
 
 -   Action items from last meeting
     -   hagarth to review community meeting slot
@@ -11697,7 +11462,7 @@ No meeting this week, due to long weekend in India\
         -   <http://www.gluster.org/community/documentation/index.php/Planning36>
         -   Done
 
-\
+
 
 -   3.4
     -   Tracker:
@@ -11709,7 +11474,7 @@ No meeting this week, due to long weekend in India\
             waiting for feedback from reporter, and a fix!
     -   ETA for 3.4.6 beta release is Mon 8th Sept
 
-\
+
 
 -   3.5
     -   Tracker:
@@ -11718,7 +11483,7 @@ No meeting this week, due to long weekend in India\
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.3>
     -   Tentative ETA for 3.5.3 beta release is sometime next week
 
-\
+
 
 -   3.6
     -   Tracker:
@@ -11728,24 +11493,24 @@ No meeting this week, due to long weekend in India\
     -   Status: Still awaiting afrv2 and dht fixes - will need to push
         dates by one more week.
 
-\
+
 
 -   Other agenda items
     -   Please add your suggestions / ideas here (and be present at
         the meeting!) :)
 
-\
-\
-27th August 2014\
-\
-**Agenda**\
-\
+
+
+27th August 2014
+
+**Agenda**
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name ;)
 
-\
+
 
 -   Action items from last meeting
     -   lalatenduM send a bug triage email announcing the process, and
@@ -11809,7 +11574,7 @@ No meeting this week, due to long weekend in India\
         -   Completely missed it. :(
     -   ndevos to work on setting up periodic bug triage meetings
 
-\
+
 
 -   3.4
     -   3.4.6 Tracker
@@ -11817,13 +11582,13 @@ No meeting this week, due to long weekend in India\
         -   now with 'alias':
             <https://bugzilla.redhat.com/show_bug.cgi?id=glusterfs-3.4.6>
 
-\
+
 
 -   3.5
     -   3.5.3 Tracker
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.3>
 
-\
+
 
 -   3.6
     -   3.6.0 Tracker
@@ -11831,25 +11596,25 @@ No meeting this week, due to long weekend in India\
     -   AFR and DHT fixes still to land in 3.6. Prefer doing a test day
         after these fixes are in.
 
-\
+
 
 -   Other agenda items
-    -   \
+    -   
 
-\
-\
-\
-\
-20th August 2014\
-\
-**Agenda**\
-\
+
+
+
+
+20th August 2014
+
+**Agenda**
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name ;)
 
-\
+
 
 -   Action items from last meeting
     -   pranithk to send a list with components and their assignees -
@@ -11939,7 +11704,7 @@ No meeting this week, due to long weekend in India\
             -   Done.  Jose is building samba-4.1.11 for
                 download.gluster.org
 
-\
+
 
 -   3.4
     -   3.4.6 Tracker
@@ -11952,7 +11717,7 @@ No meeting this week, due to long weekend in India\
             reflect this.
         -   Humble has an action item to get this done. :)
 
-\
+
 
 -   3.5
     -   3.5.3 Tracker
@@ -11961,7 +11726,7 @@ No meeting this week, due to long weekend in India\
     -   Initial ETA for 3.5.3 beta is maybe next week friday
         (29th August)
 
-\
+
 
 -   3.6
     -   3.6.0 Tracker
@@ -11969,7 +11734,7 @@ No meeting this week, due to long weekend in India\
     -   AFR and DHT fixes still to land in 3.6. Prefer doing a test day
         after these fixes are in.
 
-\
+
 
 -   Other agenda items
     -   cppcheck fixes nag
@@ -11999,18 +11764,18 @@ No meeting this week, due to long weekend in India\
             supported by ndevos)
         -   other ideas?
 
-\
-\
-13th August 2014\
-\
-**Agenda**\
-\
+
+
+13th August 2014
+
+**Agenda**
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name ;)
 
-\
+
 
 -   Action items from last meeting
     -   pranithk to send a list with components and their assignees -
@@ -12041,9 +11806,9 @@ No meeting this week, due to long weekend in India\
     -   JustinClift to create blog post of latest leaderboard stats,
         after receiving from hagarth
         -   TBD, Justin to request the stats from Hagarth
-    -   \
+    -   
 
-\
+
 
 -   3.4
     -   3.4.6 Tracker
@@ -12055,20 +11820,20 @@ No meeting this week, due to long weekend in India\
         -   Prob a good idea.  We should ensure any written instuctions
             are also updated to reflect this.
 
-\
+
 
 -   3.5
     -   3.5.3 Tracker
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.5.3>
 
-\
+
 
 -   3.6
     -   3.6.0 Tracker
         <https://bugzilla.redhat.com/showdependencytree.cgi?maxdepth=2&hide_resolved=1&id=glusterfs-3.6.0>
 
-\
-\
+
+
 
 -   Other agenda items
     -   cppcheck  fixes nag. We missed 3.5.2 because they have not been
@@ -12099,18 +11864,18 @@ No meeting this week, due to long weekend in India\
         -   jclift suspects we don't do backup atm.  If not, we should
             fix this.
 
-\
-\
-6th August 2014\
-\
-**Agenda**\
-\
+
+
+6th August 2014
+
+**Agenda**
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name ;)
 
-\
+
 
 -   Action items from last meeting
     -   JustinClift to ask Pranith how bad the mem leak in 3.4 is that
@@ -12144,7 +11909,7 @@ No meeting this week, due to long weekend in India\
         Companies page online
         -   Working on it now
 
-\
+
 
 -   3.4
     -   Mem patch from Pranith doesn't sound urgent
@@ -12157,7 +11922,7 @@ No meeting this week, due to long weekend in India\
             are also updated to reflect this.
     -   3.4 EOL when 3.6 GA?
 
-\
+
 
 -   3.5
     -   3.5.2 has been released
@@ -12166,14 +11931,14 @@ No meeting this week, due to long weekend in India\
     -   3.5.3 Tracker
         <https://bugzilla.redhat.com/show_bug.cgi?id=1125231>
 
-\
+
 
 -   3.6
     -   We haven't done Community Test day yet (due to focus on 3.5.2?)
         -   What's our ETA for this?
     -   Should we push back schedule due to this, or not (yet)?
 
-\
+
 
 -   Other agenda items
     -   cppcheck fixes nag. We missed 3.5.2 because they have not been
@@ -12194,18 +11959,18 @@ No meeting this week, due to long weekend in India\
             w/ dht,afr,etc.,etc. sub-components?
     -   \[Add your items here\]
 
-\
-\
-30th July 2014\
-\
-**Agenda**\
-\
+
+
+30th July 2014
+
+**Agenda**
+
 
 -   Roll call
     -   Please fill out your names on the Etherpad (top right) if you're
         on it, so colours can be associated to person's name ;)
 
-\
+
 
 -   Action items from last meetings
     -   hagarth to branch release-3.6 tomorrow (17th of July) and start
@@ -12249,19 +12014,19 @@ No meeting this week, due to long weekend in India\
             now instead of the public one.  Results will still go to
             public Gerrit though.
 
-\
+
 
 -   3.4
     -   There was a mem leak patch mentioned by Pranith.  Should we roll
         a 3.4.6 with it, or maybe a 3.4.5-2 rpm?
 
-\
+
 
 -   3.5.2
     -   Status and ETA?
     -   TBD next week, when Niels is hopefully recovering and available
 
-\
+
 
 -   3.6
     -   <http://www.gluster.org/community/documentation/index.php/Planning36>
@@ -12270,27 +12035,27 @@ No meeting this week, due to long weekend in India\
             (eg will we have rpms and .deb's available, ppl to test
             them, etc)
 
-\
+
 
 -   Other agenda items
     -   Results for the poll to change meeting time
         -   JustinClift emailed Prashanth Pai just before the start of
             this meeting, so we'll probably have results for next week
-    -   \
+    -   
 
-\
-\
-23-July 2014\
-\
+
+
+23-July 2014
+
 
 -   Rescheduled to next week
 
-\
-\
-16-July 2014\
-\
-**Agenda**\
-\
+
+
+16-July 2014
+
+**Agenda**
+
 
 -   Roll call
     -   ndevos
@@ -12301,7 +12066,7 @@ No meeting this week, due to long weekend in India\
     -   lalatenduM
     -   ... (please add your name on a new line above)
 
-\
+
 
 -   Action items from last meeting
     -   JustinClift to add freebsd slave node to Jenkins
@@ -12322,22 +12087,22 @@ No meeting this week, due to long weekend in India\
     -   JustinClift to get new cleanup patch finished and merged
         -   WAS: Still in progress
         -   &lt;skipped&gt;
-    -   \
+    -   
 -   3.4
     -   3.4.5 beta2
         -   pranithk has a patch that he might like to see included
         -   no general feedback to be given to Kaleb (sorry!)
--   \
+-   
 -   3.5
     -   3.5.2 eta?
         -   <https://bugzilla.redhat.com/showdependencytree.cgi?hide_resolved=1&id=glusterfs-3.5.2>
         -   1st 3.5.2 beta planned to be released on the 1st of august
--   \
+-   
 -   3.6
     -   <https://bugzilla.redhat.com/showdependencytree.cgi?hide_resolved=1&id=glusterfs-3.6.0>
     -   has been branched? announcement?
     -   pranithk: branching will happen tomorrow, 17th July
--   \
+-   
 -   Other Agenda Items
     -   Documenting Gluster internals (pranithk)
     -   Bug triaging taking off:
@@ -12351,21 +12116,21 @@ No meeting this week, due to long weekend in India\
         -   AI: pranith + lala follow up
     -   new bugzilla components (ec)
 
-\
-**IRC logs:**\
+
+**IRC logs:**
 
 -    <http://meetbot.fedoraproject.org/gluster-meeting/2014-07-16/>
 
-\
-\
-9-July 2014\
-\
-**Agenda**\
-\
+
+
+9-July 2014
+
+**Agenda**
+
 
 -   Roll call
 
-\
+
 
 -   Action items from last meeting
     -   JustinClift to follow up with Rodrigo Gonzalez about the
@@ -12416,45 +12181,45 @@ No meeting this week, due to long weekend in India\
             automation weekly.  FS sanity is currently running, the rest
             will come as I get things stable.
 
-\
+
 
 -   3.4
     -   3.4.5 beta2
         -   Humble building rpms atm.  Will do blog about them
         -   ETA for release \~20th July
 
-\
+
 
 -   3.5
     -   3.5.2 eta?
         -   No eta yet.  Still working on this stuff.
         -   <https://bugzilla.redhat.com/showdependencytree.cgi?hide_resolved=1&id=glusterfs-3.5.2>
 
-\
+
 
 -   3.6
     -   <https://bugzilla.redhat.com/showdependencytree.cgi?hide_resolved=1&id=glusterfs-3.6.0>
     -   Feature freeze date is 12th July
-    -   \
+    -   
 
-\
+
 
 -   Other Agenda Items
     -   rdma status update
     -   trash translator
     -   proposal to change meeting time
 
-\
-\
-\
-2-July 2014\
-\
-**Agenda**\
-\
+
+
+
+2-July 2014
+
+**Agenda**
+
 
 -   Roll call
 
-\
+
 
 -   Action items from last meeting
     -   JustinClift to follow up with Rodrigo Gonzalez about the
@@ -12523,21 +12288,21 @@ No meeting this week, due to long weekend in India\
         btrfs work in puppet-gluster
         -   Complete
 
-\
-3.4\
+
+3.4
 
 -   3.4.5
     -   any testing?
     -   3.4.5beta2 on 9 July, Humble will built RPMs
 
-\
-3.5\
+
+3.5
 
 -   3.5.2
     -   no eta
 
-\
-3.6\
+
+3.6
 
 -   feature freeze on 5 July
 -   help needed reviewing features in gerrit
@@ -12546,26 +12311,26 @@ No meeting this week, due to long weekend in India\
 -   follow major code contributions with an email on
     [mailto:gluster-devel@gluster.org](mailto:gluster-devel@gluster.org)
     or \#gluster-devel on freenode
--   \
+-   
 
-\
-Other Agenda Items\
+
+Other Agenda Items
 
 -   clienttable expand patch
 -   Joseph Fernandez looking for feedback on his Compliance proposal
 -   &lt;add your item here&gt;
 
-\
-\
-\
-25-June 2014\
-\
-**Agenda**\
-\
+
+
+
+25-June 2014
+
+**Agenda**
+
 
 -   Roll call
 
-\
+
 
 -   Action items from last meeting
     -   hagarth to send an email to professor in ihep.ac.cn
@@ -12636,7 +12401,7 @@ Other Agenda Items\
     -   JustinClift to set up autobuild test for NetBSD in Jenkins
         -   Still working on it
 
-\
+
 
 -   3.4
     -   3.4.4-2
@@ -12646,7 +12411,7 @@ Other Agenda Items\
         -   Humble and Lala to create beta1 rpms for
             download.gluster.org
 
-\
+
 
 -   3.5
     -   3.5.1
@@ -12657,12 +12422,12 @@ Other Agenda Items\
     -   3.5.next
         -   To be determined later into the 3.5.2 release cycle
 
-\
+
 
 -   3.6
     -   Feature Freeze date is 5th July.  That's not far away
 
-\
+
 
 -   Leaderboard
     -   URL for new leaderboard?
@@ -12670,13 +12435,13 @@ Other Agenda Items\
     -   Can we add IRC stats
         -   After 1st version is released
 
-\
-\
+
+
 
 -   Regression Testing
     -   Is new V+2 approach working?
 
-\
+
 
 -   Other Agenda items
     -   Puppet-Gluster+BTRFS available for testing
@@ -12685,16 +12450,16 @@ Other Agenda Items\
         -   <https://github.com/purpleidea/puppet-gluster/tree/feat/btrfs>
     -   \[please add here\]
 
-\
-\
-18-June 2014\
-\
-**Agenda**\
-\
+
+
+18-June 2014
+
+**Agenda**
+
 
 -   Roll call
 
-\
+
 
 -   Action items from last meeting
     -   hagarth to send an email to professor in ihep.ac.cn
@@ -12744,7 +12509,7 @@ Other Agenda Items\
     -   hagarth to start upstream discussion on what to do with old bugs
         -   Status?
 
-\
+
 
 -   3.4
     -   3.4.4-2
@@ -12752,7 +12517,7 @@ Other Agenda Items\
         -   Humble will make a blog post about it when the rpms are
             ready
 
-\
+
 
 -   3.5
     -   3.5.1
@@ -12760,7 +12525,7 @@ Other Agenda Items\
     -   3.5.2
         -   Status/ETA/etc
 
-\
+
 
 -   3.6
     -   Feature freeze is in about 1 week
@@ -12770,30 +12535,30 @@ Other Agenda Items\
             -   Yes, we'll push this back by two weeks
     -   How are we looking?
 
-\
+
 
 -   Regression testing
     -   Potential v+2 approach 
 
-\
+
 
 -   Leaderboard
     -   ?
 
-\
+
 
 -   Other Agenda items
 
-\
-\
-11-June-2014\
-\
-**Agenda**\
-\
+
+
+11-June-2014
+
+**Agenda**
+
 
 -   Roll call
 
-\
+
 
 -   Action items from last meeting(s)
     -   hagarth to send an email to professor in ihep.ac.cn
@@ -12849,7 +12614,7 @@ Other Agenda Items\
         the gfid memory leaks are ready for 3.5.2
         -   Done
 
-\
+
 
 -   3.4.4
     -   Source and binaries released.
@@ -12861,7 +12626,7 @@ Other Agenda Items\
             announcing, but....
         -   And the automatted build email did go out
 
-\
+
 
 -   3.5.1 beta 2
     -   Released: \[ndevos\] yes, on Tuesday
@@ -12871,7 +12636,7 @@ Other Agenda Items\
     -   JustinClift just made a "We need testers 3.5.1 beta2" blog post
         about it on the gluster.org site
 
-\
+
 
 -   3.5.1
     -   \[ndevos\] 3.5.1 beta2 needs test results
@@ -12882,32 +12647,32 @@ Other Agenda Items\
         next week)
     -   \[ndevos\] please add comments related to 3.5.1 in the etherpad
 
-\
+
 
 -   Gluster++
     -   John Mark to email gluster-devel with the details
 
-\
+
 
 -   3.6
     -   How are we looking?
 
-\
+
 
 -   Regression testing
     -   Status update
 
-\
+
 
 -   Other items
     -   Leaderboard
 
-\
-\
-4-June-2014\
-\
-**Agenda**\
-\
+
+
+4-June-2014
+
+**Agenda**
+
 
 -   Roll call
 -   Action items from last meeting(s)
@@ -12959,11 +12724,11 @@ Other Agenda Items\
     -   Website progress update?
     -   Port Maintainers
 
-\
-28-May-2014\
-\
-**Agenda**\
-\
+
+28-May-2014
+
+**Agenda**
+
 
 -   Roll call
 -   Action items from last meeting(s)
@@ -13012,7 +12777,7 @@ Other Agenda Items\
         not require accounts for ppl
         -   Done
 
-\
+
 
 -   3.5.1
     -   waiting for responses from beta testers (mainly)
@@ -13026,16 +12791,16 @@ Other Agenda Items\
     -   We'll get the Westford lab Mac Mini doing nightly glusterfs
         builds
 
-\
-\
-21-May-2014\
-\
-**Agenda**\
-\
+
+
+21-May-2014
+
+**Agenda**
+
 
 -   Roll call
 
-\
+
 
 -   Action items from last meeting(s)
     -   JustinClift to discuss with hagarth + Mgmt if a new approach to
@@ -13047,14 +12812,14 @@ Other Agenda Items\
         not require accounts for ppl
         -   <https://public.pad.fsfe.org> to be tried next
 
-\
+
 
 -   3.5.1
     -   <https://bugzilla.redhat.com/showdependencytree.cgi?hide_resolved=1&id=glusterfs-3.5.1>
     -   hchiramm: How's the documentation for 3.5.1 going?
     -   ndevos: How are the non-documentation patches for 3.5.1 going?
 
-\
+
 
 -   3.4.4
     -   kkeithley: How are the patch reviews for this going?
@@ -13077,12 +12842,12 @@ Other Agenda Items\
                 resubmit w/ new BZ
                 <https://bugzilla.redhat.com/show_bug.cgi?id=1099955>
 
-\
+
 
 -   Failing regression tests progress update
-    -   \
+    -   
 
-\
+
 
 -   Other items
     -   3.6
@@ -13091,26 +12856,26 @@ Other Agenda Items\
     -   Gluster Forge project for bug-updating and release-engineering
         scripts?
 
-\
-\
-14-May-2014\
-\
-**Agenda**\
-\
+
+
+14-May-2014
+
+**Agenda**
+
 
 -   Roll call
 
-\
+
 
 -   Action items from last meeting(s)
 
-\
+
 
 -   3.5.1
     -   How are the docs for 3.5.1 looking?
     -   Progress with slipping alpha/rc?
 
-\
+
 
 -   3.4.4
     -   Progress with slipping alpha/rc?
@@ -13121,53 +12886,53 @@ Other Agenda Items\
         -     <http://review.gluster.org/#/c/7583/>
         -     (also <http://review.gluster.org/#/c/7605/> for 3.5.1)
 
-\
+
 
 -   Addition of new server after upgrade from 3.3 results in peer
     rejected:
     -   <https://bugzilla.redhat.com/show_bug.cgi?id=1090298>
     -   <http://review.gluster.org/#/c/7729/>
 
-\
+
 
 -   Disabling NFS causes E level errors in nfs.log:
     -   <https://bugzilla.redhat.com/show_bug.cgi?id=1095330>
     -   <http://review.gluster.org/#/c/7699/> 
 
-\
+
 
 -   Stick to IANA standard while allocating brick ports
     -   <https://bugzilla.redhat.com/show_bug.cgi?id=1095596> 
 
-\
+
 
 -   3.6
 
-\
+
 
 -   Failing regression tests
     -   Should we setup some Jenkins slave nodes in Rackspace for now,
         until on-demand-launching solution is working?
 
-\
-**Other items**\
-\
+
+**Other items**
+
 
 -   Justin broke build.gluster.org overnight.  Sorry. :(
 
-\
+
 
 -   Google Docs is a lot harder to work in than Etherpad
     -   Tab stops all over the damn place (inconsistent)
     -   Should we look for an Etherpad solution again?
         -   yes please, anything but google products.
 
-\
-\
-7-May-2014\
-\
-**Agenda**\
-\
+
+
+7-May-2014
+
+**Agenda**
+
 
 -   Roll call 
 -   Action items from last meeting(s)
@@ -13187,14 +12952,14 @@ Other Agenda Items\
     -   3.6
     -   Failing regression tests
 
-\
-**Other items**\
-\
-\
-30-Apr-2014\
-\
-**Agenda**\
-\
+
+**Other items**
+
+
+30-Apr-2014
+
+**Agenda**
+
 
 -   Roll call 
 -   Action items from last meeting(s)
@@ -13212,20 +12977,20 @@ Other Agenda Items\
     -   ~~Scaling CI/ Failing regression tests~~
         -   To be discussed on gluster-devel
 
-\
-**Other items**\
-\
+
+**Other items**
+
 
 -   someone besides me (kkeithley) needs to pay attention to
     build.gluster.org regressions stalling/failing due to broken
     loopback devices, broken mounts, core files in /, etc  (just saying)
 -   comments on logging enhancements (raghug)
 
-\
-\
-23-Apr-2014\
-\
-**Agenda **\
+
+
+23-Apr-2014
+
+**Agenda **
 
 -   Roll call
 -   Action items from last meeting(s)
@@ -13252,14 +13017,14 @@ Other Agenda Items\
 -   Gluster got accepted into GSOC
     -   vipulnayyar’s project, glusterfs-iostat, was accepted for GSOC14
 
-\
+
 
 -   Documentation update
 -   GlusterFS & OpenStack
     -   anyone here this time?
         -   apparently not, delete from agenda for next meeting
 
-\
+
 
 -   Other agenda items
     -   Question about thin-p
@@ -13276,12 +13041,12 @@ Other Agenda Items\
         -   sub-maintainers for modules with lots of activity
             -   hagarth will send proposal email to gluster-devel
 
-\
-\
-09-Apr-2014\
-\
-**Agenda **\
-\
+
+
+09-Apr-2014
+
+**Agenda **
+
 
 -   Roll call
 -   Action items from last meeting(s)
@@ -13321,7 +13086,7 @@ Other Agenda Items\
         -   +1 agreed \[LP\]
         -   Done.
 
-\
+
 
 -   3.5.0
 -   How are the docs for 3.5.0 looking?
@@ -13333,7 +13098,7 @@ Other Agenda Items\
     for 3.5 now
 -   <http://review.gluster.org/#/c/7380/>
 
-\
+
 
 -   3.4.3
 -   Shipped?
@@ -13341,13 +13106,13 @@ Other Agenda Items\
         -   glusterpackager has wrong kind of key to sign el5 RPMs
             with though.
 
-\
+
 
 -   Documentation update
 -   GlusterFS & OpenStack
     -   No-one present who proposed this
 
-\
+
 
 -   Other agenda items
     -   Postpone next week meeting because of summit?
@@ -13355,12 +13120,12 @@ Other Agenda Items\
     -   Question about thin-p
 -   \[Please add them here :)\]
 
-\
-\
-02-Apr-2014\
-\
-**Agenda**\
-\
+
+
+02-Apr-2014
+
+**Agenda**
+
 
 -   Roll call
 -   Action items from last meeting(s)
@@ -13412,7 +13177,7 @@ Other Agenda Items\
         at least basic user level docs
         -   Still to be done
     -   semiosis to look into getting samba-vfs in ubuntu
-        -   \
+        -   
     -   semiosis to email gluster-devel with progress status of Gluster
         in Ubuntu main
     -   kshlm to investigate Gluster Forge replacement options
@@ -13427,7 +13192,7 @@ Other Agenda Items\
         the RPM packaging for Fedora and download.gluster.org~~
         -   Humble Chirammal &lt;hchiramm@redhat.com&gt; is the new hire
 
-\
+
 
 -   3.5.0
     -   How are the docs for 3.5.0 looking?
@@ -13437,37 +13202,37 @@ Other Agenda Items\
             needs one for 3.5 now
             -   <http://review.gluster.org/#/c/7380/>
 
-\
+
 
 -   3.4.3
     -   ready to ship?
     -   <http://review.gluster.org/#/c/7360/> ?
         -   <http://supercolony.gluster.org/pipermail/gluster-users/2014-March/039691.html>
-        -   Might be way too late. ;)\\
+        -   Might be way too late. ;)\
         -   yes, I think it's too late. This has dragged on long enough,
             and it can be worked around in the fedora packaging
     -   Ship it!
 
-\
+
 
 -   Documentation update
     -   GlusterFS & OpenStack
 
-\
+
 
 -   Other agenda items
     -   \[Please add them here :)\]
 
-\
-\
-26-Mar-2014\
-\
-**Agenda**\
-\
+
+
+26-Mar-2014
+
+**Agenda**
+
 
 -   Roll call
 
-\
+
 
 -   Action items from last meeting(s)
     -   review notes from last week:
@@ -13525,7 +13290,7 @@ Other Agenda Items\
         both release-3.5 and master branch~~
         -   Done
 
-\
+
 
 -   3.5
     -   We don't seem to have user docs for the new features in 3.5.  We
@@ -13534,7 +13299,7 @@ Other Agenda Items\
         (that are also in 3.5).  We shouldn't release 3.5 until the 3.4
         features in it have docs too.
 
-\
+
 
 -   3.4
     -   <http://review.gluster.org/#/c/6737> has received +2
@@ -13553,7 +13318,7 @@ Other Agenda Items\
     -   Inclusion in Ubuntu Main repository
         -   semiosis continues to bug the ubuntu team
 
-\
+
 
 -   Other agenda items
     -   Gluster Forge: upgrade gitorious or switch to gitlab
@@ -13567,17 +13332,17 @@ Other Agenda Items\
         -   hagarth said a new hire came on board in BLR who could
             do that.
 
-\
-\
-19-Mar-2014\
-\
-**Agenda**\
-\
+
+
+19-Mar-2014
+
+**Agenda**
+
 
 -   Roll call
     -   Kaleb is travelling, will not be attending
 
-\
+
 
 -   Action items from last meeting(s)
 -   review notes from 2 wks ago:
@@ -13610,7 +13375,7 @@ Other Agenda Items\
         both release-3.5 and master branch
         -   In progress
 
-\
+
 
 -   ~~3.6~~
     -   ~~Planning page:~~
@@ -13618,7 +13383,7 @@ Other Agenda Items\
     -   ~~Go/No-go meeting to be scheduled next week - AI: Vijay~~
     -   What is this agenda item about?  We didn't know
 
-\
+
 
 -   3.5.0
     -   Should be out sometime in the next two weeks
@@ -13630,7 +13395,7 @@ Other Agenda Items\
         Emmanuel Dreyfus
         -   We're open to ideas on how to solve this one
 
-\
+
 
 -   3.4.3   (Planned for release later this week? Everyone okay
     with that?)
@@ -13654,30 +13419,30 @@ Other Agenda Items\
             -   It's already in 3.5.0 and master.
     -   see 05-Mar-2014 minutes below for the changes that are in
 
-\
+
 
 -   Other Agenda items?
     -   <http://glusterflow.org> is live.  Just saying. :)
     -   Introduce myself (RJ, GSoC proposal guy :) )
 
-\
-\
-12-Mar-2014\
-\
+
+
+12-Mar-2014
+
 
 -   The time slot was used for the GlusterFS 3.6 Planning Meeting
     instead of the weekly Community Meeting.
 
-\
-\
-05-Mar-2014\
-\
-**Agenda**\
-\
+
+
+05-Mar-2014
+
+**Agenda**
+
 
 -   Roll call
 
-\
+
 
 -   Action items from last meeting
     -   ~~hagarth to consider new rpm packaging for 3.5~~
@@ -13694,7 +13459,7 @@ Other Agenda Items\
     -   hagarth to send out a note on abandoning patches over 1yo
         -   Still outstanding
 
-\
+
 
 -   Reminder about build.gluster.org
     -   The reason for the "Transport endpoint is not connected" spam in
@@ -13706,7 +13471,7 @@ Other Agenda Items\
             -   How does that lead to Transport endpoint is not
                 connected error? :)
 
-\
+
 
 -   Scaling jenkins infrastructure
     -   A new member of the Red Hat OSAS team, Michael Scherer, may have
@@ -13718,14 +13483,14 @@ Other Agenda Items\
     -   and we also have substantial (40+) machines coming on line at
         Red Hat to use for this.
 
-\
+
 
 -   3.5.0
     -   beta4 to be out this week
     -   Feedback on geo-replication and quota testing awaited - AI:
         Vijay
 
-\
+
 
 -   3.4.3
     -   Tracker BZ:
@@ -13748,14 +13513,14 @@ Other Agenda Items\
             -   I believe 1008301 is the upstream BZ related to 977492.
                 No?
 
-\
+
 
 -   3.6
     -   Planning page:
         <http://www.gluster.org/community/documentation/index.php/Planning36>
     -   Go/No-go meeting to be scheduled next week - AI: Vijay
 
-\
+
 
 -   Libgfapi needs demo examples for accessing GlusterFS volumes
     -   At least for C
@@ -13765,7 +13530,7 @@ Other Agenda Items\
         Python, Ruby) can add examples to their project/website pages
         too
 
-\
+
 
 -   Other Agenda items?
     -   <http://glusterflow.org> is live.  Just saying. :)
@@ -13773,16 +13538,16 @@ Other Agenda Items\
         geo-rep maintainer that it's ok to exclude building it there,
         then submit patch to do that.
 
-\
-\
-26-Feb-2014\
-\
-cancelled\
-\
-\
-19-Feb-2014\
-\
-Agenda\
+
+
+26-Feb-2014
+
+cancelled
+
+
+19-Feb-2014
+
+Agenda
 
 -   Rollcall & AI follow up
     -   review last week's notes: 
@@ -13828,11 +13593,11 @@ Agenda\
         back to May 2012.
         -   This is concerning.
 
-\
-\
-12-Feb-2014\
-\
-Agenda\
+
+
+12-Feb-2014
+
+Agenda
 
 -   Rollcall & AI follow up
     -   review last week's notes: 
@@ -13856,11 +13621,11 @@ Agenda\
     -   Storage SIG in CentOS
     -   3.3 EOL?
 
-\
-\
-05-Feb-2014\
-\
-Agenda\
+
+
+05-Feb-2014
+
+Agenda
 
 -   Rollcall & AI follow up
     -   review last week's notes: 
@@ -13879,10 +13644,10 @@ Agenda\
 -   4.0
 -   Open Discussion
 
-\
-29-Jan-2014\
-\
-Agenda\
+
+29-Jan-2014
+
+Agenda
 
 -   Rollcall & AI follow up
     -   review last week's notes: 
@@ -13896,12 +13661,12 @@ Agenda\
 -   Bug triage process
     -   supportability
 -   Open Discussion
-    -   \
+    -   
 
-\
-22-Jan-2014\
-\
-Agenda\
+
+22-Jan-2014
+
+Agenda
 
 -   Rollcall & AI follow up
     -   review last week's notes: 
@@ -13915,12 +13680,12 @@ Agenda\
 -   3.6
 -   Bug triage
 -   Open Discussion
-    -   \
+    -   
 
-\
-15-Jan-2014\
-\
-Agenda\
+
+15-Jan-2014
+
+Agenda
 
 -   Rollcall & AI follow up
     -   review last week's notes: 
@@ -13936,10 +13701,10 @@ Agenda\
 -   Open Discussion
     -   Web forum integrated with emails
 
-\
-\
-8-Jan-2014\
-\
+
+
+8-Jan-2014
+
 
 -   Agenda
     -   Rollcall & AI follow up
@@ -13958,10 +13723,10 @@ Agenda\
     -   Gluster Docs Project and documentation standards:
         <https://forge.gluster.org/gluster-docs-project>
 
-\
-\
-18-Dec-2013\
-\
+
+
+18-Dec-2013
+
 
 -   Agenda
     -   Rollcall & AI follow up
@@ -13975,10 +13740,10 @@ Agenda\
 -   3.6 planning
 -   Open Discussion
 
-\
-\
-11-Dec-2013\
-\
+
+
+11-Dec-2013
+
 
 -   Agenda
     -   Rollcall & AI follow up
@@ -13993,9 +13758,9 @@ Agenda\
     -   Support for releases
     -   Open Discussion
 
-\
-4-Dec-2013\
-\
+
+4-Dec-2013
+
 
 -   Agenda
     -   Follow up of action items
@@ -14006,20 +13771,20 @@ Agenda\
     -   3.4.2
     -   Open Discussion
 
-\
-Some notes:\
-\
+
+Some notes:
+
 
 -   AI's still some to-dos left
 -   3.5:
     -   planning page updated:
         <http://www.gluster.org/community/documentation/index.php/Planning35>
-    -   \
+    -   
 
-\
-\
-27-Nov-2013\
-\
+
+
+27-Nov-2013
+
 
 -   Agenda:
     -   Meeting Schedule
@@ -14030,23 +13795,23 @@ Some notes:\
     -   3.4.2
     -   Open Discussion
 
-\
-Notes:\
-\
-- 3.5 branched\
-    Can be built (and run) starting November 29\
+
+Notes:
+
+- 3.5 branched
+    Can be built (and run) starting November 29
     - vbellur: features that made it to 3.5, we need to have test cases
-defined in the \
-     appropriate feature pages so that everybody can give it a spin\
-         - feature owners NEED TO DEFINE THEIR OWN TEST CASES\
-- first test day will be Dec. 6\
-- 3.5 release schedule pushed back by one week, update web page\
-\
-3.4.2:\
-- spinning up 3.4.2qa1 test release\
-- identifying more patches to backport/merge\
+defined in the 
+     appropriate feature pages so that everybody can give it a spin
+         - feature owners NEED TO DEFINE THEIR OWN TEST CASES
+- first test day will be Dec. 6
+- 3.5 release schedule pushed back by one week, update web page
+
+3.4.2:
+- spinning up 3.4.2qa1 test release
+- identifying more patches to backport/merge
     - see
-<http://www.gluster.org/community/documentation/index.php/Backport_Wishlist>\
-    - post your patch merge wishlist there\
-   -  target date for 3.4.2 release is Dec. 10\
-\
+<http://www.gluster.org/community/documentation/index.php/Backport_Wishlist>
+    - post your patch merge wishlist there
+   -  target date for 3.4.2 release is Dec. 10
+
