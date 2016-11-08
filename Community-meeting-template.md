@@ -37,7 +37,7 @@
 
 ## Updates
 
-_Updates will not be discussed during meetings. Any important or noteworthy update will be announced at the end of the meeting_
+> NOTE : Updates will not be discussed during meetings. Any important or noteworthy update will be announced at the end of the meeting
 
 ### Releases
 
