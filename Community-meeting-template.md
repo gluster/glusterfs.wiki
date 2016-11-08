@@ -1,7 +1,7 @@
 > NOTE to meeting hosts: 
 > - Copy this template to a new/empty etherpad after every meeting
 >   - Give out the link to this pad after in the meeting minutes mail, so that people can add their updates for the next meeting
-> - After the meeting, copy the etherpad contents and create a [new wiki](https://github.com/gluster/glusterfs/wiki/_new) with the copied content and name it _"Community Meeting <yyyy>-<mm>-<dd>"_
+> - After the meeting, copy the etherpad contents and create a [new wiki](https://github.com/gluster/glusterfs/wiki/_new) with the copied content and name it _"Community Meeting YYYY-MM-DD"_
 
 # Gluster Community Meeting
 
