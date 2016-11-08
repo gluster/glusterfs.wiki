@@ -1,14 +1,29 @@
-> NOTE to meeting hosts: 
-> - Copy this template to a new/empty etherpad after every meeting
->   - Give out the link to this pad after in the meeting minutes mail, so that people can add their updates for the next meeting
-> - After the meeting, export the etherpad contents as markdown and create a [new wiki](https://github.com/gluster/glusterfs/wiki/_new) with the markdown content and name it _"Community Meeting YYYY-MM-DD"_
-
 # Gluster Community Meeting
 
 - Date :
 - Host :
 - Logs :
   - _paste links to logs here_
+
+## General information
+
+- Location : #gluster-meeting on Freenode ([webchat](https://webchat.freenode.net/?channels=#gluster-meeting))
+- Time : For meetings 30th March (2016) and later
+  - 17:30  IST (Bangalore, etc.)
+  - 14:00 CEST (Amsterdam, etc.)
+  - 13:00 BST (UK)
+  - 12:00  UTC
+  - 8:00 AM US/Canada EDT
+  - 5:00 AM US/Canada PDT
+  - or in your local shell/terminal: date -d "12:00 UTC"
+- Instructions to hosts
+  - start with #startmeeting Gluster community weekly meeting
+  - use #topic, #action, #info and #agreed commands to make notes in the minutes
+  - end the meeting with #endmeeting
+  - when done, paste the links to the logs in this etherpad
+  - update the gluster-users and gluster-dev mailing lists with the meeting minutes
+  - archive this etherpad, export the etherpad contents as markdown and create a [new wiki](https://github.com/gluster/glusterfs/wiki/_new) with the markdown content and name it _"Community Meeting YYYY-MM-DD"_
+  - create the next weeks agenda by copying the [template](https://github.com/gluster/glusterfs/wiki/Community-meeting-template)
 
 ## Topics of Discussion
 
