@@ -21,9 +21,9 @@
   - use #topic, #action, #info and #agreed commands to make notes in the minutes
   - end the meeting with #endmeeting
   - when done, paste the links to the logs in this etherpad
-  - update the gluster-users and gluster-dev mailing lists with the meeting minutes
-  - archive this etherpad, export the etherpad contents as markdown and create a [new wiki](https://github.com/gluster/glusterfs/wiki/_new) with the markdown content and name it _"Community Meeting YYYY-MM-DD"_
+  - archive this etherpad, copy the etherpad contents as is (ie. markdown) and create a [new wiki](https://github.com/gluster/glusterfs/wiki/_new) with the markdown content and name it _"Community Meeting YYYY-MM-DD"_
   - create the next weeks agenda by copying the [template](https://github.com/gluster/glusterfs/wiki/Community-meeting-template) (in [markdown](https://github.com/gluster/glusterfs/wiki/Community-meeting-template.md))
+  - update the gluster-users and gluster-dev mailing lists with the meeting minutes, and also share the link to next weeks agenda
 
 ## Topics of Discussion
 
