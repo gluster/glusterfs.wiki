@@ -8,7 +8,7 @@
 - Date :
 - Host :
 - Logs :
-  - <paste links to logs here>
+  - _paste links to logs here_
 
 ## Topics of Discussion
 
