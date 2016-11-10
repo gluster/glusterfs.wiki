@@ -1,3 +1,6 @@
+Gluster Bug Triage Meeting :
+===============================================================
+
 Location: #gluster-meeting on Freenode IRC - https://webchat.freenode.net/?channels=gluster-meeting
 Date: Tuesday November 8, 2016
 Time: 12:00 UTC, 13:00 CET, 7:00 EST (to get your local time, run: date -d "12:00 UTC")
@@ -4878,4 +4881,3 @@ Minutes:
 15:01 < zodbot> Minutes (text): http://meetbot.fedoraproject.org/gluster-meeting/2014-08-26/gluster-meeting.2014-08-26-12.02.txt
 15:01 < zodbot> Log: http://meetbot.fedoraproject.org/gluster-meeting/2014-08-26/gluster-meeting.2014-08-26-12.02.log.html
 15:01 < zodbot> Please remember to CC: meetingminutes@lists.fedoraproject.org on your summary/minutes email.
-
