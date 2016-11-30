@@ -9,35 +9,29 @@
 
 - Location : #gluster-meeting on Freenode ([webchat](https://webchat.freenode.net/?channels=#gluster-meeting))
 - Time : For meetings 30th March (2016) and later
-  - 17:30  IST (Bangalore, etc.)
-  - 14:00 CEST (Amsterdam, etc.)
-  - 13:00 BST (UK)
   - 12:00  UTC
-  - 8:00 AM US/Canada EDT
-  - 5:00 AM US/Canada PDT
-  - or in your local shell/terminal: date -d "12:00 UTC"
-- Instructions to hosts
-  - start with #startmeeting Gluster community weekly meeting
-  - use #topic, #action, #info and #agreed commands to make notes in the minutes
-  - end the meeting with #endmeeting
-  - when done, paste the links to the logs in this etherpad
-  - archive this etherpad, copy the etherpad contents as is (ie. markdown) and create a [new wiki](https://github.com/gluster/glusterfs/wiki/_new) with the markdown content and name it _"Community Meeting YYYY-MM-DD"_
-  - create the next weeks agenda by copying the [template](https://github.com/gluster/glusterfs/wiki/Community-meeting-template) (in [markdown](https://github.com/gluster/glusterfs/wiki/Community-meeting-template.md))
-  - update the gluster-users and gluster-dev mailing lists with the meeting minutes, and also share the link to next weeks agenda
+  - or in your local shell/terminal: `date -d "12:00 UTC"`
+
+> NOTE: Instructions for meeting hosts are at the end of this page.
 
 ## Topics of Discussion
+
+The meeting is an open floor, open for discussion of any topic entered below.
+
+- _Add any topic for discussion here_
 
 ### Next weeks meeting host
 
 - _Add the next host here_
 
-### Open floor
-
-- _Add any topic for discussion here_
-
 ## Updates
 
 > NOTE : Updates will not be discussed during meetings. Any important or noteworthy update will be announced at the end of the meeting
+
+### Action Items from last week
+
+- _Add AIs as the first level bullet_
+  - _Updates on AIs second level_
 
 ### Releases
 
@@ -45,6 +39,15 @@
 
 - Tracker bug : https://bugzilla.redhat.com/showdependencytree.cgi?id=glusterfs-4.0
 - Roadmap : https://www.gluster.org/community/roadmap/4.0/
+- Updates:
+  - _Add updates here_
+
+#### GlusterFS 3.10
+
+- Maintainers : shyam, kkeithley, rtalur
+- Next release : 3.10.0
+    - Target date: February 14, 2017
+- Release tracker : https://github.com/gluster/glusterfs/milestone/1
 - Updates:
   - _Add updates here_
 
@@ -108,18 +111,25 @@
 
 - _Anything that doesn't belong to any above categories, add updates here_
 
-
-### Action Items from last week
-
-- _Add AIs as the first level bullet_
-  - _Updates on AIs second level_
-
 ## Announcements
 
 ### New announcements
+
+- _Add anything you want to announce to the community here_
 
 ### Regular announcements
 
 - If you're attending any event/conference please add the event and yourselves to Gluster attendance of events: http://www.gluster.org/events (replaces https://public.pad.fsfe.org/p/gluster-events)
 - Put (even minor) interesting topics on https://public.pad.fsfe.org/p/gluster-weekly-news
 - Remember to add your updates to the next meetings agenda.
+
+---
+
+> - Instructions to hosts
+>   - start with #startmeeting Gluster community weekly meeting
+>   - use #topic, #action, #info and #agreed commands to make notes in the minutes
+>   - end the meeting with #endmeeting
+>   - when done, paste the links to the logs in this etherpad
+>   - archive this etherpad, copy the etherpad contents as is (ie. markdown) and create a [new wiki](https://github.com/gluster/glusterfs/wiki/_new) with the markdown content and name it _"Community Meeting YYYY-MM-DD"_
+>   - create the next weeks agenda by copying the [template](https://github.com/gluster/glusterfs/wiki/Community-meeting-template) (in [markdown](https://github.com/gluster/glusterfs/wiki/Community-meeting-template.md))
+>   - update the gluster-users and gluster-dev mailing lists with the meeting minutes, and also share the link to next weeks agenda
