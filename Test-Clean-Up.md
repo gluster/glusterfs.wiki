@@ -9,9 +9,9 @@ Our regression suite take an average of 4.5 hours to run and fail intermittently
 * We'll be collecting data on per-test run times so we can re-sort chunks on a regular basis.
 
 ### Planned Timeline
-**Mar**: Work on getting tests working locally with Docker first. This will test the chunking logic and bring the benefits of faster testing locally.
-**Apr**: Get test jobs running on CI running in parallel.
-**Jun**: Switch the CI jobs to entirely running in parallel.
+* **Mar**: Work on getting tests working locally with Docker first. This will test the chunking logic and bring the benefits of faster testing locally.
+* **Apr**: Get test jobs running on CI running in parallel.
+* **Jun**: Switch the CI jobs to entirely running in parallel.
 
 ## Reducing Intermittent Nature of Tests
 * Add a new flag for tests which lets the job continue after known intermittent tests fail. This is a temporary measure until the test is fixed up. If there's a race condition, we should be fixing it rather than using the flag (needs discussion and buy-in about fixing).
