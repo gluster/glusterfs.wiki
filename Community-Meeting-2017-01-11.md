@@ -37,7 +37,9 @@ The meeting is an open floor, open for discussion of any topic entered below.
             - [sankarshan] Maintainers probably don't know
             - [sankarshan] Why another meeting for maintainers only?
             - [shyam] separate meeting to get maintainers to participate and bubble up things here, if maintainers are here and participating then possibly this forum can be leveraged
-            - 
+            - [shyam/ndevos] ask maintainers to attend this meeting? 
+            - [kkeithley] more attendees to the later maintainers meeting, possibly move this meeting to that slot?
+            - Discuss in todays maintainers meeting
 - Is 3.7.20 required? [kshlm]
     - 3.10 is releasing next month, which means 3.7 is EOL. Does it require another bug fix release?
     - Agreed to do a 3.7.20 release to keep with schedules.
