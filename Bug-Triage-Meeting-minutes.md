@@ -1,0 +1,51 @@
+# Gluster Bug Triage Meeting
+
+Location: #gluster-meeting on Freenode IRC - https://webchat.freenode.net/?channels=gluster-meeting
+
+Date: Tuesday January 17, 2017
+
+Time: 12:00 UTC, 13:00 CET, 7:00 EST (to get your local time, run: date -d "12:00 UTC")
+
+Chair: Saravanakmr
+
+## Instructions:
+
+    start with #startmeeting $topic
+
+    use #topic, #action, #info and #agreed commands to make notes in the minutes
+
+    end the meeting with #endmeeting
+
+    when done, paste the links to the logs in this etherpad
+
+    prepare the meeting agenda for next week, move the current page
+
+
+## Agenda
+
+    Roll Call
+
+    Next weeks meeting host
+
+    Action Items
+
+    ndevos need to decide on how to provide/use debug builds
+
+     jiffin  needs to send the changes to check-bugs.py also
+
+
+
+##     Group Triage
+
+           Link http://bit.ly/gluster-bugs-to-triage
+
+#link https://gluster.readthedocs.io/en/latest/Contributors-Guide/Bug-Triage/
+#link https://github.com/thotz/glusterfs-patch-acceptance-tests/commit/9759f7848ef10be5cd847294b05f305fac1a0b55 from jiffin for the check-bug.py
+
+##     Open Floor 
+
+    [add your topic here, or speak up during the meeting]
+
+
+## Minutes:
+
