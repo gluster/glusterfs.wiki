@@ -17,7 +17,7 @@ Chair: Saravanakmr
 
     end the meeting with #endmeeting
 
-    when done, paste the links to the logs in this etherpad
+    when done, paste the links to the logs in this wiki
 
     prepare the meeting agenda for next week, move the current page
 
