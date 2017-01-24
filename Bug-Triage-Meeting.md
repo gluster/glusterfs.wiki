@@ -25,23 +25,24 @@ Roll Call
 Next weeks meeting host
 
 Action Items
+
     ndevos need to decide on how to provide/use debug builds
 
     jiffin  needs to send the changes to check-bugs.py also
 
 
 Group Triage
+
     #link http://bit.ly/gluster-bugs-to-triage
     #link https://gluster.readthedocs.io/en/latest/Contributors-Guide/Bug-Triage/
 
 Open Floor 
 
 [add your topic here, or speak up during the meeting]
+
 Minutes:
 
 [copy the links present after end of meeting here]
-Contact GitHub API Training Shop Blog About
-
 
 # Gluster Bug Triage Meeting
 
