@@ -90,8 +90,11 @@ discuss about sending a mail to gluster-devel when a feature request for bugzill
 Minutes:
 
 Minutes: https://meetbot.fedoraproject.org/gluster-meeting/2017-02-21/gluster_bug_triage.2017-02-21-12.00.html
+
 Minutes (text): https://meetbot.fedoraproject.org/gluster-meeting/2017-02-21/gluster_bug_triage.2017-02-21-12.00.txt
+
 Log: https://meetbot.fedoraproject.org/gluster-meeting/2017-02-21/gluster_bug_triage.2017-02-21-12.00.log.html
+
 
 
 ***
