@@ -1,5 +1,53 @@
 Location: #gluster-meeting on Freenode IRC - https://webchat.freenode.net/?channels=gluster-meeting
 
+Date: 28 Feb 2017
+
+Time: 12:00 UTC, 13:00 CET, 7:00 EST (to get your local time, run: date -d "12:00 UTC")
+
+Chair: Jiffin
+
+Instructions:
+
+start with #startmeeting $topic
+
+use #topic, #action, #info and #agreed commands to make notes in the minutes
+
+end the meeting with #endmeeting
+
+when done, paste the links to the logs in this etherpad
+
+prepare the meeting agenda for next week, move the current page
+Agenda:
+
+Roll Call
+
+Next weeks meeting host
+
+Action Items
+
+    ndevos need to decide on how to provide/use debug builds
+
+    jiffin  needs to send the changes to check-bugs.py also
+
+
+Group Triage
+
+    #link http://bit.ly/gluster-bugs-to-triage
+    #link https://gluster.readthedocs.io/en/latest/Contributors-Guide/Bug-Triage/
+
+Open Floor 
+ 
+  
+Minutes:
+
+[copy the links present after end of meeting here]
+
+
+***
+
+
+Location: #gluster-meeting on Freenode IRC - https://webchat.freenode.net/?channels=gluster-meeting
+
 Date: 21 Feb 2017
 
 Time: 12:00 UTC, 13:00 CET, 7:00 EST (to get your local time, run: date -d "12:00 UTC")
@@ -41,7 +89,13 @@ discuss about sending a mail to gluster-devel when a feature request for bugzill
 
 Minutes:
 
-[copy the links present after end of meeting here]
+Minutes: https://meetbot.fedoraproject.org/gluster-meeting/2017-02-21/gluster_bug_triage.2017-02-21-12.00.html
+Minutes (text): https://meetbot.fedoraproject.org/gluster-meeting/2017-02-21/gluster_bug_triage.2017-02-21-12.00.txt
+Log: https://meetbot.fedoraproject.org/gluster-meeting/2017-02-21/gluster_bug_triage.2017-02-21-12.00.log.html
+
+
+***
+
 
 Location: #gluster-meeting on Freenode IRC - https://webchat.freenode.net/?channels=gluster-meeting
 
