@@ -1,10 +1,10 @@
 Location: #gluster-meeting on Freenode IRC - https://webchat.freenode.net/?channels=gluster-meeting
 
-Date: March 14th 2017
+Date: March 21th 2017
 
 Time: 12:00 UTC, 13:00 CET, 7:00 EST (to get your local time, run: date -d "12:00 UTC")
 
-Chair: Hari
+Chair: KKeithley
 
 Instructions:
 
