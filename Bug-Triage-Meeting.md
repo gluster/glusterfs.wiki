@@ -1,6 +1,85 @@
 Location: #gluster-meeting on Freenode IRC - https://webchat.freenode.net/?channels=gluster-meeting
 
-Date: March 21th 2017
+Date: 4 April 2017
+
+Time: 12:00 UTC, 13:00 CET, 7:00 EST (to get your local time, run: date -d "12:00 UTC")
+
+Chair: Saravanakmr
+
+Instructions:
+
+start with #startmeeting $topic
+
+use #topic, #action, #info and #agreed commands to make notes in the minutes
+
+end the meeting with #endmeeting
+
+when done, paste the links to the logs in this etherpad
+
+prepare the meeting agenda for next week, move the current page
+Agenda:
+
+Roll Call
+
+Next weeks meeting host
+
+Action Items
+
+    ndevos need to decide on how to provide/use debug builds
+
+    jiffin  needs to send the changes to check-bugs.py also
+
+
+Group Triage
+
+    #link http://bit.ly/gluster-bugs-to-triage
+    #link https://gluster.readthedocs.io/en/latest/Contributors-Guide/Bug-Triage/
+
+Open Floor 
+
+
+Location: #gluster-meeting on Freenode IRC - https://webchat.freenode.net/?channels=gluster-meeting
+
+Date: March 28th 2017
+
+Time: 12:00 UTC, 13:00 CET, 7:00 EST (to get your local time, run: date -d "12:00 UTC")
+
+Chair: KKeithley
+
+Instructions:
+
+start with #startmeeting $topic
+
+use #topic, #action, #info and #agreed commands to make notes in the minutes
+
+end the meeting with #endmeeting
+
+when done, paste the links to the logs in this etherpad
+
+prepare the meeting agenda for next week, move the current page
+Agenda:
+
+Roll Call
+
+Next weeks meeting host
+
+Action Items
+
+    ndevos need to decide on how to provide/use debug builds
+
+    jiffin  needs to send the changes to check-bugs.py also
+
+
+Group Triage
+
+    #link http://bit.ly/gluster-bugs-to-triage
+    #link https://gluster.readthedocs.io/en/latest/Contributors-Guide/Bug-Triage/
+
+Open Floor 
+
+Location: #gluster-meeting on Freenode IRC - https://webchat.freenode.net/?channels=gluster-meeting
+
+Date: March 21th 2017 (There was no meeting)
 
 Time: 12:00 UTC, 13:00 CET, 7:00 EST (to get your local time, run: date -d "12:00 UTC")
 
