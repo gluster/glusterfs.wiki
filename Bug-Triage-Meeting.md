@@ -1,3 +1,6 @@
+
+# Gluster Bug Triage Meeting
+
 Location: #gluster-meeting on Freenode IRC - https://webchat.freenode.net/?channels=gluster-meeting
 
 Date: 4 April 2017
@@ -36,6 +39,12 @@ Group Triage
     #link https://gluster.readthedocs.io/en/latest/Contributors-Guide/Bug-Triage/
 
 Open Floor 
+
+[add your topic here, or speak up during the meeting]
+
+Minutes:
+
+[copy the links present after end of meeting here]
 
 
 Location: #gluster-meeting on Freenode IRC - https://webchat.freenode.net/?channels=gluster-meeting
