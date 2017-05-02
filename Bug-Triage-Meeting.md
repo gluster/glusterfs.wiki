@@ -1,5 +1,75 @@
-
 # Gluster Bug Triage Meeting
+- - -
+Location: #gluster-meeting on Freenode IRC - https://webchat.freenode.net/?channels=gluster-meeting
+
+Date: 7 May 2017
+
+Time: 12:00 UTC, 13:00 CET, 7:00 EST (to get your local time, run: date -d "12:00 UTC")
+
+Chair: rafi
+
+Instructions:
+
+1. start with `#startmeeting $topic`
+1. use `#topic`, `#action`, `#info` and `#agreed` commands to make notes in the minutes
+1. end the meeting with `#endmeeting`
+1. when done, paste the links to the logs in this wiki page
+1. prepare the meeting agenda for next week, move the current page
+
+Agenda:
+
+* Roll Call
+* Next weeks meeting host
+* Action Items
+  * jiffin  needs to send the changes to check-bugs.py also
+* Group Triage
+  ```
+  #link http://bit.ly/gluster-bugs-to-triage
+  #link https://gluster.readthedocs.io/en/latest/Contributors-Guide/Bug-Triage/
+  ```
+* Open Floor 
+  [add your topic here, or speak up during the meeting]
+
+Minutes:
+
+[copy the links present after end of meeting here]
+
+- - -
+Location: #gluster-meeting on Freenode IRC - https://webchat.freenode.net/?channels=gluster-meeting
+
+Date: 2 May 2017
+
+Time: 12:00 UTC, 13:00 CET, 7:00 EST (to get your local time, run: date -d "12:00 UTC")
+
+Chair: ndevos
+
+Instructions:
+
+1. start with `#startmeeting $topic`
+1. use `#topic`, `#action`, `#info` and `#agreed` commands to make notes in the minutes
+1. end the meeting with `#endmeeting`
+1. when done, paste the links to the logs in this wiki page
+1. prepare the meeting agenda for next week, move the current page
+
+Agenda:
+
+* Roll Call
+* Next weeks meeting host
+* Action Items
+  * jiffin  needs to send the changes to check-bugs.py also
+* Group Triage
+  ```
+  #link http://bit.ly/gluster-bugs-to-triage
+  #link https://gluster.readthedocs.io/en/latest/Contributors-Guide/Bug-Triage/
+  ```
+* Open Floor 
+  [add your topic here, or speak up during the meeting]
+
+Minutes:
+* Minutes: https://meetbot.fedoraproject.org/gluster-meeting/2017-05-02/weely_gluster_bug_triage.2017-05-02-12.12.html
+* Minutes (text): https://meetbot.fedoraproject.org/gluster-meeting/2017-05-02/weely_gluster_bug_triage.2017-05-02-12.12.txt
+* Log: https://meetbot.fedoraproject.org/gluster-meeting/2017-05-02/weely_gluster_bug_triage.2017-05-02-12.12.log.html
+
 - - -
 
 Location: #gluster-meeting on Freenode IRC - https://webchat.freenode.net/?channels=gluster-meeting
