@@ -74,7 +74,9 @@ Agenda:
 
 Minutes:
 Minutes: https://meetbot.fedoraproject.org/gluster-meeting/2017-05-09/weely_gluster_bug_triage.2017-05-09-12.01.html
+
 Minutes (text): https://meetbot.fedoraproject.org/gluster-meeting/2017-05-09/weely_gluster_bug_triage.2017-05-09-12.01.txt
+
 Log: https://meetbot.fedoraproject.org/gluster-meeting/2017-05-09/weely_gluster_bug_triage.2017-05-09-12.01.log.html
 
 - - -
