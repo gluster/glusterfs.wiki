@@ -3,7 +3,9 @@
 - Date :2017-04-26
 - Host : kshlm
 - Logs :
-
+  - Minutes: https://meetbot.fedoraproject.org/gluster-meeting/2017-04-26/gluster_community_meeting_2017-04-26.2017-04-26-15.00.html
+  - Minutes (text): https://meetbot.fedoraproject.org/gluster-meeting/2017-04-26/gluster_community_meeting_2017-04-26.2017-04-26-15.00.txt
+  - Log: https://meetbot.fedoraproject.org/gluster-meeting/2017-04-26/gluster_community_meeting_2017-04-26.2017-04-26-15.00.log.html
 
 ## General information
 
