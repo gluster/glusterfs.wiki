@@ -1,5 +1,950 @@
 # Gluster maintainer meeting notes
 
+## Meeting date: 03/07/2018 (March 3rd, 2018. 19:30IST, 14:00UTC, 09:00EST)
+
+### BJ Link
+* Bridge: https://bluejeans.com/205933580
+* Download : https://bluejeans.com/s/mOGb7
+
+### Attendance
+* [Sorry Note] : Atin (conflicting meeting), Michael Adam, Niels de Vos,
+* Amar, Nigel, Jeff, Shyam, Kaleb, Kotresh
+
+### Agenda
+
+* AI from previous meeting:
+  - Email on version numbers: Still pending - Amar/Shyam
+      - Planning to do this by Friday (9th March)
+
+* can we run regression suite with GlusterD2
+  - OK with failures, but can we run?
+  - Nigel to run tests and give outputs
+
+* Line coverage tests:
+  - SIGKILL was sent to processes, so the output was not proper.
+  - Patch available, Nigel to test with the patch and give output before merging.
+  - [Nigel] what happens with GD2 ?
+     - [Shyam] https://github.com/gojp/goreportcard
+     - [Shyam] (what I know) https://goreportcard.com/report/github.com/gluster/glusterd2
+
+* Gluster 4.0 is tagged:
+  - Retrospect meeting: Can this be google form?
+      - It usually is, let me find and paste the older one:
+          - 3.10 retro: http://lists.gluster.org/pipermail/gluster-users/2017-February/030127.html
+          - 3.11 retro: https://www.gluster.org/3-11-retrospectives/
+      - [Nigel] Can we do it a less of form, and keep it more generic?
+      - [Shyam] Thats what mostly the form tries to do. Prefer meeting & Form
+  - 
+
+* Gluster Infra team is testing the distributed testing framework contributed from FB
+  - [Nigel] Any issues, would like to collaborate
+  - [Jeff] Happy to collaborate, let me know.
+
+* Call out for features on 4-next
+  - should the next release be LTM and 4.1 and then pick the version number change proposal later.
+
+* Bugzilla Automation:
+  - Planning to test it out next week.
+  - AI: send the email first, and target to take the patches before next maintainers meeting.
+ 
+* Round Table
+  * [Kaleb] space is tight on download.gluster.org
+        * may we delete, e.g. purpleidea files? experimental (freebsd stuff from 2014)?
+        * any way to get more space?
+        * [Nigel] Should be possible to do it, file a bug
+        * AI: Kaleb to file a bug
+            * 
+
+  * yesterday I noticed that some files (.../3.12/3.12.2/Debian/...) were not owned by root:root. They were rsync_aide:rsync_aide. Was there an aborted rsync job or something that left them like that?
+  * most glusterfs 4.0 packages are on download.g.o now. Starting on gd2 packages now.
+  * el7 packages on on buildroot if someone (shyam?) wants to get a head start on testing them
+  * [Nigel] Testing IPv6 (with IPv4 on too), only 4 tests are consistently failing. Need to look at it.
+
+
+---
+## Meeting date: 02/21/2018 (Feb 21st, 2018. 19:30IST, 14:00UTC, 09:00EST)
+
+### BJ Link
+* Bridge: https://bluejeans.com/205933580
+* Download : https://bluejeans.com/s/q9gJt
+
+### Attendance
+* [Sorry Note] : Atin (conflicting meeting)
+* Kaleb, Nithya, Ravi, RaghuG (logging off in 20 min), Sunny, Amar, Deepshika, Shyam, Sunil, Aravinda, Xavi, Kaushal
+
+### Agenda
+
+* Gluster 4.0 - release:
+  - GD2: Packaging 
+    - Fedora dependency handling. 4 done, few more in pipeline
+    - Tarball on Thursday (2/22) - Should be possible
+    - AI: [Kaushal] Update status on Monday to keep risks known
+  - All good with release notes?
+    - Individual owners to act upon perf section [raghug]
+    - Need to start on GD2 [kshlm]
+    - [RaghuG] Sent out the email
+    - AI: [Shyam] Complete release notes for RC1, minor edits can come in the last week
+    - AI: [Kaushal/Aravinda] Need GD2 release notes from the team, By Friday
+  - Testing done?
+      - AI: [Shyam] RC1 based upgrade testing to be done
+      - Awaiting perfomance testing results
+      - Glusto has issues running with 4.0, so not happening for this release!
+      - [Ravi] Rolling upgrade testing is working
+      - [Kaleb] built Ganesha server/gfapi: basic stuff worked
+      - 
+  - Any risky components?
+    - Tiering? (call this feature/xlator phases, can confuse wng feature :) )
+    - Impact of cluster.force-migration on remove-brick operations, is a possible blocker
+  - RC1 dates and blockers
+      - Dates: ASAP to facilitate upgrade testing and packaging with GD2
+      - Blockers:
+          - https://review.gluster.org/#/c/19596/ (AFR + !MD5)
+          - https://review.gluster.org/#/c/19419/ (Build without gluster-server)
+            - Niels on PTO, someone should backport.
+            - Topic on CentOS6 Server packages can be taken offline
+                - not offline, remember community; to the mailing list perhap? --kaleb
+          - GD2 package in Fedora and other distros
+
+* Releases in future - A proposal:
+  - Keep the time of the release predictable
+  - No tieing of feature to a release
+  - No more STM (ie, better to do the tiering in code than STM release)?
+  - Every release is supported for 1 year (with backports for fixes etc)
+  - Make release numbers move out from x.y.z to yy.mm.dd format ? (Or any other format too is fine)
+  - Have 3 releases a year, 4 months apart
+  — [Atin] I’d like to understand what’s the drawback with the current model which makes us to think on this direction?
+  - [Shyam] Intention is not to break Backward compatibility
+  - [Aravinda] Does it increase branches to backport to?
+      - Remains as 3 (N, N-1, N-2)
+  - [Ravi] So does this mean update releases do not happen?
+      - No, update releases are still monthly, with exception updates *any-day* for critical fixes!
+          - I would like to see the update releases go to a two month cadence if we're going to keep maintaining three releases. Packaging! (usual exception for critical fixes) --kaleb
+  - [Sunil] How do we address major changes in a release to the community (for example things like GD2)
+      - Release notes, is the manner of updating content in a release
+      - **final** Milestone in github issue is another manner of finding out what went where
+      - If issue is known, looking at it gives the release version as well
+          - Or use search terms to filter the issues
+          - and, this remains the same as it is now!
+      - Major changes need to be announced early and time to deprecate older way to do things should also be announced
+  - [Aravinda] Date based versions can cause confusions
+    - [Shyam] I am in favor of incremental release numbers like Fedora, instead of date/time.
+  - AI: [Shyam] Announce changes to maintainers (today) -> By next Tuesday seek feedback from Users -> 2 weeks hence announce and change the web page to reflect new scheme (and other work in this regard)
+  
+
+
+
+----
+## Meeting date: 02/07/2018 (Feb 07th, 2018. 19:30IST, 14:00UTC, 09:00EST)
+
+### BJ Link
+* Bridge: https://bluejeans.com/205933580
+* Download : https://bluejeans.com/s/zvYV_
+
+### Attendance
+* [Sorry Note] Shyam, Atin, Amye, Niels (meeting conflicts)
+* Nigel, Amar, kshlm, Xavi, Aravinda, Kotresh, Sunny, Deepshikha, Nithya, Milind
+
+### Agenda
+* Action Items?
+  - Emails on Regression Infra change proposal [DONE]
+  - NetBSD - Smoke no longer voting [DONE]
+
+* Gluster 4.0
+    * **Second last meeting before release**
+  - GD2
+      - [Kaushal] Need to get us accepted into Fedora. Asked us to undbundle dependency. Most dependencies are via etcd, but since etcd is packaged, the deps are packaged. We'll need to package at least 3 packages.
+      - Pretty simple work to do. Kaushal will be maintaingin GD2 packages
+      - [Fedora bug](https://bugzilla.redhat.com/show_bug.cgi?id=1540553) for reference.
+      - Kaushal working on updating the spec file.
+      - [Aravinda] Integration with other gluster features is ongoing. Some patches merged and some are pending review.
+      - GD2 releases will be concurrent to gluster RC releases. Release notes and docs need work.
+  - FS features
+      - [Amar] Date for cut off is already gone. Most features are already in.
+      - If anything is open, please talk to Shyam.
+  - Release Notes
+      - We've committed the skelton for the notes. If you are expected to fill in the notes, please help fill it out.
+      - We want to make a press release for 4.0. Please provide content for the PR.
+          - Post about new features
+          - New montioring related features
+          - GD2 testing
+          - Generally more content online that can be picked up by the press.
+  - Containers images roll-out with packages
+      - We want to provide container images for Gluster publicly with 4.0.
+      - Humble offered to take care of container images for Gluster.
+      - We should help test it since as soon as its out, people would start using it. Would tarnish our reputation if they don't work.
+      - [Kaushal] They should be run with Kubernetes or openshift, not directly. Kaushal will try to test, but cannot guarantee to spend time.
+      - We should make the documentation clear. Amar will ask Humble to write the initial draft for docs.
+  - Upgrade guide requirements
+    - Specially, for node OS upgrade scenarios (CentOS6->7)
+        - We will need to provide proper documentation.
+        - EL6 will have client.
+        - We could potentially provide packages via download.gluster.org for EL6 using Go compilers from software collections.
+        - Need to cover possible cases like geo-rep in addition to basic volume types
+        - There's a few xlators we need to support. If there's anything known as issues with Centos6, please raise concerns now.
+  - Any other repository needs releases?
+      - If you own a gluster project which needs a release for 4.0, please make sure you release in sync with 4.0 to clearly point out which version works with 4.0
+    - gluster-block
+    - glustermetrics
+    - heketi?
+    - Anything else? Check https://github.com/gluster/
+  - Go/NoGo panel for the release?
+      - You have to review all patches taken in after branching and help with testing
+      - Suggestion: Kaleb/Niels, Amar, Shyam, Kaushal, +2 other volunteers
+      - [Amar]: We probably need one more person from GD2 team since there are a lot of changes and gd2 is our major feature for 2.0
+  - RC0/1 testing and participation
+      - Glusto: Nigel will run Glusto test runs.
+      - Perf testing: We need volunteers especially since Meltdown/Spectre related questions will be around.
+      - Other(?): If someone can check line coverage, that'd be great.
+
+* Infra update
+  - regression migration to CentOS7
+    - Going on smoothly (Tests are being run on CentOS7 partially already)
+    - Majority is shifted to CentOS7.
+    - Any machine with pattern 'builder1NN.*' are of centos7. Anything which is 'slave' would slowly go away.
+    - 'release' branches needs to shift to centos7 later, as still some tests are failing.
+    - Mostly should help by rebasing to latest on the release branch.
+    - With migration to CentOS7, tests are taking only 3hr 30mins, instead of 6hrs. And also the intermitent failures are reduced to almost 0.
+  - NetBSD
+    - No response to our emails, taking that as 'No one is interested to maintain it at the moment'
+
+
+* Roundtable
+    * No updates
+
+## Meeting date: 01/24/2018 (Jan 24th, 2018. 19:30IST, 14:00UTC, 09:00EST)
+
+### BJ Link
+* Bridge: https://bluejeans.com/205933580
+* Download: https://bluejeans.com/s/y0Qf6
+
+### Attendance
+* Kaleb, Ppai, Nithya, Shyam, Nigel, raghug, Sunil
+* [Sorry Note] Amar, Atin (conflicting meeting)
+
+### Agenda
+* libtirpc in RHEL and CentOS [kaleb]
+    * Fedora 28 (rawhide) and other leading edge distributions are using newer glibc with rpc headers and rpcgen removed. They are telling people to switch to libtirpc
+    * Issue: RHEL/CentOS have old libtirpc without xdr_sizeof(), and in the case of RHEL6/CentOS6 even older without xdr_uint32_t() and xdr_uint64_t().
+    * Would we want to have CentOS Storage SIG use a private build of libtirpc? There is a precedent this: the Storage SIG uses a private build of userspace-rcu. And maybe RHEL (and thus CentOS) would update to a newer version eventually?
+    * Action: Take this discussion to the mailing list. Needs input from stakeholders as well
+    * Jeff will check which version of FB they run.
+    * We should be running one rpc library if possible.
+
+* 4.0 Plan details
+    * Proposed detailed plan [here](https://hackmd.io/KwE1CZwMwUwWnAZgGwEY4BYBGBDDcstUs5YccYAGLYSy8AYyA===?view)
+
+
+* GD2 packaging
+    * [Decision] We're going with subpackage instead of separate package for 4.0.
+
+* Wireshark changes
+
+* Retiring Centos6
+    * feasibility of client on centos6
+    * [action] Shyam to start a thread
+* Retiring NetBSD
+    * No comments on the email thread yet
+    * If nothing comes up, Shyam to file bug to disable NetBSD.
+
+## Meeting date: 01/10/2018 (Jan 10th, 2018. 19:30IST, 14:00UTC, 09:00EST)
+
+### BJ Link
+* Bridge: https://bluejeans.com/205933580
+* Download: https://bluejeans.com/s/LgtTV
+
+### Attendance
+* [Sorry Note] Misc, Amye, Atin (conflicting meeting), Ravi
+* Amar, Nigel, Shyam, Kaleb, Nithya, Kotresh, Csaba, Xavi, Kaushal, Aravinda, Raghavendra G
+
+### Agenda
+* 4.0 ? Are we good to branch?
+  - GD2 : Not a blocker as it is continuing in another repo
+    - [Kaushal] Aravinda's Volgen is in. Helps with different volume types.
+    - Should also help to get rebalance and heal commands.
+    - Planning to have a release this week.
+    - Upstream `glusterfs` master works with GD2 (or GD2 works with master)
+    - [Shyam] RC release packaging requirement? What do we need?
+    - [kshlm] Need golang on build system. Some more changes in Makefile and build scripts. Other than that don't see much issues with RPM building.
+    - Building tarball with all dependencies also may be needed.
+    - Tarball will contain all dependencies. Fedora may have issues. Have to check with Niels about CentOS.
+    - AI: Shyam to start mailthread about this with package maintainers.
+    - Need a quickstart guide - [Current guide](https://github.com/gluster/glusterd2/blob/master/doc/quick-start-user-guide.md). Present.  Need some more data there. And feedback.
+    - [kshlm] provide recovery steps for whole cluster goes down.
+    - [Amar] Need a release and quickstart guide on priority.
+    - [Shyam] A week after branching is good time
+  - [Atin] Changes for making GD2 understand options across all the xlators are not yet complete. Would that become a blocker for branch out?
+    - [Shyam] Is it blocker? Looks like it is not blocker, may be allowed to be bug fix post branching. But loosing momentum is a concern.
+    - [kshlm] Fine with it as its only GD2 which consumes it.
+    - AI: Shyam to mention it in email about 4.0 branching.
+  - Protocol : Plumbing done, regression failures being debugged. Need another week to have it ready. (See https://review.gluster.org/19098.)
+    - From today, not after branching
+    - AI: check with Wireshark changes need to be done by 4.0 release
+    - No need to define futurist fops now.
+  - CentOS6 support in 4.0?
+    - [Kaleb] Concerns with Python/GoLang issues, mostly
+    - [Kshlm] gd2 doesn't build on centos6. may work on epel.
+    - [Nigel] We are ready to move to centos7 on regression. No dependency on centos6.
+    - [Shyam] Is there a concern from centos SIG? [Kaleb] No.
+    - This is a community question. 
+    - AI: Need to be checked with community and any downstream concerns for people.
+  - NetBSD support in 4.0?
+  - Other features as tracked in the github lane for 4.0 [Shyam]
+      - 35 open, 11 closed. Please update.
+      - [Check the milestone link here](https://github.com/gluster/glusterfs/milestone/3)
+      - AI: need to send a mail as not everyone concerned are present.
+
+  - Review focus for patches targetted for 4.0 [Shyam]
+      - AI: To send a email to start focused reviews.
+      - Surely need focused effort here, with priority.
+
+  - Kaushal is speaking at FOSDEM and DevConf - 2018 about Gluster-4.0 GD2. 
+      - Will reach out for reviews of presentation
+
+* Current failures of centos6 regression failure?
+  - [Kaleb] Random failures happening right now
+  - [Jdarcy] Can you paste the link? [Here](https://review.gluster.org/19151)
+  - [Nithya] Is it rebased after ssl revert?
+  - [Aravinda & Kotresh] There were failures on geo-rep test cases, and now mostly fixed. Thanks to Nigel.
+  - [Nithya] Is it timing related? has the spectre & meltdown patches gone in ? [Nigel] Yes, they are all updated.
+  - [Kaleb] Patch is just about linking libraries (in makefile), but no code change. Treat it as showstopper, for branching.
+  - [RaghuG] See some ABORT errors [NigelB] All of them were about timeout, bumped up the timeout.
+  - [Nigel] AI: Can consider changing the provider.
+
+* Upcoming infra changes
+    * [Nigel] Background story: to be short, no more funding from current provider, and is costlier for the requirement we have.
+    * We're working on moving from a static infra to dynamic test infrastructure.
+    * We're also switching providers. Currently evaluating new providers
+    * This move will help us create nodes for chunked regressions on-demand and throw them out after the job is done.
+    * The test framework and how we log test failures will undergo significant changes due to this.
+    * **I will be pinging some maintainers this week to debug test failures.** 
+      - NFS failures currently (2 of them) jdarcy to take a look at gNFS.
+    * https://build.gluster.org/job/cage-test/180/console
+    * This is the time to talk about NetBSD and our future support for NetBSD.
+       - Again, a community call.
+       - [Jdarcy] when was the last time we heard from Emmanuel? [Someone] At least a year?
+       - Looks like freebsd is similar with compatibility issues compared to netbsd. In that case, please go for it.
+       - [Shyam] Who would be maintainer if we move to freebsd?
+       - Treat it as best effort? Get help from community?
+    * Console output is a current issue of moving to new provider.
+
+* Long term roadmaps? What is our plan?
+
+* [Automation document](https://docs.google.com/document/d/1AFkZmRRDXRxs21GnGauieIyiIiRZ-nTEW8CPi7Gbp3g/edit?usp=sharing) - Any further comments?
+  - AI: take it to mailing list, and Nigel is happy to do it :+1:
+
+* FYI, Launchpad build farm is offline. No ETA for when it will return. Ubuntu 3.10.9 packages are queued to be built as soon as it returns online
+
+### Decision(s)
+* AI: Shyam to start mailthread about this with package maintainers.
+* [Nigel] AI: Can consider changing the provider. Also talk about regression failures.
+* AI: check with Wireshark changes need to be done by 4.0 release (after the protocol change)
+* AI: Need to be checked with community and any downstream concerns for people, for retiring support for **centos6**.
+* 
+
+
+
+----
+## Meeting date: 12/13/2017 (Dec 13th, 19:30IST, 14:00UTC, 09:00EST)
+
+### BJ Link
+* Bridge: https://bluejeans.com/205933580
+* Download: https://bluejeans.com/s/eTey
+
+### Attendance
+* [Sorry Note] <Add your name if you can't make it>
+* Nigel
+* Amar
+* Atin
+* Nithya
+
+
+### Agenda
+
+* Any AI from previous meeting?
+  - None
+
+### Decision
+
+* Less people in meeting, and hence decided to not pick up any topic
+* Decided to move out the 'automation' part of the agenda into another document, and move it out to email instead of meeting. Other things can be discussed later.
+  - [Check the doc here](https://docs.google.com/document/d/1AFkZmRRDXRxs21GnGauieIyiIiRZ-nTEW8CPi7Gbp3g/edit?usp=sharing)
+
+
+
+
+--- 
+None Below got discussed 
+* Process Automation proposal
+  - [WHY] 
+    * We should have processes to help fast track the project's progress
+    * Any new contributor should find the steps non-confusing
+    * If it is not enforced in the process, no guidelines would be enforced in practise
+    * If any developer is 'spending extra time' to follow the process, it is not a good sign for the project
+  - [HOW]
+  
+##### This is for everyone entering from github:
+
+**For bugs** 
+* There is one liner in github issues by default (at the top) saying your bugs goto bugzilla.
+  - [One time activity] Change the current github issues default msging to just give one line suggestion, instead of every detail.
+* If they still go ahead and create it, anyone triaging the issues marks it as 'Type:Bug'
+  - [Manual] This human intervention expected in any 'automation'. We can do it as part of bug triage too.
+* Upon adding 'Type:Bug' tag, a bug is automatically created in bugzilla. Issue gets closed with URL to bugzilla ID, asking creator to refer bugzilla for further updates.
+  - [Automatic] Needs jenkins job (or other github automations)
+
+
+**For questions**
+* There is one liner in github issues by default (at the top - 1) saying your questions go into mailing list.
+  - [One time activity] Change the current github issues default msging to just give one line suggestion, about mailing list.
+* If they still go ahead and create it, anyone triaging the issues marks it as 'Question'
+  - [Manual] This human intervention expected in any 'automation'. We can do it as part of bug triage too.
+* Upon adding 'Question' tag, the question gets posted to mailing list, with creator in Cc, the archive URL gets posted to github, and the issue gets closed.
+  - [Automatic] Needs jenkins job (or other github automations)
+
+**For features**
+
+* Clearly ask the questions (ie, these are part of gluster specs)
+```
+  Ask about monitoring 
+  Ask about events
+  Ask about test cases
+  Ask about supporting / debugging
+  Ask about path from alpha to beta to GA for the feature.
+  Ask for contact person
+  Ask about release-notes
+  Usecase / impact areas
+```
+* Once user answers all these questions, provide 'SpecApproved' flag.
+  - Only maintainers are allowed to provide this flag.
+
+* Ask developer to provide documentation. (Can be part of initial spec, if not can be followup question automatically posted after 'specApproved' flag).
+* If provided give 'DocApproved' flag.
+  - Again, only maintainers are allowed to provide this flag.
+
+* For every patch in glusterfs project, (as part of smoke), run a test to see if a patch is for the feature, if yes (ie, a github issue is present), check if 'SpecApproved' and 'DocApproved' is present, and only then a feature gets +1 vote.
+  - Expectation is every patch posted is either a bug fix or a feature.
+
+* Now Architects are approved to revert a patch which violates by either not having github issue nor bug-id, or uses a bug-id to get the feature in etc.
+  - It is fine to revert a patch where SpecApproved and DocApproved is given by the author of the patch, and doesn't meet the guidelines.
+  - If the same person's patches gets reverted more than 3 times for violations, their github label setting access can be revoked. No issues with 'maintainership' of glusterfs project as such.
+
+##### Any Bugzilla Triage
+
+* If a bug gets Keyword 'FutureFeature' during Triaging (Manual) then the automation creates a github issue automatically, and posts the issue URL in bugzilla and closes as NOTABUG.
+  - [Automatic] Need a script to run every day to query and close such bugs and create github issues.
+  - [Current list of RFEs in community bugzilla](https://bugzilla.redhat.com/buglist.cgi?bug_status=NEW&classification=Community&keywords=FutureFeature%2C%20&keywords_type=allwords&list_id=8212428&product=GlusterFS&query_format=advanced)
+
+##### For developers for patch submission
+
+* Coding Standards:
+  - Suggestion is to use `clang-format` in `./rfc.sh` itself
+  - This is make user not bother about coding standards, and can use their favorite editor and settings.
+  - Run clang again on the patch to have validations against people directly submitting the patch.
+  - This will make sure we as reviewers don't need to use our braincycles to validate coding standards in the patch.
+  - As an extention, consider running spell check tool too, to make sure log messages are not having spelling errors :-)
+
+* Testing:
+  - Have more category of tags (like KNOWNISSUE, BADTEST, etc)
+    - Motive is for having set of tests mark as 'known TIMING issues'
+    - Tag for saying needs IPv6
+    - Tag for saying needs XFS/LVM etc
+    - Tag for saying this test is not needed to run for every patch, but should run in nightly regressions. eg, tests which takes lot of time.
+    - Tag for saying have known memory leak (ie, this test fails with `asan` builds)
+    - yada! yada! <add if you need more>
+  - Make parallel / chunked tests a reality
+  - <Add more here>
+
+* More Automation on Bugzilla state transition:
+  - Today, it is expected of developer to mark a bug as POST, MODIFIED etc, it can be automated similar to github's `updates #issue` and `fixes #issue`.
+
+* Automate cherry-picking to release branches
+  - can we have something like `rebase to $branch` as a review commit command for jenkins, which does the cherry-pick etc?
+
+
+### Round Table
+* [Amar] Do we need a STM release in future? ie, after above process is done.
+  - Looks like STM's main goal was to say that we are using this release to add feature, and will stabilize it by next LTM.
+  - With introduction of 'experimental' branch, and a proper streamline of process where documentation and tests are also landed with feature, it may be fine to say feature is ready.
+  - Also say only if line-coverage is above certain limit, then only it will figure out in release-notes.
+
+
+### Decisions
+* <Add any decisions taken in meeting here>
+
+
+## Meeting date: 11/29/2017 (Nov 29th, 19:30IST, 14:00UTC, 09:00EST)
+
+### BJ Link
+* Bridge: https://bluejeans.com/205933580
+* Download: https://bluejeans.com/s/jnltM/
+
+### Attendance
+* [Sorry Note] amye, Atin (conflicting meeting)
+* Shyam, Amar, Nigel, Ravi, Jeff, Soumya, kaleb, Xavi, kaushal, Rafi, <Add your name here>
+
+### Agenda
+
+* Action Items from last meeting (if any)?:
+  - Periodic regression tests are now nightly on master
+  - Non-master branches are currently paused waiting for a pipeline job. Work in Progress. Needs testing and review.
+
+* 4.0 [email](http://lists.gluster.org/pipermail/gluster-devel/2017-November/053995.html) from Shyam:
+  - Is your feature/issue updated with proper milestone?
+  - What is your preferred date for branch out?
+    - Dec 15th?
+    - Jan 15th?
+        - Ravi: Jan is better. Still discussing implementation for some features.
+        - Shyam: Mid-Dec is going to be a stretch. Mid-Jan works better.
+        - Amar: Protocol, etc are changes which may need more time to get right.
+        - Soumya: Jan 15 preferred.
+        - Kaushal: mid-Jan looks better. Lot of work left to do. Separate discussion about landing GD2 work into glusterfs repo so we can integrate and test faster.
+        - Jeff: Given volume of patches involved in landing FB patches, Jan looks better.
+        - Rafi: Snapshot work needs to be completed. Jan 15 is better.
+        - Nigel: GD2 needs Centos7. We're in the process of migration to El7. But as soon as we want to test with Centos7, we have to re-do a lot of work to bring up new machines. GD2 has to land for this to work.
+    - 4.1 LTM vs STM?
+        - Amar: Taking the call right now is too early. Without migration plan we cannot call it "done". Better to take a call a month from 4.0.
+        - Shyam: Agreed.
+    - Quality/Testing focus?
+      - Reducing Coverity trend
+      - Increasing line coverage trends.
+      - If we add that as gate, release doesn't go out until those targets are met.
+      - It's complicated. It's not good enough to push out something we haven't tested to our users.
+      - Get more features in as experimental and stabilize over time.
+      - We'll meet Coverity goal in 4.0 because of work done in the last few months. Can only be done pre-branching
+      - Coverage reports can be worked on post-branching.
+      - If you remove a bunch of lines, increases coverage, because of how the math is done. We'll never hit 100% because we'll have code for a lot of negative test cases.
+      - Target specific components rather than entire project. Specific people can work on targetted components, while getting a breather for feature-related work in a specific cycle.
+
+* Getting more contribution from outside (non-RH/non-FB):
+  - Are we right in expecting people to follow our guidelines? 
+  - As a maintainer what would you do if someone posts a PR in github, and is not willing to follow the gerrit workflow?
+    - [Amar] I prefer to treat it same as how we agreed to proceed with continuing to rebase and send with `--author` intact to the contributor.
+    - [Amar] At the moment, we should be more willing to accept any type of contribution, and respect author decision on how much they want to contribute.
+    - [Amar] Pointing them the gerrit workflow and asking to use our dev workflow is the right first step, but within a week if nothing happens, maintainers / peers taking the patch up and sending it on `--author`s behalf is ideal.
+    - [Nigel] What if we said we'll take someone's Github patch and shepherd it through the process for the first step. For more long-term contributors, we should ask them to use Gerrit.
+    - [Ravi] We shouldn't be flexible. For example, Kernel project.
+    - [Amar] We shouldn't be using Kernel as an example. We may miss drive-by contributors. It doesn't help us grow, especially as a project that doesn't have a lot of external contributions.
+    - [Shyam] We did a lot of work for the FB patches. The number of patches we moved from the FB branch to master is quite low. Even when patches come to Gerrit, we're not enabling them.
+    - The thought process is coming from someone who's sent a patch, the person has not responded, and we want to fix issues with it and move it forward.
+    - Snapshot patches on github (for btrfs), we moved it to Gerrit. But there were discussions and issues. Rafi worked it.
+
+* [Nigel] Chunked Regressions have exposed new problems
+    * Some of our tests do not work on Centos7.
+    * Timing issues in tests show up when we run them on the cage VM
+    * Job: https://build.gluster.org//job/chunked-regression/
+    * Jeff: Workflow changes completely. FB has tests marked has flakey where they're re-tried 5x.
+    * Run them for 7 days and get data. Run them 5x is a good idea as well?
+
+* [Nigel?] Can we enforce that only maintainers and peers can +2 patches? (Everyone else can +1)
+    * The intention is to elevate people to maintainers sooner
+    * Can other maintainers from different component merge the patches too?
+        * Yes, subject to social convention.
+        * Patch complexity and time counts as well.
+        * What is ideal time of wait?
+
+* GD2: **<Didn't discuss as there was  no time>**
+  - Topics on how to get it to main repo
+  - Is the current [milestone](https://github.com/gluster/glusterd2/milestones), fine for everyone?
+  - [Nigel] some work on infra is required to get the regression.
+
+
+* Round Table?
+    * gluster-spec like template for github feature requests [Shyam]
+
+### Decisions
+
+* Jan 15th Branch out for 4.0
+* Maintainers should keep an eye on patches which are important for module, but the authors are not very active.
+
+
+---
+## Meeting date: 11/15/2017 (Nov 15th, 19:30IST, 14:00UTC, 09:00EST)
+
+### BJ Link
+* Bridge: https://bluejeans.com/205933580
+* Download: https://bluejeans.com/s/eFJy
+
+### Attendance
+* [Sorry Note] misc, Atin (Conflicting meeting), Csaba
+* Amar, Nigel, Nithya, Xavi, Ravi, Mohit Agrawal, Shyam, Deepshika, Kaushal, Niels (late, BlueJeans--)
+* <Add your name here>
+
+### Agenda
+* Action items from last meeting:
+    * [nigelb] Metrics on first-time contributors?
+    * [nigelb] Cregit run?
+       - Both to be tracked as bugzilla bug, request queue full atm.
+
+* Re-visiting closing old reviews [nigelb]
+    * Using Gerrit to do the initial closing is a bad idea.
+    * We have a lot of reviews and each abandon triggers an email to everyone involved.
+    * This means Gerrit server will get greylisted by all providers as we did for stage recently.
+    * We have a Jenkins job that will close a few old reviews every day. Currently thinking of 25 per day. Once we catch up, we can either continue with the bot or use Gerrit to do this.
+    * Is the plan sounding fine?
+        * Yes
+    * Review: https://review.gluster.org/#/c/18734/
+
+* Release sanity [nigelb]
+    * We run regression-test-burn-in for master.
+    * We don't for release branches. Seems like a no-brainer to do this.
+    * However, this will add load onto regression machines 1x number of active releases per day.
+        * This occupies machines, should we run such things once daily, so that we can keep regression machines free?
+            * Are we not moving towards reducing regression time, so this is not a problem?
+            * Need more regression machines to pull this off
+            * Move the job to Eastern TZ (mid-day or later) as that is a relatively free of regression jobs zone.
+            * More patches in one job, means finding out what caused failure would be more difficult
+                * This possibly can be handled using git bisect and other such. 
+    * Options to mitigate
+        * We will trigger a regression run only if there are changes since last run.
+        * Shall we move regression-test-burn-in to nightly?
+        * We (release-owners) need the ability to trigger this job, so that a release can be made (releatively) deterministically [Shyam]
+
+* Jeff's email on Pressing 'Submit' if everything is OK?
+  - What is stopping you from doing it?
+      - Assumption is that maintainer of the component merges the patch
+      - Not focussing on the patch backlog due to other constraints
+      - Xavi is taking good initiative here, need more of the same
+      - We need a catch all case when patches are not moving, than depend/rely on maintainers always
+          - Master dashboard: https://review.gluster.org/#/projects/glusterfs,dashboards/dashboard:master-dashboard
+      - Components in the fringe are often ignored, and need attention (for example hooks or such)
+  
+* Regression Suggestion:
+  - Should author wait for at least one sanity review before running regression?
+      - Current regression takes time, so not running on local machines
+      - Sometimes reviewers see patches only post a regression score
+      - People trigger regression before smoke finishes, which is bad! (when smoke fails)
+          - Should we pipeline this, regression only if smoke passes. This may lead to some trouble with voting, needs a bit of expperimentation.
+          - This could be a problem in terms of people running random code on our tests.
+      - Release branches is better to get regression votes before review, as release-owners may need to review and merge in the window that they work with the branch/release [Shyam]
+      - Decision: Not yet! (wait for regression jobs to run faster)
+  - Will save some cycles as I have seen authors doing '+1' to verify immediately, and then they get -1.
+  - Makes sense if their patch gets reviewed just after smoke (or even without smoke +1 too)
+      - [Atin] I have a disagreement of author to wait for review before marking the patch verified +1. To me, it's author's responsibility to ensure the basic regression is passed and that way maintainers get a confidence on the sanity of the patch. As a GlusterD & CLI maintainer, most of the times I look at reviewing patches (in 90 - 95% cases) which have passed regression.
+
+* 'experimental' branch rebase
+  - Major conflicts with posix changes :-/
+      - Shyam to blame :/
+      - AI: Shyam to sync with Amar and get this moving (Shyam)
+  - Other option changes which GD2 was dependent on, is sent to master with `--author` set to original authors.
+
+* 4.0 Schedule [Shyam]
+    - Slated for branching mid Dec, are we ready?
+        - GD2 still a lot to be done
+    - Do we have burn down charts?
+        - AI: Do this weekly (Shyam)
+        - Example: http://radekstepan.com/burnchart/#!/gluster/glusterfs/3
+
+* Round Table:
+   - [Ravi] Patch https://review.gluster.org/#/c/17673/ for 3.13 is acceptable? AI: Shyam to get back on this today (Nov-15-2017)
+
+### Decisions
+* Jenkins job to retire older reviews: Ack to do this, in batches
+* regression-test-burn-in for release branches: Ack
+* regression-test-burn-in on demand for release branches: (I think this was an Ack from Infra folks)
+* regression-test-burn-in for master moved to nightly (close to mid-day easter TZ): Ack
+
+
+-----
+## Meeting date: 11/01/2017 (Nov 1st, 19:30IST, 14:00UTC, 10:00EST)
+
+### BJ Link
+* Bridge: https://bluejeans.com/205933580
+* Download: https://bluejeans.com/s/9vElE
+
+
+### Attendance
+* [Sorry Note] Jose, Atin (Holiday in India)
+* jdarcy, shyam, amarts, amye, nigelb, michael (misc), ~~ndevos (DST failure)~~
+
+### Agenda
+* Gluster Summit Updates
+  - How to handle first time users properly, so they continue to contribute more?
+      - AI: Report generation to identify first time contributors in the works [Nigel]
+  - Handling the patches if more than 10 revision happen in a patchset?
+      - "Patch etiquette" documentation (jdarcy)
+      - AI: General agreement on this process is present, we need to document and share the news to the larger contributors lists
+  - Feature deliverables diligence enforcement [Shyam]
+      - A feature should not be commited to code without,
+          - Sufficient design
+          - Documentation updates
+          - Relevant test cases
+      - Maintainers would be reponsible to ensure all deliverables are in place before the merge
+      - All deliverables can be tracked in the github issue for the feature
+      - Please! no more slips of features masking as bugs
+      - Should we extend test cases for bug patches as well, noting in the review if an exception is taken for a bug commit without a test case?
+      - Discussion:
+          - Can we keep the github issue open till all deliverables are met and use some flags there, like BZ
+              - Possibly not, as folks post code submission, do not revisit the github issue
+          - Documentation versioning and handling this with that request
+              - There are challenges here, repo versions, search, and such in maintianing versions
+          - AI: Continue this on the maintainers list and decide on further course of action [Shyam]
+  - Further updates if any?
+  - Infra Updates:
+      - Jenkins now runs on Centos 7. The downtime is not yet complete.
+      - We're going to also move bits.gluster.org onto a new server today.
+      - If all goes well, this deprecates the old Jenkins server which a lot of people had SSH access into.
+
+* Gluster 4.0
+    * mass reformat to improve consistency (jdarcy)
+        - git history can get mangled (cregit tool can help maybe)
+        - Ex: cregit.linuxsources.org/
+        - AI: [Nigel] to check and see if history mangling can be avoided with the above tool
+        - AI: [Shyam] add to 4.0 plans mails
+        - AI: [Jeff] Provide an example that can help assess work
+    * Release tasks update [Shyam]
+        * Post 3.13 branching, master is open to absorb all of 4.0 goodness!
+        * We need to ensure we call out the features that are going to make it, as branching deadline for 4.0 would be mid-december considering end Jan release!
+        * 3 months from 3.13 is end Feb, but we have decided end Jan as 4.0 is also an STM
+        * Features/Major changes:
+            * GD2 is a big piece and needs some decisions there
+            * Protocol changes
+            * Monitoring changes
+            * FB Changes
+        * AI: [Shyam] to start threads on the list to get things moving
+
+* Round Table
+    * Suggest adding "Decisions" section to document, that calls out decisions made [Shyam]
+        * AI: [Amar] to try and incorporate this into the notes
+    * Summit video recording to be uploaded and made public
+        * AI: Do we have all the slides? [Amye]
+        * AI: BoF summary mails reminder to the owners [Amye]
+    * gNFS maintainers announcement [Shyam]
+        * AI: To be done in a day or two, adding Shreyas and Jeff from Facebook to the MAINTAINERS file [Shyam]
+
+* Decisions:
+  - Minor modifications to patches from maintainers is OK if below is properly followed-up:
+    - Author information remains intact. (Use 'git --author' option)
+    - Original Author is notified with clear reason for edits:
+      - Can be "I like the idea, and would like to land it in next release as I feel its important, would like to make minor modifications to some log-messages and send a patch myself on your behalf to cut down the time. Thanks, sincerely"
+      - Or "I like this idea, and don't see much activity on this from last few weeks. If you don't mind I am planning to resend it on your behalf for the review".
+      - etc, etc.
+
+
+-----
+
+## Meeting date: 10/17/2017 (Oct 17th, 19:30IST, 14:00UTC, 10:00EST)
+
+### BJ Link
+* Bridge: https://bluejeans.com/205933580
+* Download: https://bluejeans.com/s/5bKGc
+
+### Attendance
+* [Sorry Note] Niels, Atin
+* raghug, Amar, Kaleb, Michael Adams, Nithya, Shyam(joined late),
+
+### Agenda
+* AI from previous week
+  - Coding standard (if time permits) https://review.gluster.org/#/c/17651/
+    * AI: Maintainers please review, add all maintainers as reviewers [Mostly Done, Good to merge]
+    * Possibly add Go coding standards [Kaushal - Not Done yet]
+      - Would be good to have it by the time of merging of GD2 to mainstream
+
+  - 3.13 -> 4.0 Additional quality tracking **[Pending Votes]**
+    * Reduce overall coverity defects/issues
+    * Improve on code coverage across each component
+    * Glusto runs should pass
+    * All components not meeting above guidelines will block the release, and hence need attention
+    * The base line will be compared to 3.12 and announced just post branching for 3.13, giving teams 6 weeks to meet the required targets
+    * Future releases, may track an actual %age increase/decrease in the metrics
+    * Thoughts?
+        * Get more tests into Glusto, mandate this in 4.0
+            * AI: Check back with Nigel and see if Glusto code coverage metrics can also be gathered [Shyam]
+        * Accept: Shyam, Amar, Nigel, 
+        * Reject: <names>
+
+* Gluster Summit
+  - Any specific off-hour meetings?
+    - Error code finalizing (issue [#280](https://github.com/gluster/glusterfs/issues/280))
+    - [Protocol changes](http://lists.gluster.org/pipermail/gluster-devel/2017-August/053462.html). Email has some responses, but need a list made and agreement on implementation.
+    - Should we have Technical Leadership committee ?
+      - It was proposed in one of the earlier maintainers meetings. Do we need it to pursue it further?
+    - gfproxy? GD2? 
+    - Experimental Demos? : RIO / cgroups effort / etc etc..
+    - Samba performance
+      - Discussions on how different caching layers are used etc..
+
+
+  - Would be great to have a plan on long term goals, say more than year.
+  - [Kaleb] Plan on coverity, memory leaks and other issues, how to reduce them.
+
+* Gluster 4.0
+  - Review backlog piling up. Need help
+
+
+* Round Table
+ 
+
+
+## Meeting date: 10/04/2017 (Oct 4th)
+
+### BJ Link
+* Bridge: https://bluejeans.com/205933580
+* Download: https://bluejeans.com/s/d0hgj
+
+### Attendance
+* [Sorry Note] Amar, Michael
+* Shyam, Milind, Kaleb, Atin, Niels,ppai, Jiffin, csaba, Sunil, Rafi KC, Xavi, raghug, Vijay, Nithya
+
+### Agenda
+* AI from previous week
+    * Old meeting notes archived: https://github.com/gluster/glusterfs/wiki/Maintainters-Meeting-Notes-Archive 
+    * Release maintainers for 3.13/4.0
+        * Haven't heard anything yet
+        * Reminded the folks in the call!
+        
+* Gluster Summit
+  - Plan meetings now, convince people with your ideas, get it done :-)
+  - Any concerns on big changes, have it clarified in person (if possible)
+  - Plan long term goals (ie, what is 5.0 etc etc)
+  ~~- Any free slots (due to issues with travel etc), who will have extra talk ready?~~ - unknown yet, I haven't had anyone cancel their talks yet. -- amye
+  - AI: Can we get a sheet where folks can share travel plans? [Jeff -> Amye]
+
+* Gluster 4.0
+  - Some update emails sent
+      - GD2
+        - Volgen code in progress, and possibly will be done this or early next week
+            - - http://lists.gluster.org/pipermail/gluster-devel/2017-September/053700.html - need attention from folks
+        - Some top issues are w.r.t 2 node cluster and quorum loss
+        - When would this come into master?
+            - Now that volgen is almost ready, what is the plan? [Atin/ppai/Kaushal]
+            - ppai prefers glusterd2 to continue development as separate repo
+  - Review backlog piling up. Need help
+  - [Atin] Do we have users using tiering feature? Do we need to keep on supporting tiering in 4.0?
+      - We have not announced it as stable upstream
+      - Even calling it tech-review/experimental will need GD2 support
+          - We possibly ask folks to use GD instead of GD2 if they want to try out Tier, is an option
+    - * AI: [Amye] Possible survey question!
+
+* 3.13 -> 4.0 Additional quality tracking [Shyam]
+    * Reduce overall coverity defects/issues
+    * Improve on code coverage across each component
+    * Glusto runs should pass
+    * All components not meeting above guidelines will block the release, and hence need attention
+    * The base line will be compared to 3.12 and announced just post branching for 3.13, giving teams 6 weeks to meet the required targets
+    * Future releases, may track an actual %age increase/decrease in the metrics
+    * Thoughts?
+        * Get more tests into Glusto, mandate this in 4.0
+            * AI: Check back with Nigel and see if Glusto code coverage metrics can also be gathered [Shyam]
+        * Accept: <names>
+        * Reject: <names>
+
+* Options to track FB patches from 3.8-fb branch [Shyam]
+    * Here is a look at the current status of patches posted by FB in [release-3.8-fb branch](https://docs.google.com/spreadsheets/d/1yc1wSCB-vZsm5gVPokFAvfredmPXT4zGzdLLESRXMVY/edit?usp=sharing)
+    * [Here](https://review.gluster.org/#/c/18419/) is a tracker to generate the same report
+    * Further actions/intentions
+        * Patches here are bug fixes and features, and can help the code base attain better stability
+        * Intention from the community should/could be to actively participate in forward porting these to master
+        * Actions hence are, to encourage, track/discuss and forward port, the changes pertaining the areas of maintaner responsibility
+
+* Round Table
+    * Facebook has offered to maintain gNFS in our tree, as it is one of their primary server protocols in use. As Gluster stance is to move to Ganesha in light of NFS support, we would like to accept FB's offer in light of continuing NFSv3 support for interested users in the community via gNFS, what this means,
+        * gNFS is still maintained
+        * gNFS is an option for users
+        * gNFS is not  taken out of the tree, not built etc. for 4.0 or later
+        * Facebook contributors Shreyas and Jeff would get added as maintainers
+        * Thoughts/comments?
+            * Do we know how many users are on gNFS? We **think** most are on gNFS, we may have some date from the previous community survey
+                * AI: [Amye] Possible survey question!
+            * Code will still be in the tree, this was not going to be removed anyway [Kaleb]
+    * Coding standard (if time permits) https://review.gluster.org/#/c/17651/
+        * AI: Maintainers please review, add all maintainers as reviewers [Shyam]
+        * Possibly add Go coding standards [Kaushal]
+
+---
+# Gluster maintainer meeting notes
+
+## Meeting date: 09/20/2017 (Sept 20th)
+
+### BJ Link
+* Bridge: https://bluejeans.com/205933580
+* Download/Watch : https://bluejeans.com/s/mgtCo
+
+### Attendance
+* [Sorry Note] mscherer, kshlm, atinm, amye
+* Amar, Rafi, Nigel, Milind, Nithya, Kaleb, Shyam, Xavi, Ravi, raghug, vbellur, Kotresh
+
+### Agenda
+
+* AI from previous week
+  - [Nigel] Changes to 'Submit Type' - **DONE on 2017-09-20 02:20 UTC**
+  - [Amye] Email sent out with hotel information around Gluster Summit, if you didn't get it, ping me or ask around. -- amye
+
+* Note: Archive old meeting notes to wiki so the hackmd is lighter.
+  - [Amar] Can we archive it in our website somewhere, so we know where to search for old meeting minutes?
+
+* What are we doing with regression failure emails? (netbsd/netbsd-brick-mux?)
+    * You should all be getting emails from failures onto maintainers@
+    - [Atin] brick mux regression was on centos. volume status clients command is broken. Root cause availble. We have reverted the new test introduced in volume-status.t. regression is back to normal.
+     - [Atin] netbsd regression multiple test failures. Please look into it if it falls into your components.
+         - tests/basic/distribute/rebal-all-nodes-migrate.t
+         - tests/features/delay-gen.t
+         - tests/bitrot/bug-1373520.t (generated core)
+     - Let's have a rotating group of people who look at failures.
+         - [shyam] Do they look at only releases or master? Preferably only release branches, because master is overwhelming.
+         - [nigel] We should probably have one person look at all the branches and especially master. A lot of our test runs are triggered periodically against master. This person's job would be chase down the failures, find the right component, and get the fix pushed as soon as possible for centos-regression, netbsd-regression, regression with multiplex, and glusto tests.
+
+* Release roadmap
+    * Clarifications on [3.13 (STM), 4.0 (STM), 4.1 (LTM)](https://www.gluster.org/release-schedule/)
+        * Current calendar is 2 months between 3.13 and 4.0.
+        * [Amar] No features for 3.13 proposed yet. Nothing proposed yet
+        * [Shyam] 3.13 may be a sneak peak into 4.0 as features for 4.0 land at the time of branching.
+        * We should plan to take in Gfproxy into 3.13. If we can get it in early, we can stabilize messaging around Gfproxy. Poornima's latest patch passes regression.
+        * Poornima has updated github issue with latest status.
+        * Amar is considering error codes for 3.13 since there's 2 months as well. At least an early version given nothing changes from user point of view. Not committing given large code change and review effort.
+        * Rafi: Halo can be taken in. Amar: Halo is already in. Rafi: Looking at the patches that FB has in their branch specific to Halo replication. This is already in and can be highlighted as a feature to 3.13. (Already landed in 3.11).
+        * Kotresh: Also useful to have a use-case defined for Halo replication vs geo-replication. Vijay: When Halo is available, we will need to update our documentation for different types of replications we provide.
+        * 4.0 is slated for January 2018. Early Jan but worst case late Jan. Features are already planned. We have to discuss how to get them in early and what support those developers will need. During the summit, we need to do an off-hand check with maintainers about what they need. Possibly Thursday night?
+    * Expectations from maintainers:
+        * **Scope clarity**: 4.0 milestone on Gihub has 50 features listed. When you mark an issue for 4.0 milestone, send an email with link to issue. There's 50-ish features. We're 5 months away from the release. Can we ship them all? Would be nice for maintainers to look at their components to see what can happen. If we can't ship them, then please remove them from the milestone, so we're clear what can make it.
+        * **Status of features**: Good to have status update on big features so we know what's going on.
+        * **What help do you/others need**: As we get nearer to the release, Shyam picks reviews that are connected to major features and chase down reviews for it. Please help with this process and if you're being chased, help with prioritizing reviews as well.
+
+* Improving Quality of releases
+    * **Baseline and do better on coverage reports**: As we add more code, we want our coverage to improve. We'd like maintainers to look at their component and improve their coverage. Or at the very least not decrease coverage. We want to target this for 4.0. As pre-requisite for release.
+    * **Same as above for [coverity](https://download.gluster.org/pub/gluster/glusterfs/static-analysis/master/glusterfs-coverity/)**: Let's set baseline and bring down the number of issues. We have 848 coverity failures at the moment, how do we set targets to bring it down. We need to set baselines at release time and assign ownership for components which need to improve. Release team will send out reminders about this focus and provide call outs as a release gate.
+    * **New features, plan to address regression tests and coverage are needed**: We're adding a bunch of new features. We cannot have tests as hindsight. When these features land, we need healthy test coverage. We should *plan* for higher coverage of new features as they land and at least before branching.
+
+* Additional release owners for 3.13 and 4.0
+    * [Amar] Can help in follow ups
+    * Anyone interested can contact Shyam
+
+* How are we tracking changes in 3.8-fb branch? Should maintainers see whats useful? or should we followup with FB on when it would be sent to 'master'?
+    * [Ravi] What is facebook's stragety for contributing patches to master?
+    * FB has completed upstreaming it's patches to release-3.8-fb. About 98%. They're keep to get these patches into master. Since they're not keen to carry these patches in their fork. They intend to do an accelerated forward port to master around December. At this point, we will maintainers to review their patches and accepting.
+    * Around 3.10 we called this out, there are patches in 3-8-fb branch. If you could monitor it and port patches into master, that would be good. These are fixes that would be good to have for us too. Retain the change-Id so that we track that the patches are ported.
+    * If the fix is the same, but we take a different approach, what do we do? Like every project, let's do the change and invite them to comment. Some of the Halo fixes, the patch description doesn't help understand what it's trying to fix. Email/add them to patches. If they don't respond, we'll talk to FB during the fortnightly sync ups.
+    * 4.0 branching is around early December. We will be busy around the same time. FB only has time around early December, we cannot change that.
+
+
+* Gluster 4.0
+    * GD2 -
+      - Need maintainers to help with options changes.
+      - Currently you can create a volume, start a volume and mount a client in glusterd.
+      - The framework for making it generic with volumegen and volumeset isn't complete yet. That will land later this month. That's where they need maintainer help. GlusterD will not maintain it's own options table. All translators which provide options need change with new flags and default values.
+      - After volumegen patch gets in, we'll move to georep and other plugins. Aravinda has send a patch to change the way georep configs are written. Working towards getting snapshot and quota team to talk to glusterd2 team so they can have plans for these changes.
+    * Protocol changes.
+        * [Amar] From this month onwards, few members of team will spend at least one day on Gluster 4.0 activities per week, in the BLR office. 
+        * Mostly working on protocol changes next week.
+    * Monitoring 
+      *  initial patches sent for review
+      *  Will be broken into multiple patches, will need help.
+    * GFProxy -
+        * updated status available at https://github.com/gluster/glusterfs/issues/242
+    * Error codes -
+        * Initial changes are in, needs a lot of reviews
+            * https://github.com/gluster/glusterfs/issues/280
+        * Part of hackathon at Bangalore for later weeks.
+    * RIO
+      - [Shyam] Update mail in progress, should hit the lists by this week
+
+
+* Round Table
+    * [Nithya] Upstream gluster documentation work, need help from all
+      - [Vijay / Shyam / Amar] Very critical, please extend help.
+    * [Shyam] Release retrospective for 3.12, please do talk about things that can be improved
+    * [Vijay] Welcome Xavier as full time Gluster contributor. Glad to have you onboard in Red Hat Gluster team.
+    * [Vijay] FOSDEM, DevConf discussion are on, will hear more in the future on this.
+
 ## Meeting date: 09/20/2017 (Sept 20th)
 
 ### BJ Link
